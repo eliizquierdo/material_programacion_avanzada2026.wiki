@@ -27,7 +27,7 @@ Buscamos e instalamos:
 
 > 💡 Para instalar una extensión, se busca en el marketplace (1) y una vez encontrada se presiona Install (2).
 <p align="center">
-  <img src="https://github.com/eliizquierdo/PROGRAMACION2/raw/main/docs/img/3.png" alt="Instalar extensiones de VSCode" width="500" >
+  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S1/3.png?raw=true" alt="Instalar extensiones de VSCode" width="500" >
 </p>
 
 ---
