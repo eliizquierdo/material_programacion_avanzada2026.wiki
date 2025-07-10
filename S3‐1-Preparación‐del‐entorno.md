@@ -153,7 +153,7 @@ Verificamos en el navegador:
 http://localhost:8080
 ```
 <p align="center">
-  <img src="https://github.com/eliizquierdo/PROGRAMACION2/raw/main/docs/img/4.png" alt="Página de Inicio de Tomcat" width="500">
+  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S1/4.png?raw=true" alt="Página de Inicio de Tomcat" width="500">
 </p>
 ---
 
