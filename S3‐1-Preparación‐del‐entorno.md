@@ -23,7 +23,7 @@ Buscamos e instalamos:
 * `JSP Language Support`
 * `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S1/2.png?raw=true" alt="Extensiones de VSCode" >
+  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-2/2.png?raw=true" alt="Extensiones de VSCode" >
 </p>
 
 > 💡 Para instalar una extensión, se busca en el marketplace (1) y una vez encontrada se presiona Install (2).
