@@ -11,7 +11,8 @@ En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las h
 ### 1.2 Instalamos extensiones necesarias
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/PROGRAMACION2/raw/main/docs/img/1.png" alt="Instalación de extensiones en VSCode" width="150">
+  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S1/1.png?raw=true" alt="Instalación de extensiones en VSCode" width="150">
+            
 </p>
 Desde la barra lateral izquierda de VSCode, hacemos clic en el ícono de **Extensiones**.
 
