@@ -1,3 +1,5 @@
+** INTRODUCCIÓN**
+  - [¿Cómo funciona la Web?](S3.0-¿Cómo funciona la Web?)
 **Tema 1: Manejo básico de Java Web con VSCode y Maven**
   - [S1- Preparación del entorno y configuración](S3.1-Preparación‐del‐entorno)
   - [S2- Introducción a Maven](S3.2-Introducción-a-Maven)
