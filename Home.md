@@ -8,7 +8,7 @@
 **Tema 2: Ejemplo de proyecto Java Web utilizando MVC**
   
 
-**Tema 3: Crear un proyecto Java Web (sin conexión a BD)**
+**Tema 3: Crear CRUD (sin conexión a BD)**
  
 
-**Tema 4: Crear un proyecto Java Web (con conexión a BD)**
+**Tema 4: Crear un CRUD(con conexión a BD)**
