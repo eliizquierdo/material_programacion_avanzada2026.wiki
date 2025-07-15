@@ -50,7 +50,7 @@ Buscar Variables de entorno.
 
 ## 🐱‍🏍 Paso 4: Instalar y configurar Tomcat 7
 
-1. Fijarse si en el disco C: hay una carpeta que se llama **Apache Tomcat**, si no está copiarla ahí
+1. Fijarse si en el disco C: hay una carpeta que se llama **Apache Tomcat**, si no está, copiarla ahí
    - `C:\tomcat7`
 
 2. Ir a `C:\tomcat7\conf\tomcat-users.xml` y reemplazar su contenido por:
