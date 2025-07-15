@@ -83,7 +83,8 @@ Buscar Variables de entorno.
 4. Comprobar en el navegador:
    - http://localhost:8080
 
-Si aparece una página está bien
+   - Si aparece una página está bien
+
 ---
 
 ## 🔐 Paso 5: Crear `settings.xml` para Maven
