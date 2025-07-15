@@ -3,7 +3,7 @@
 
 ## ✅ Paso 1: Instalar el JDK
 
-1. Copiar en Descargas el archivo **zulu8.86.0.25-ca-jdk8.0.452-win_x64**
+1. Copiar en Descargas si no está, el archivo **zulu8.86.0.25-ca-jdk8.0.452-win_x64**
 
 2. Instalarlo, haciendo doble clic y siguiendo los pasos
 
