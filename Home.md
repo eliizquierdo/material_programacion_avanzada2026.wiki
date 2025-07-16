@@ -13,5 +13,5 @@
 
 **Tema 4: Crear un CRUD (con conexión a BD)**
 
-**ANEXO 1: Si falla la preparación o configuración 
+**ANEXO 1: Si falla la preparación o configuración**
    - [Si falla la preparación o configuración ](S3.5‐-Anexo1‐-Configuración-extra)
