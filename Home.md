@@ -12,3 +12,6 @@
  
 
 **Tema 4: Crear un CRUD (con conexión a BD)**
+
+**ANEXO: Si falla la preparación o configuración prueba esto
+   - [Guia_completa_java_maven_tomcat-422](guia_completa_java_maven_tomcat-422)
