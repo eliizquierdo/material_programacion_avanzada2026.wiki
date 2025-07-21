@@ -1,5 +1,5 @@
 **INTRODUCCIÓN**
- - [Introducción-a-la-Web](S3.0-Introducción-a-la-Web)
+ - [Introducción-a-la-Web](Introducción-a-la-Web)
 
 **Tema 1: Manejo básico de Java Web con VSCode y Maven**
   - [Preparación del entorno y configuración](Preparación‐del‐entorno)
