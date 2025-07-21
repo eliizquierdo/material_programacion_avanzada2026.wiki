@@ -2,7 +2,7 @@
  - [Introducción-a-la-Web](Introducción-a-la-Web)
 
 **Tema 1: Manejo básico de Java Web con VSCode y Maven**
-  - [Preparación del entorno y configuración](Preparación‐del‐entorno)
+  - [Preparación del entorno y configuración](S3.1.1‐Preparación‐del‐entorno)
   - [Introducción a Maven](Introducción-a-Maven)
  
 **Tema 2: Ejemplo de proyecto Java Web utilizando MVC**
