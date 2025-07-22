@@ -6,8 +6,8 @@
   - [Introducción a Maven](S3.1.2‐Introducción-a-Maven)
  
 **Tema 2: Ejemplo de proyecto Java Web utilizando MVC**
-   - [¿Qué es el MVC?](S3.2.1-Que es el MVC)
-  
+ - [¿Qué es el MVC?](S3.2.1-Que-es-el-MVC)
+   
 
 **Tema 3: Crear CRUD (sin conexión a BD)**
  
