@@ -55,9 +55,9 @@ La principal característica de este modelo es el hecho de que **un mismo servic
 ## ¿Qué es un proyecto Java Web?
 
 Un proyecto Java Web es una aplicación que:
-- Usa un servidor web (como Apache Tomcat 7 en éste caso)
-- Recibe solicitudes HTTP (como al hacer clic en un botón en una página)
-- Devuelve respuestas (HTML, datos, etc.)
-- Usa Servlets para procesar las solicitudes y controlar la lógica de la aplicación.
-- Usa JSP (Java Server Pages) para generar la interfaz HTML con contenido dinámico.
+- Usa un **servidor web** (como Apache Tomcat 7 en éste caso)
+- Recibe **solicitudes HTTP** (como al hacer clic en un botón en una página)
+- Devuelve **respuestas (HTML, datos, etc)**
+- Usa **Servlets** para procesar las solicitudes y controlar la lógica de la aplicación.
+- Usa **JSP** (Java Server Pages) para generar la interfaz HTML con contenido dinámico.
 
