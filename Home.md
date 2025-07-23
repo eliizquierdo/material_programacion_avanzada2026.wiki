@@ -7,8 +7,8 @@
  
 **Tema 2: Ejemplo de proyecto Java Web utilizando MVC**
  - [¿Qué es el MVC?](S3.2.1-Modelo-Vista-Controlador)
+ - [Ejemplo de proyecto básico  con MVC?](S3.2.2-Ejemplo de MVC)
    
-
 **Tema 3: Crear CRUD (sin conexión a BD)**
  
 
