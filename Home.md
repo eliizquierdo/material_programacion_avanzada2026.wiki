@@ -15,4 +15,4 @@
 
 **Tema 4: Crear un CRUD (con conexión a BD)**
 
-**RECURSOS UTILIZADOS:**[ Software a utilizar](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/Recursos)
+**RECURSOS UTILIZADOS:**[ Software a utilizar en win 11](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/Recursos)
