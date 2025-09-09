@@ -16,4 +16,4 @@
 **Tema 4: Crear un CRUD (con conexión a BD)**
 
 **ANEXOS**
-- [Instalación desde la carpeta Recursos](S3.5‐Anexo1‐-Instalación-desde-la-carpeta-Recursos)
+- [Instalación en otro sistema operativo](S3.5‐Anexo1‐-Instalación-desde-la-carpeta-Recursos)
