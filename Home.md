@@ -12,6 +12,7 @@
    
 **Tema 3: Crear CRUD (sin conexión a BD)**
  - [Introducción](S3.2.2‐Introducción)
+ - [VISTA](s3.2.2.1-vista)
 
 **Tema 4: Crear un CRUD (con conexión a BD)**
 
