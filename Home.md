@@ -8,13 +8,11 @@
  
 **Tema 2: Ejemplo de proyecto Java Web utilizando MVC**
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
- - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐Ejemplo-de-proyecto-básico-con-MVC)
-   
-**Tema 3: Crear CRUD (sin conexión a BD)**
+ - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐Ejemplo-de-proyecto-básico-con-MVC)   
  - [Introducción](S3.2.2‐Introducción)
  - [VISTA-index](s3.2.2‐vista‐index)
 
-**Tema 4: Crear un CRUD (con conexión a BD)**
+**Tema 3: Crear un CRUD (con conexión a BD)**
 
 **ANEXOS**
 - [Instalación en otro sistema operativo](S3.5%E2%80%90Anexo1%E2%80%90-Instalaci%C3%B3n-en-otro-sistema-operativo)
