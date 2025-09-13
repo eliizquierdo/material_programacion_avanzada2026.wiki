@@ -1,6 +1,6 @@
 # 📚 Mini Tutorial de HTML - Lo Esencial
 
-*Para estudiantes de bachillerato - Preparación para Java Web*
+*Para estudiantes de bachillerato - Preparación para Java Web (JSP/Servlets)*
 
 ---
 
@@ -362,9 +362,9 @@ Crea un formulario que incluya:
 
 ### 🎯 Ejercicio 3: Página con Imágenes
 - Agrega una imagen de tu colegio
-- Crea enlaces de navegación a diferentes secciones
+- Crea enlaces de navegación a diferentes secciones  
 - Organiza todo con títulos y párrafos
-- Incluye una lista con información sobre el colegio
+- Incluye una lista con información del colegio
 
 ---
 
