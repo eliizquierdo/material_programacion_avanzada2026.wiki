@@ -49,7 +49,6 @@
 
 ### 📝 Listas No Ordenadas
 
-html
 <ul>
     <li>HTML básico</li>
     <li>CSS estilos</li>
@@ -65,7 +64,7 @@ Resultado:
 
 ### 🔢 Listas Ordenadas
 
-html
+
 <ol>
     <li>Crear archivo HTML</li>
     <li>Escribir el código</li>
