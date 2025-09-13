@@ -49,7 +49,7 @@
 
 ### 📝 Listas No Ordenadas
 
-**Código HTML:**
+**Código:**
 ```html
 <ul>
     <li>HTML básico</li>
@@ -70,7 +70,7 @@
 
 ### 🔢 Listas Ordenadas
 
-**Código HTML:**
+**Código:**
 ```html
 <ol>
     <li>Crear archivo HTML</li>
