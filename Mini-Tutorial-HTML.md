@@ -360,11 +360,11 @@ Crea un formulario que incluya:
 - Checkbox para aceptar términos
 - Botones de enviar y limpiar
 
-### 🎯 Ejercicio 3: Página Multimedia
+### 🎯 Ejercicio 3: Página con Imágenes
 - Agrega una imagen de tu colegio
-- Incluye un video (puedes usar YouTube con iframe)
 - Crea enlaces de navegación a diferentes secciones
 - Organiza todo con títulos y párrafos
+- Incluye una lista con información sobre el colegio
 
 ---
 
@@ -413,9 +413,13 @@ if (validarUsuario(usuario, password)) {
 - **Agrega comentarios:** `<!-- esto es un comentario -->`
 
 ### 🔑 Puntos Clave para Java Web:
-- Los **nombres** en formularios son cómo recibes datos en Java
-- El **action** del formulario apunta al servlet que procesará los datos
-- El **method** (GET/POST) define cómo se envían los datos
+
+| **Concepto HTML** | **En Java Web** |
+|-------------------|-----------------|
+| `<form action="mi-servlet">` | El servlet "mi-servlet" recibe los datos |
+| `<input name="usuario">` | `request.getParameter("usuario")` en Java |
+| `method="post"` | Datos seguros para contraseñas |
+| `method="get"` | Datos visibles en la URL |
 
 ### 🚨 Errores Comunes:
 - Olvidar cerrar etiquetas
