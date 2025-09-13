@@ -6,7 +6,6 @@
   - [Introducción a Maven](S3.1.2‐Introducción-a-Maven)
   - [Archivos JSP](S3.1.3‐Archivos-jsp)
   - [Servlet](S3.1.4‐Servlet)
-
  
 **Tema 2: Modelo Vista Controlador (MVC)**
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
