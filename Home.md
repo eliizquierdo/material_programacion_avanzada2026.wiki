@@ -9,7 +9,7 @@
  
 **Tema 2: Modelo Vista Controlador (MVC)**
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
- - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐Ejemplo-de-proyecto-básico-con-MVC)
+ - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐0Ejemplo-de-proyecto-básico-con-MVC)
 
    **Fase 1**
    - [VISTA-index](s3.2.2‐1vista‐index)
