@@ -60,16 +60,9 @@
 
 ### 🔢 Listas Ordenadas
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Código | Resultado
--- | --
-<ol><br>    <li>Crear archivo HTML</li><br>    <li>Escribir el código</li><br>    <li>Guardar como .html</li><br>    <li>Abrir en navegador</li><br></ol> | 1. Crear archivo HTML<br>2. Escribir el código<br>3. Guardar como .html<br>4. Abrir en navegador
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Código | Resultado |
+|--------|-----------|
+| ```html<br>&lt;ol&gt;<br>    &lt;li&gt;Crear archivo HTML&lt;/li&gt;<br>    &lt;li&gt;Escribir el código&lt;/li&gt;<br>    &lt;li&gt;Guardar como .html&lt;/li&gt;<br>    &lt;li&gt;Abrir en navegador&lt;/li&gt;<br>&lt;/ol&gt;<br>``` | 1. Crear archivo HTML<br>2. Escribir el código<br>3. Guardar como .html<br>4. Abrir en navegador |
 
 ### 🔗 Enlaces
 
