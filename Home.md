@@ -18,7 +18,7 @@
    - [MODELO- DAO/VO](s3.2.2‐5PersonaDAO‐VO)
    - [MODELO- VO](s3.2.2-6PersonaVO)
 
-  **Fase 2**
+   **Fase 2**
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2-6PersonaVOControlador2)
   
 
