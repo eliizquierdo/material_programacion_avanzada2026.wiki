@@ -60,9 +60,20 @@
 
 ### 🔢 Listas Ordenadas
 
-| Código | Resultado |
-|--------|-----------|
-| ```html<br>&lt;ol&gt;<br>    &lt;li&gt;Crear archivo HTML&lt;/li&gt;<br>    &lt;li&gt;Escribir el código&lt;/li&gt;<br>    &lt;li&gt;Guardar como .html&lt;/li&gt;<br>    &lt;li&gt;Abrir en navegador&lt;/li&gt;<br>&lt;/ol&gt;<br>``` | 1. Crear archivo HTML<br>2. Escribir el código<br>3. Guardar como .html<br>4. Abrir en navegador |
+| Código HTML | Resultado |
+|-------------|-----------|
+| ```html
+<ul>
+    <li>HTML básico</li>
+    <li>CSS estilos</li>
+    <li>JavaScript</li>
+    <li>Java Web</li>
+</ul>
+``` | - HTML básico  
+- CSS estilos  
+- JavaScript  
+- Java Web |
+
 
 ### 🔗 Enlaces
 
