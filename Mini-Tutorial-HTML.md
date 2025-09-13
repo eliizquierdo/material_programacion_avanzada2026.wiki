@@ -101,9 +101,7 @@
 
 ---
 
-## 4. Imágenes y Multimedia
-
-### 🖼️ Imágenes
+## 4.🖼️ Imágenes
 
 **Código:**
 ```html
@@ -114,26 +112,6 @@
 - `src`: Ruta de la imagen
 - `alt`: Texto alternativo (importante para accesibilidad)
 - `width` y `height`: Dimensiones
-
-### 🎥 Videos
-
-**Código:**
-```html
-<video controls width="400">
-    <source src="mi-video.mp4" type="video/mp4">
-    Tu navegador no soporta video HTML5.
-</video>
-```
-
-### 🔊 Audio
-
-**Código:**
-```html
-<audio controls>
-    <source src="mi-audio.mp3" type="audio/mp3">
-    Tu navegador no soporta audio HTML5.
-</audio>
-```
 
 ---
 
