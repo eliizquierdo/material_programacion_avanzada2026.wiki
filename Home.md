@@ -15,10 +15,7 @@
    - [CONTROLADOR- PersonaControladorServlet](s3.2.2-4PersonaControladorServlet)
    - [MODELO- DAO](s3.2.2-5PersonaDAO)
    - [MODELO- VO](s3.2.2-6PersonaVO)
-   
-   - [VISTA-index](s3.2.2‐vista1‐index)
-   - [VISTA- Agregar Persona](s3.2.2‐vista2‐agregar-persona)
-   - [VISTA- Listar Personas](s3.2.2‐vista3‐listar-personas)  
+  
 
 **Tema 3: Conexión a Base de Datos**
 
