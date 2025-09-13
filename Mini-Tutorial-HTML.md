@@ -62,17 +62,8 @@
 
 | Código HTML | Resultado |
 |-------------|-----------|
-| ```html
-<ul>
-    <li>HTML básico</li>
-    <li>CSS estilos</li>
-    <li>JavaScript</li>
-    <li>Java Web</li>
-</ul>
-``` | - HTML básico  
-- CSS estilos  
-- JavaScript  
-- Java Web |
+| `<ul>`<br>`&nbsp;&nbsp;<li>HTML básico</li>`<br>`&nbsp;&nbsp;<li>CSS estilos</li>`<br>`&nbsp;&nbsp;<li>JavaScript</li>`<br>`&nbsp;&nbsp;<li>Java Web</li>`<br>`</ul>` | - HTML básico<br>- CSS estilos<br>- JavaScript<br>- Java Web |
+
 
 
 ### 🔗 Enlaces
