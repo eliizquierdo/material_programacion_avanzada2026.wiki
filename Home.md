@@ -6,14 +6,17 @@
   - [Introducción a Maven](S3.1.2‐Introducción-a-Maven)
   - [Archivos JSP](S3.1.3‐Archivos-jsp)
  
-**Tema 2: Ejemplo de proyecto Java Web utilizando MVC**
+**Tema 2: Modelo Vista Controlador (MVC)**
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
  - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐Ejemplo-de-proyecto-básico-con-MVC)   
    - [VISTA-index](s3.2.2‐vista1‐index)
    - [VISTA- Agregar Persona](s3.2.2‐vista2‐agregar-persona)
    - [VISTA- Listar Personas](s3.2.2‐vista3‐listar-personas)
+   - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4-PersonaControladorServlet)
+   - [MODELO- DAO](s3.2.2‐5-PersonaDAO)
+   - [MODELO- VO](s3.2.2‐6-PersonaVO)
 
-**Tema 3: Crear un CRUD (con conexión a BD)**
+**Tema 3: Conexión a Base de Datos**
 
 **ANEXOS**
 - [Instalación en otro sistema operativo](S3.5%E2%80%90Anexo1%E2%80%90-Instalaci%C3%B3n-en-otro-sistema-operativo)
