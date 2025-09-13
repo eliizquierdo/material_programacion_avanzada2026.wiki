@@ -51,7 +51,12 @@
 
 | Código | Resultado |
 |--------|-----------|
-| ```html<br><ul><br>    <li>HTML básico</li><br>    <li>CSS estilos</li><br>    <li>JavaScript</li><br>    <li>Java Web</li><br></ul><br>``` | - HTML básico<br>- CSS estilos<br>- JavaScript<br>- Java Web |
+| ```html<br><ul><br>    
+<li>HTML básico</li><br>
+<li>CSS estilos</li><br>
+<li>JavaScript</li><br>
+<li>Java Web</li>
+<br></ul><br>``` | - HTML básico<br>- CSS estilos<br>- JavaScript<br>- Java Web |
 
 ### 🔢 Listas Ordenadas
 
