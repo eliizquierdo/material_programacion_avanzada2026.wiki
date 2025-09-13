@@ -16,6 +16,7 @@
    - [VISTA- Listar Personas](s3.2.2‐3vista‐listar-personas)
    - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4PersonaControladorServlet)
    - [MODELO- DAO/VO](s3.2.2‐5PersonaDAO‐VO)
+   
    **Fase 2**
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2‐6PersonaControladorServlet2)
    - [VISTA- Editar Persona](s3.2.2‐7vista‐editar-persona)
