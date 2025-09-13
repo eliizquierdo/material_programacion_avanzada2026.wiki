@@ -9,6 +9,7 @@
 **Tema 2: Modelo Vista Controlador (MVC)**
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
  - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐Ejemplo-de-proyecto-básico-con-MVC)
+
    **Fase 1**
    - [VISTA-index](s3.2.2‐1vista‐index)
    - [VISTA- Agregar Persona](s3.2.2‐2vista‐agregar-persona)  
@@ -16,6 +17,7 @@
    - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4PersonaControladorServlet)
    - [MODELO- DAO/VO](s3.2.2‐5PersonaDAO‐VO)
    - [MODELO- VO](s3.2.2-6PersonaVO)
+
   **Fase 2**
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2-6PersonaVOControlador2)
   
