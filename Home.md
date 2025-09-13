@@ -20,5 +20,5 @@
 **Tema 3: Conexión a Base de Datos**
 
 **ANEXOS**
-- [Instalación en otro sistema operativo](S3.5%E2%80%90Anexo1%E2%80%90-Instalaci%C3%B3n-en-otro-sistema-operativo)
-- [Patron PRG](Patron-PRG)
+- [Instalación en otro sistema operativo](S3.5‐Anexo1)
+- [Patron-PRG](S3.5‐Anexo2)
