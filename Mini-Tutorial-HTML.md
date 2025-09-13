@@ -47,8 +47,19 @@
 
 ## 3. Listas y Enlaces
 
-### 📝 Listas No Ordenadas
+## 📝 Listas No Ordenadas
 
+### Código HTML:
+```html
+<h3>📝 Listas No Ordenadas</h3>
+<ul>
+    <li>HTML básico</li>
+    <li>CSS estilos</li>
+    <li>JavaScript</li>
+    <li>Java Web</li>
+</ul>
+```
+<h3>📝 Listas No Ordenadas</h3>
 <ul>
     <li>HTML básico</li>
     <li>CSS estilos</li>
@@ -56,15 +67,22 @@
     <li>Java Web</li>
 </ul>
 
-Resultado:
-- HTML básico
-- CSS estilos
-- JavaScript
-- Java Web
+---
 
-### 🔢 Listas Ordenadas
+## 🔢 Listas Ordenadas
 
+### Código HTML:
+```html
+<h3>🔢 Listas Ordenadas</h3>
+<ol>
+    <li>Crear archivo HTML</li>
+    <li>Escribir el código</li>
+    <li>Guardar como .html</li>
+    <li>Abrir en navegador</li>
+</ol>
+```
 
+<h3>🔢 Resultado</h3>
 <ol>
     <li>Crear archivo HTML</li>
     <li>Escribir el código</li>
@@ -72,12 +90,7 @@ Resultado:
     <li>Abrir en navegador</li>
 </ol>
 
-Resultado:
-1. Crear archivo HTML
-2. Escribir el código
-3. Guardar como .html
-4. Abrir en navegador
-
+---
 ### 🔗 Enlaces
 
 **Código:**
