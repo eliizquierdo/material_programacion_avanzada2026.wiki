@@ -19,7 +19,7 @@
    - [MODELO- VO](s3.2.2-6PersonaVO)
 
    **Fase 2**
-   - [CONTROLADOR- PersonaControladorServlet2](s3.2.2-6PersonaVOControlador2)
+   - [CONTROLADOR- PersonaControladorServlet2](s3.2.2-6PersonaControladorServlet2)
   
 
 **Tema 3: Conexión a Base de Datos**
