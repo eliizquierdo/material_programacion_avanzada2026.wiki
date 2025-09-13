@@ -49,39 +49,15 @@
 
 ### 📝 Listas No Ordenadas
 
-**Código:**
-```html
-<ul>
-    <li>HTML básico</li>
-    <li>CSS estilos</li>
-    <li>JavaScript</li>
-    <li>Java Web</li>
-</ul>
-```
-
-**Resultado:**
-- HTML básico
-- CSS estilos
-- JavaScript
-- Java Web
+| Código | Resultado |
+|--------|-----------|
+| ```html<br><ul><br>    <li>HTML básico</li><br>    <li>CSS estilos</li><br>    <li>JavaScript</li><br>    <li>Java Web</li><br></ul><br>``` | - HTML básico<br>- CSS estilos<br>- JavaScript<br>- Java Web |
 
 ### 🔢 Listas Ordenadas
 
-**Código:**
-```html
-<ol>
-    <li>Crear archivo HTML</li>
-    <li>Escribir el código</li>
-    <li>Guardar como .html</li>
-    <li>Abrir en navegador</li>
-</ol>
-```
-
-**Resultado:**
-1. Crear archivo HTML
-2. Escribir el código
-3. Guardar como .html
-4. Abrir en navegador
+| Código | Resultado |
+|--------|-----------|
+| ```html<br><ol><br>    <li>Crear archivo HTML</li><br>    <li>Escribir el código</li><br>    <li>Guardar como .html</li><br>    <li>Abrir en navegador</li><br></ol><br>``` | 1. Crear archivo HTML<br>2. Escribir el código<br>3. Guardar como .html<br>4. Abrir en navegador |
 
 ### 🔗 Enlaces
 
