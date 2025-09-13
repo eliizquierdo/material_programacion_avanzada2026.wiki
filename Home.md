@@ -12,7 +12,7 @@
    - [VISTA-index](s3.2.2‐1vista‐index)
    - [VISTA- Agregar Persona](s3.2.2‐2vista‐agregar-persona)  
    - [VISTA- Listar Personas](s3.2.2‐3vista‐listar-personas)
-   - [CONTROLADOR- PersonaControladorServlet](s3.2.2-4PersonaControladorServlet)
+   - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4PersonaControladorServlet)
    - [MODELO- DAO](s3.2.2-5PersonaDAO)
    - [MODELO- VO](s3.2.2-6PersonaVO)
   
