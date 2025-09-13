@@ -11,14 +11,14 @@
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
  - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐0Ejemplo-de-proyecto-básico-con-MVC)
 
-   **Fase 1** 👉 [**Descargar:📦AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/ProyectosZIP/mini-crud0.zip)
+   **Fase 1** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/ProyectosZIP/mini-crud0.zip)
    - [VISTA-index](s3.2.2‐1vista‐index)
    - [VISTA- Agregar Persona](s3.2.2‐2vista‐agregar-persona)  
    - [VISTA- Listar Personas](s3.2.2‐3vista‐listar-personas)
    - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4PersonaControladorServlet)
    - [MODELO- DAO/VO](s3.2.2‐5PersonaDAO‐VO)
    
-   **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/Leeme.md) o 📦  [**AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/mini-crud1.zip)
+   **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/Leeme.md) o   [**AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/mini-crud1.zip)
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2‐6PersonaControladorServlet2)
    - [VISTA- Editar Persona](s3.2.2‐7vista‐editar‐persona)
    - [VISTA- Listar Persona](s3.2.2‐8vista‐listar‐personas)
