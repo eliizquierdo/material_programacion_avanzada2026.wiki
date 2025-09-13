@@ -47,11 +47,10 @@
 
 ## 3. Listas y Enlaces
 
-## 📝 Listas No Ordenadas
+### 📝 Listas No Ordenadas
 
-### Código HTML:
+**Código HTML:**
 ```html
-<h3>📝 Listas No Ordenadas</h3>
 <ul>
     <li>HTML básico</li>
     <li>CSS estilos</li>
@@ -69,11 +68,10 @@
 
 ---
 
-## 🔢 Listas Ordenadas
+### 🔢 Listas Ordenadas
 
-### Código HTML:
+**Código HTML:**
 ```html
-<h3>🔢 Listas Ordenadas</h3>
 <ol>
     <li>Crear archivo HTML</li>
     <li>Escribir el código</li>
