@@ -20,6 +20,8 @@
 
    **Fase 2**
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2-6PersonaControladorServlet2)
+   - [VISTA- Editar Persona](s3.2.2‐7vista‐editar-persona)
+   - [VISTA- Listar Persona](s3.2.2‐8vista‐listar-personas)
   
 
 **Tema 3: Conexión a Base de Datos**
