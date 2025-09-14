@@ -163,7 +163,7 @@
 
 ### ✏️ Campos de Texto
 
-![Cuadros de texto](URL de la imagen)
+![Cuadros de texto](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/S3-2/cuadroTexto.png)
 
 **Tipos de input más usados:**
 - `type="text"` - Texto normal
