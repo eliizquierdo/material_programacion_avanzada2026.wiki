@@ -77,7 +77,7 @@
 
 <table>
   <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 0px;">
+    <td style="width:150px; vertical-align: top; padding-right: 0px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ol&gt;
@@ -88,7 +88,7 @@
         &lt;/ol&gt;
       </code></pre>
     </td>
-    <td style="width:50%; vertical-align: top;">
+    <td style="width:150px; vertical-align: top;">
       <h4>Resultado:</h4>
       <ol>
         <li>Crear archivo HTML</li>
