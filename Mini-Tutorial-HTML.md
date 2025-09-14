@@ -49,12 +49,12 @@
 
 <table style="width:100%">
   <tr>
-    <td colspan="2">
+    <td colspan="2" style="text-align: center;">
       <h4>✍️ Listas No Ordenadas</h4>
     </td>
   </tr>
   <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+    <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ul&gt;
@@ -65,7 +65,7 @@
         &lt;/ul&gt;
       </code></pre>
     </td>
-    <td style="width:50%; vertical-align: top;">
+    <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
       <h4>Resultado:</h4>
       <ul>
         <li>HTML básico</li>
@@ -76,12 +76,12 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td colspan="2" style="text-align: center;">
       <h4>🔢 Listas Ordenadas</h4>
     </td>
   </tr>
   <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+    <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ol&gt;
@@ -92,7 +92,7 @@
         &lt;/ol&gt;
       </code></pre>
     </td>
-    <td style="width:50%; vertical-align: top;">
+    <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
       <h4>Resultado:</h4>
       <ol>
         <li>Crear archivo HTML</li>
@@ -110,57 +110,21 @@
 
 <table style="width:100%">
   <tr>
-    <td colspan="2" style="text-align: center;">
-      <h4>✍️ Listas No Ordenadas</h4>
-    </td>
-  </tr>
-  <tr>
     <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
       <h4>Código:</h4>
       <pre><code>
-        &lt;ul&gt;
-            &lt;li&gt;HTML básico&lt;/li&gt;
-            &lt;li&gt;CSS estilos&lt;/li&gt;
-            &lt;li&gt;JavaScript&lt;/li&gt;
-            &lt;li&gt;Java Web&lt;/li&gt;
-        &lt;/ul&gt;
+        &lt;a href="https://www.google.com"&gt;Ir a Google&lt;/a&gt;&lt;br&gt;
+        &lt;a href="pagina2.html"&gt;Ir a otra página&lt;/a&gt;&lt;br&gt;
+        &lt;a href="#inicio"&gt;Ir al inicio de esta página&lt;/a&gt;
       </code></pre>
     </td>
     <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
       <h4>Resultado:</h4>
       <ul>
-        <li>HTML básico</li>
-        <li>CSS estilos</li>
-        <li>JavaScript</li>
-        <li>Java Web</li>
+        <li><a href="https://www.google.com">Ir a Google</a></li>
+        <li><a href="pagina2.html">Ir a otra página</a></li>
+        <li><a href="#inicio">Ir al inicio de esta página</a></li>
       </ul>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" style="text-align: center;">
-      <h4>🔢 Listas Ordenadas</h4>
-    </td>
-  </tr>
-  <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
-      <h4>Código:</h4>
-      <pre><code>
-        &lt;ol&gt;
-            &lt;li&gt;Crear archivo HTML&lt;/li&gt;
-            &lt;li&gt;Escribir el código&lt;/li&gt;
-            &lt;li&gt;Guardar como .html&lt;/li&gt;
-            &lt;li&gt;Abrir en navegador&lt;/li&gt;
-        &lt;/ol&gt;
-      </code></pre>
-    </td>
-    <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
-      <h4>Resultado:</h4>
-      <ol>
-        <li>Crear archivo HTML</li>
-        <li>Escribir el código</li>
-        <li>Guardar como .html</li>
-        <li>Abrir en navegador</li>
-      </ol>
     </td>
   </tr>
 </table>
@@ -169,15 +133,25 @@
 
 ## 4.🖼️ Imágenes
 
-**Código:**
-```html
-<img src="mi-imagen.jpg" alt="Descripción de la imagen" width="300">
-```
-
-**Atributos importantes:**
-- `src`: Ruta de la imagen
-- `alt`: Texto alternativo (importante para accesibilidad)
-- `width` y `height`: Dimensiones
+<table style="width:100%">
+  <tr>
+    <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
+      <h4>Código:</h4>
+      <pre><code>
+        &lt;img src="mi-imagen.jpg" alt="Descripción de la imagen" width="300"&gt;
+        <br>
+        &lt;b&gt;Atributos importantes:&lt;/b&gt;
+        <br>- &lt;b&gt;src:&lt;/b&gt; Ruta de la imagen
+        <br>- &lt;b&gt;alt:&lt;/b&gt; Texto alternativo (importante para accesibilidad)
+        <br>- &lt;b&gt;width&lt;/b&gt; y &lt;b&gt;height:&lt;/b&gt; Dimensiones
+      </code></pre>
+    </td>
+    <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
+      <h4>Resultado:</h4>
+      <img src="https://via.placeholder.com/300x200.png?text=Imagen+de+ejemplo" alt="Imagen de ejemplo" width="300">
+    </td>
+  </tr>
+</table>
 
 ---
 
