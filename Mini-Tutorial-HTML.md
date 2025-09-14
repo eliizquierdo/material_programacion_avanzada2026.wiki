@@ -50,7 +50,7 @@
 ### 📝 Listas No Ordenadas
 <table style="width:100%">
   <tr>
-    <td style="width:150px; vertical-align: top; padding-right: 5px;">
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ul&gt;
@@ -61,13 +61,13 @@
         &lt;/ul&gt;
       </code></pre>
     </td>
-    <td style="vertical-align: top;">
-      <h4>Resultado:</h4>
+    <td style="width:50%; vertical-align: top;">
+      <h4>Vista Renderizada:</h4>
       <ul>
-        <li>HTML básico         </li>
-        <li>CSS estilos         </li>
-        <li>JavaScript          </li>
-        <li>Java Web            </li>
+        <li>HTML básico</li>
+        <li>CSS estilos</li>
+        <li>JavaScript</li>
+        <li>Java Web</li>
       </ul>
     </td>
   </tr>
