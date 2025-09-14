@@ -163,10 +163,11 @@
 
 ### ✏️ Campos de Texto
 
-<div style="display: flex; justify-content: space-between; align-items: flex-start;">
-    <div style="flex-grow: 1; padding-right: 20px;">
-        <h4>Código:</h4>
-        <pre><code>
+<table style="width:100%">
+  <tr>
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+      <h4>Código:</h4>
+      <pre><code>
 &lt;form action="mi-servlet" method="post"&gt;
     &lt;!-- Campo de texto normal --&gt;
     &lt;label for="nombre"&gt;Nombre completo:&lt;/label&gt;
@@ -182,24 +183,25 @@
     &lt;label for="password"&gt;Contraseña:&lt;/label&gt;
     &lt;input type="password" id="password" name="password" required&gt;
 &lt;/form&gt;
-        </code></pre>
-    </div>
-    <div style="flex-grow: 1; background-color: #ffffff; padding: 20px;">
-        <h4>Resultado:</h4>
-        <form action="mi-servlet" method="post">
-            <label for="nombre">Nombre completo:</label>
-            <input type="text" id="nombre" name="nombre" required>
-            <br><br>
-            
-            <label for="email">Correo electrónico:</label>
-            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
-            <br><br>
-            
-            <label for="password">Contraseña:</label>
-            <input type="password" id="password" name="password" required>
-        </form>
-    </div>
-</div>
+      </code></pre>
+    </td>
+    <td style="width:50%; vertical-align: top; background-color: #ffffff;">
+      <h4>Resultado:</h4>
+      <form action="mi-servlet" method="post">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" required>
+          <br><br>
+          
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+          <br><br>
+          
+          <label for="password">Contraseña:</label>
+          <input type="password" id="password" name="password" required>
+      </form>
+    </td>
+  </tr>
+</table>
 
 **Tipos de input más usados:**
 - `type="text"` - Texto normal
