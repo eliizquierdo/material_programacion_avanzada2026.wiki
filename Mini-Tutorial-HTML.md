@@ -108,17 +108,26 @@
 
 ### 🔗 Enlaces
 
-**Código:**
-```html
-<a href="https://www.google.com">Ir a Google</a><br>
-<a href="pagina2.html">Ir a otra página</a><br>
-<a href="#inicio">Ir al inicio de esta página</a>
-```
-
-**Resultado:**
-- [Ir a Google](https://www.google.com)
-- Ir a otra página
-- Ir al inicio de esta página
+<table style="width:100%">
+  <tr>
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+      <h4>Código:</h4>
+      <pre><code>
+        &lt;a href="https://www.google.com"&gt;Ir a Google&lt;/a&gt;&lt;br&gt;
+        &lt;a href="pagina2.html"&gt;Ir a otra página&lt;/a&gt;&lt;br&gt;
+        &lt;a href="#inicio"&gt;Ir al inicio de esta página&lt;/a&gt;
+      </code></pre>
+    </td>
+    <td style="width:50%; vertical-align: top; background-color: #ffffff;">
+      <h4>Resultado:</h4>
+      <ul>
+        <li><a href="https://www.google.com">Ir a Google</a></li>
+        <li><a href="pagina2.html">Ir a otra página</a></li>
+        <li><a href="#inicio">Ir al inicio de esta página</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
