@@ -48,28 +48,9 @@
 ## 3. Listas y Enlaces
 
 ### 📝 Listas No Ordenadas
-
-**Código:**
-```html
-<ul>
-    <li>HTML básico</li>
-    <li>CSS estilos</li>
-    <li>JavaScript</li>
-    <li>Java Web</li>
-</ul>
-```
-<h3>📝 Listas No Ordenadas</h3>
-<ul>
-    <li>HTML básico</li>
-    <li>CSS estilos</li>
-    <li>JavaScript</li>
-    <li>Java Web</li>
-</ul>
-
----
 <table style="width:100%">
   <tr>
-    <td style="vertical-align: top; padding-right: 20px;">
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ul&gt;
@@ -80,7 +61,7 @@
         &lt;/ul&gt;
       </code></pre>
     </td>
-    <td style="vertical-align: top;">
+    <td style="width:50%; vertical-align: top;">
       <h4>Vista Renderizada:</h4>
       <ul>
         <li>HTML básico</li>
@@ -91,6 +72,7 @@
     </td>
   </tr>
 </table>
+
 
 ### 🔢 Listas Ordenadas
 
