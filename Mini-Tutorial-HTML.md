@@ -62,7 +62,7 @@
       </code></pre>
     </td>
     <td style="width:50%; vertical-align: top;">
-      <h4>Vista Renderizada:</h4>
+      <h4>Resultado:</h4>
       <ul>
         <li>HTML básico</li>
         <li>CSS estilos</li>
@@ -75,24 +75,30 @@
 
 ### 🔢 Listas Ordenadas
 
-**Código:**
-```html
-<ol>
-    <li>Crear archivo HTML</li>
-    <li>Escribir el código</li>
-    <li>Guardar como .html</li>
-    <li>Abrir en navegador</li>
-</ol>
-```
-
-<h3>🔢 Resultado</h3>
-<ol>
-    <li>Crear archivo HTML</li>
-    <li>Escribir el código</li>
-    <li>Guardar como .html</li>
-    <li>Abrir en navegador</li>
-</ol>
-
+<table style="width:100%">
+  <tr>
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+      <h4>Código:</h4>
+      <pre><code>
+        &lt;ol&gt;
+            &lt;li&gt;Crear archivo HTML&lt;/li&gt;
+            &lt;li&gt;Escribir el código&lt;/li&gt;
+            &lt;li&gt;Guardar como .html&lt;/li&gt;
+            &lt;li&gt;Abrir en navegador&lt;/li&gt;
+        &lt;/ol&gt;
+      </code></pre>
+    </td>
+    <td style="width:50%; vertical-align: top;">
+      <h4>Resultado:</h4>
+      <ol>
+        <li>Crear archivo HTML</li>
+        <li>Escribir el código</li>
+        <li>Guardar como .html</li>
+        <li>Abrir en navegador</li>
+      </ol>
+    </td>
+  </tr>
+</table>
 ---
 ### 🔗 Enlaces
 
