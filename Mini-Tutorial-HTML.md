@@ -49,6 +49,11 @@
 
 <table style="width:100%">
   <tr>
+    <td colspan="2">
+      <h4>✍️ Listas No Ordenadas</h4>
+    </td>
+  </tr>
+  <tr>
     <td style="width:50%; vertical-align: top; padding-right: 20px;">
       <h4>Código:</h4>
       <pre><code>
@@ -68,6 +73,11 @@
         <li>JavaScript</li>
         <li>Java Web</li>
       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h4>🔢 Listas Ordenadas</h4>
     </td>
   </tr>
   <tr>
@@ -91,18 +101,6 @@
         <li>Abrir en navegador</li>
       </ol>
     </td>
-  </tr>
-  <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px;">
-      </td>
-    <td style="width:50%; vertical-align: top;">
-      </td>
-  </tr>
-  <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px;">
-      </td>
-    <td style="width:50%; vertical-align: top;">
-      </td>
   </tr>
 </table>
 
