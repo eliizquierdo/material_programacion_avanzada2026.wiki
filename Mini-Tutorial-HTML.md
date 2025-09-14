@@ -138,7 +138,7 @@
     <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
       <h4>Código:</h4>
       <pre><code>
-        &lt;img src="https://github.com/eliizquierdo/material-programacion-avanzada/raw/main/S3-2/html5.png" alt="Descripción de la imagen" width="300"&gt;
+        &lt;img src="mi-imagen.jpg" alt="Descripción de la imagen" width="300"&gt;
         <br>
         &lt;b&gt;Atributos importantes:&lt;/b&gt;
         <br>- &lt;b&gt;src:&lt;/b&gt; Ruta de la imagen
@@ -148,11 +148,10 @@
     </td>
     <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
       <h4>Resultado:</h4>
-      <img src="https://via.placeholder.com/300x200.png?text=Imagen+de+ejemplo" alt="Imagen de ejemplo" width="300">
+      <img src="https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/S3-2/html5.png" alt="HTML5" width="300">
     </td>
   </tr>
 </table>
-
 ---
 
 ## 5. Formularios Básicos (¡Muy Importante para Java Web!)
