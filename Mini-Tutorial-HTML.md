@@ -75,9 +75,9 @@
 
 ### 🔢 Listas Ordenadas
 
-<table style="width:100%">
+<table>
   <tr>
-    <td style="width:30%; vertical-align: top; padding-right: 0px;">
+    <td style="width:50%; vertical-align: top; padding-right: 0px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ol&gt;
