@@ -47,7 +47,6 @@
 
 ## 3. Listas y Enlaces
 
-### 📝 Listas No Ordenadas
 <table style="width:100%">
   <tr>
     <td style="width:50%; vertical-align: top; padding-right: 20px;">
@@ -71,13 +70,8 @@
       </ul>
     </td>
   </tr>
-</table>
-
-### 🔢 Listas Ordenadas
-
-<table>
   <tr>
-    <td style="width:150px; vertical-align: top; padding-right: 0px;">
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ol&gt;
@@ -88,7 +82,7 @@
         &lt;/ol&gt;
       </code></pre>
     </td>
-    <td style="width:150px; vertical-align: top;">
+    <td style="width:50%; vertical-align: top;">
       <h4>Resultado:</h4>
       <ol>
         <li>Crear archivo HTML</li>
@@ -97,6 +91,18 @@
         <li>Abrir en navegador</li>
       </ol>
     </td>
+  </tr>
+  <tr>
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+      </td>
+    <td style="width:50%; vertical-align: top;">
+      </td>
+  </tr>
+  <tr>
+    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+      </td>
+    <td style="width:50%; vertical-align: top;">
+      </td>
   </tr>
 </table>
 
