@@ -164,7 +164,7 @@
 ### ✏️ Campos de Texto
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/S3-2/cuadroTexto.png?raw=true" alt="Cuadros de texto" width="800">            
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/S3-2/cuadroTexto.png?raw=true" alt="Cuadros de texto" width="1000">            
 </p>
 
 **Tipos de input más usados:**
