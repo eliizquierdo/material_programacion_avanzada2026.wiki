@@ -49,7 +49,7 @@
 
 <table style="width:100%">
   <tr>
-    <td style="width:150px; vertical-align: top; padding-right: 20px;">
+    <td style="width:150px; vertical-align: top; padding-right: 5px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ul&gt;
