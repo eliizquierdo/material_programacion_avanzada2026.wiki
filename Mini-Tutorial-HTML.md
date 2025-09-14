@@ -67,21 +67,30 @@
 </ul>
 
 ---
-<pre><code>
-<ul>
-    <li>HTML básico</li>
-    <li>CSS estilos</li>
-    <li>JavaScript</li>
-    <li>Java Web</li>
-</ul>
-</code></pre>
-
----
-
-* HTML básico
-* CSS estilos
-* JavaScript
-* Java Web
+<table style="width:100%">
+  <tr>
+    <td style="vertical-align: top; padding-right: 20px;">
+      <h4>Código:</h4>
+      <pre><code>
+        &lt;ul&gt;
+            &lt;li&gt;HTML básico&lt;/li&gt;
+            &lt;li&gt;CSS estilos&lt;/li&gt;
+            &lt;li&gt;JavaScript&lt;/li&gt;
+            &lt;li&gt;Java Web&lt;/li&gt;
+        &lt;/ul&gt;
+      </code></pre>
+    </td>
+    <td style="vertical-align: top;">
+      <h4>Vista Renderizada:</h4>
+      <ul>
+        <li>HTML básico</li>
+        <li>CSS estilos</li>
+        <li>JavaScript</li>
+        <li>Java Web</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### 🔢 Listas Ordenadas
 
