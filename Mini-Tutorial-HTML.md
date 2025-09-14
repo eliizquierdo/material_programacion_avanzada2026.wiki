@@ -110,10 +110,8 @@
 
 **Código:**
 ```html
-<a href="https://www.google.com">Ir a Google</a>
-<br>
-<a href="pagina2.html">Ir a otra página</a>
-<br>
+<a href="https://www.google.com">Ir a Google</a><br>
+<a href="pagina2.html">Ir a otra página</a><br>
 <a href="#inicio">Ir al inicio de esta página</a>
 ```
 
