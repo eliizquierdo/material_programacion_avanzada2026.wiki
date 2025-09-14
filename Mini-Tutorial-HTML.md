@@ -61,7 +61,7 @@
       </code></pre>
     </td>
     <td style="vertical-align: top;">
-      <h4>Vista Renderizada:</h4>
+      <h4>     Vista Renderizada:     </h4>
       <ul>
         <li>HTML básico</li>
         <li>CSS estilos</li>
