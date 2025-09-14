@@ -67,6 +67,9 @@
 </ul>
 
 ---
+| Código | Vista Renderizada |
+| :--- | :--- |
+| ```html<br><ul><br>&nbsp;&nbsp;&nbsp;&nbsp;<li>HTML básico</li><br>&nbsp;&nbsp;&nbsp;&nbsp;<li>CSS estilos</li><br>&nbsp;&nbsp;&nbsp;&nbsp;<li>JavaScript</li><br>&nbsp;&nbsp;&nbsp;&nbsp;<li>Java Web</li><br></ul><br>``` | <ul><li>HTML básico</li><li>CSS estilos</li><li>JavaScript</li><li>Java Web</li></ul> |
 
 ### 🔢 Listas Ordenadas
 
