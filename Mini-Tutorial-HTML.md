@@ -165,27 +165,27 @@
 
 <table style="width:100%">
   <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px; text-align: center;">
+    <td style="width:50%; vertical-align: top; padding: 20px;">
       <h4>Código:</h4>
       <pre><code>
-        &lt;form action="mi-servlet" method="post"&gt;
-            &lt;!-- Campo de texto normal --&gt;
-            &lt;label for="nombre"&gt;Nombre completo:&lt;/label&gt;
-            &lt;input type="text" id="nombre" name="nombre" required&gt;
-            &lt;br&gt;&lt;br&gt;
-            
-            &lt;!-- Campo de email --&gt;
-            &lt;label for="email"&gt;Correo electrónico:&lt;/label&gt;
-            &lt;input type="email" id="email" name="email" placeholder="ejemplo@correo.com"&gt;
-            &lt;br&gt;&lt;br&gt;
-            
-            &lt;!-- Campo de contraseña --&gt;
-            &lt;label for="password"&gt;Contraseña:&lt;/label&gt;
-            &lt;input type="password" id="password" name="password" required&gt;
-        &lt;/form&gt;
+&lt;form action="mi-servlet" method="post"&gt;
+    &lt;!-- Campo de texto normal --&gt;
+    &lt;label for="nombre"&gt;Nombre completo:&lt;/label&gt;
+    &lt;input type="text" id="nombre" name="nombre" required&gt;
+    &lt;br&gt;&lt;br&gt;
+    
+    &lt;!-- Campo de email --&gt;
+    &lt;label for="email"&gt;Correo electrónico:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" placeholder="ejemplo@correo.com"&gt;
+    &lt;br&gt;&lt;br&gt;
+    
+    &lt;!-- Campo de contraseña --&gt;
+    &lt;label for="password"&gt;Contraseña:&lt;/label&gt;
+    &lt;input type="password" id="password" name="password" required&gt;
+&lt;/form&gt;
       </code></pre>
     </td>
-    <td style="width:50%; vertical-align: top; background-color: #ffffff;">
+    <td style="width:50%; vertical-align: top; padding: 20px;">
       <h4>Resultado:</h4>
       <form action="mi-servlet" method="post">
           <label for="nombre">Nombre completo:</label>
