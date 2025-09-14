@@ -77,7 +77,7 @@
 
 <table style="width:100%">
   <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px;">
+    <td style="width:30%; vertical-align: top; padding-right: 20px;">
       <h4>Código:</h4>
       <pre><code>
         &lt;ol&gt;
