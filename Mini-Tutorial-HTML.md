@@ -161,90 +161,19 @@
 > - Procesar información en JSP
 > - Crear aplicaciones interactivas
 
+**Código**
+<pre><code>
+ <form action="#" method="get">
+        <!-- Texto simple -->
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario" placeholder="Ingrese su usuario" />
+ </code></pre>
+
 ### ✏️ Campos de Texto
 
 
 ------------
-<table style="width:100%">
-  <tr>
-    <td style="width:50%; vertical-align: top; padding-right: 20px;">
-      <h4>Código:</h4>
-      <pre><code>
-&lt;!DOCTYPE html&gt;
-&lt;html lang="es"&gt;
-&lt;head&gt;
-    &lt;meta charset="UTF-8" /&gt;
-    &lt;title&gt;Ejemplos de Formulario&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;Formulario de ejemplo&lt;/h1&gt;
-    &lt;form action="#" method="get"&gt;
-        &lt;!-- Texto simple --&gt;
-        &lt;label for="usuario"&gt;Usuario:&lt;/label&gt;
-        &lt;input type="text" id="usuario" name="usuario" placeholder="Ingrese su usuario" /&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Número con min, max y step --&gt;
-        &lt;label for="edad"&gt;Edad:&lt;/label&gt;
-        &lt;input type="number" id="edad" name="edad" min="0" max="120" step="1" /&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Password --&gt;
-        &lt;label for="clave"&gt;Contraseña:&lt;/label&gt;
-        &lt;input type="password" id="clave" name="clave" required /&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Email --&gt;
-        &lt;label for="correo"&gt;Correo:&lt;/label&gt;
-        &lt;input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" /&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Fecha --&gt;
-        &lt;label for="fecha"&gt;Fecha de nacimiento:&lt;/label&gt;
-        &lt;input type="date" id="fecha" name="fecha" /&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Radio --&gt;
-        &lt;p&gt;Género:&lt;/p&gt;
-        &lt;input type="radio" id="masc" name="genero" value="M" /&gt;
-        &lt;label for="masc"&gt;Masculino&lt;/label&gt;
-        &lt;input type="radio" id="fem" name="genero" value="F" /&gt;
-        &lt;label for="fem"&gt;Femenino&lt;/label&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Checkbox --&gt;
-        &lt;p&gt;Intereses:&lt;/p&gt;
-        &lt;input type="checkbox" id="musica" name="interes" value="musica" /&gt;
-        &lt;label for="musica"&gt;Música&lt;/label&gt;
-        &lt;input type="checkbox" id="deporte" name="interes" value="deporte" /&gt;
-        &lt;label for="deporte"&gt;Deporte&lt;/label&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Lista desplegable --&gt;
-        &lt;label for="pais"&gt;País:&lt;/label&gt;
-        &lt;select id="pais" name="pais"&gt;
-            &lt;option value=""&gt;Seleccione...&lt;/option&gt;
-            &lt;option value="UY"&gt;Uruguay&lt;/option&gt;
-            &lt;option value="AR"&gt;Argentina&lt;/option&gt;
-            &lt;option value="BR"&gt;Brasil&lt;/option&gt;
-        &lt;/select&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Área de texto --&gt;
-        &lt;label for="comentarios"&gt;Comentarios:&lt;/label&gt;&lt;br /&gt;
-        &lt;textarea id="comentarios" name="comentarios" rows="4" cols="40"&gt;&lt;/textarea&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Subir archivo --&gt;
-        &lt;label for="archivo"&gt;Subir archivo:&lt;/label&gt;
-        &lt;input type="file" id="archivo" name="archivo" /&gt;
-        &lt;br&gt;&lt;br&gt;
-        &lt;!-- Botones --&gt;
-        &lt;input type="submit" value="Enviar formulario" /&gt;
-        &lt;input type="reset" value="Borrar todo" /&gt;
-        &lt;button type="button" onclick="alert('Botón normal presionado')"&gt;Botón JS&lt;/button&gt;
-    &lt;/form&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-      </code></pre>
-    </td>
-    <td style="width:50%; vertical-align: top; background-color: #ffffff; padding: 20px;">
-      <h4>Resultado:</h4>
-      <img src="https://via.placeholder.com/600x400.png?text=Imagen+de+ejemplo" alt="Una imagen de ejemplo" style="max-width:100%; height:auto;">
-    </td>
-  </tr>
-</table>
+
 ------------
 
 **Tipos de input más usados:**
