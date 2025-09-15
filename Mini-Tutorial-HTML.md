@@ -247,7 +247,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <br><br>
         
         <p>¿Qué materias te interesan más?</p>
-        <input type="checkbox" id="matematicas" name="materias" value="matematicas">          <!-- input tipo checkbox-->
+        <input type="checkbox" id="matematicas" name="materias" value="matematicas">       <!-- input tipo checkbox-->
         <label for="matematicas">Matemáticas</label>
         <br>
         
@@ -261,10 +261,9 @@ Cada <option> dentro del <select> representa una opción de la lista.
         
         <label for="comentarios">Comentarios adicionales:</label>
         <br>
-        <textarea id="comentarios" name="comentarios"         <!-- textArea-->
-                  rows="4" cols="50" 
-                  placeholder="Cuéntanos algo más sobre ti...">
-        </textarea>
+        <textarea id="comentarios" name="comentarios" rows="4" cols="50" 
+        placeholder="Cuéntanos algo más sobre ti...">     
+        </textarea>      <!-- textArea-->
         <br><br>
         
         <!-- Términos y botones -->
