@@ -162,22 +162,37 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 
 ```html
 <form action="/procesar-formulario" method="post">
-  <label for="nombre">Nombre:</label><br>
-  <input type="text" id="nombre" name="nombre"><br><br>
-  
-  <label for="email">Correo electrónico:</label><br>
-  <input type="email" id="email" name="email"><br><br>
-  
-  <input type="submit" value="Enviar">
+  Cuerpo del formulario
 </form>
 ```
+### Elementos más comunes:
 
-**Tipos de input más usados:**
-- `type="text"` - Texto normal
-- `type="email"` - Correo electrónico (con validación)
-- `type="password"` - Contraseña (oculta el texto)
-- `type="number"` - Solo números
-- `type="date"` - Selector de fecha
+**1. `<form>`**
+* **Definición:** El contenedor principal del formulario. Todo lo que esté dentro de esta etiqueta será considerado parte del formulario.
+* **Atributos importantes:**
+    * **`action`**: La URL a la que se enviará la información del formulario.
+    * **`method`**: El método HTTP para enviar los datos, siendo los más comunes `post` y `get`.
+
+**2. `<input>`**
+* **Definición:** El elemento más versátil, usado para crear diferentes tipos de campos de entrada. El tipo de campo se especifica con el atributo **`type`**.
+* **Tipos comunes de `type`:**
+    * **`text`**: Para texto de una sola línea.
+    * **`number`**: Solo números
+    * **`date`**: Selector de fecha
+    * **`email`**: Para correos electrónicos.
+    * **`password`**: Oculta los caracteres al escribir.
+    * **`radio`**: Para opciones excluyentes.
+    * **`checkbox`**: Para opciones múltiples.
+    * **`submit`**: Crea un botón para enviar el formulario.
+
+**3. `<label>`**
+* **Definición:** Asocia un texto descriptivo con un campo de entrada.
+* **Atributo importante:**
+    * **`for`**: Debe tener el mismo valor que el atributo **`id`** del campo `<input>` al que se asocia. Esto mejora la accesibilidad.
+
+**4. `<button>`**
+* **Definición:** Crea un botón interactivo. Se usa a menudo para el envío del formulario. A diferencia de `<input type="submit">`, un `<button>` puede contener otros elementos como imágenes o texto con formato.
+
 
 **Otros elementos de los formularios:**
 
