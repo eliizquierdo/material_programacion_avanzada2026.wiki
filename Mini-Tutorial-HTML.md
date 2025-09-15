@@ -277,7 +277,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
 </body>
 </html>
 ```
-
+![Ejemplo de formulario](https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/S3-2/ejFormulario.png)
 ---
 
 ## 7. Prácticas y Ejercicios
@@ -299,10 +299,10 @@ Crea un formulario que incluya:
 - Botones de enviar y limpiar
 
 ### 🎯 Ejercicio 3: Página con Imágenes
-- Agrega una imagen de tu colegio
+- Agrega una imagen de la utu
 - Crea enlaces de navegación a diferentes secciones  
 - Organiza todo con títulos y párrafos
-- Incluye una lista con información del colegio
+- Incluye una lista con información de la utu
 
 ---
 
@@ -314,30 +314,6 @@ Crea un formulario que incluya:
 > - **JSP:** Páginas HTML que pueden incluir código Java directamente
 > - **Formularios:** Los datos se envían a servlets para procesarse en Java
 > - **Respuestas:** Los servlets devuelven HTML personalizado al navegador
-
-### Ejemplo de conexión:
-
-**HTML (lo que acabas de aprender):**
-```html
-<form action="/mi-app/ProcesarLogin" method="post">
-    <input type="text" name="usuario" placeholder="Usuario">
-    <input type="password" name="password" placeholder="Contraseña">
-    <input type="submit" value="Iniciar Sesión">
-</form>
-```
-
-**Java Servlet (lo que verás próximamente):**
-```java
-// El servlet recibe los datos del formulario HTML
-String usuario = request.getParameter("usuario");
-String password = request.getParameter("password");
-
-// Procesa los datos...
-if (validarUsuario(usuario, password)) {
-    // Genera HTML de respuesta
-    response.getWriter().println("<h1>¡Bienvenido " + usuario + "!</h1>");
-}
-```
 
 ---
 
