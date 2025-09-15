@@ -188,15 +188,6 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 
 * **Definición:** Es una etiqueta independiente que se usa para crear un campo donde el usuario puede escribir varias líneas de texto. Es ideal para comentarios, mensajes largos o descripciones.
 
-**Código:**
-```html
-<label for="comentarios">Comentarios:</label>
-<textarea id="comentarios" name="comentarios" 
-          rows="4" cols="50" 
-          placeholder="Escribe tus comentarios aquí...">
-</textarea>
-```
-
 **5. `<Lista Desplegable (Select)>`**
 
 * **Definición:** Se crean usando una combinación de etiquetas:
@@ -204,19 +195,6 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 El <select> define la lista desplegable en sí.
 
 Cada <option> dentro del <select> representa una opción de la lista.
-
-**Código:**
-```html
-<label for="pais">País de origen:</label>
-<select id="pais" name="pais" required>
-    <option value="">Selecciona tu país...</option>
-    <option value="mx">México</option>
-    <option value="co">Colombia</option>
-    <option value="ar">Argentina</option>
-    <option value="pe">Perú</option>
-    <option value="cl">Chile</option>
-</select>
-```
 
 ---
 
@@ -240,19 +218,19 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <input type="text" id="nombre" name="nombre" required>
         <br><br>
         
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
+        <label for="email">Email:</label>                        <!-- Etiqueta -->
+        <input type="email" id="email" name="email" required>    <!-- input tipo email-->
         <br><br>
         
         <label for="edad">Edad:</label>
-        <input type="number" id="edad" name="edad" min="15" max="25">
+        <input type="number" id="edad" name="edad" min="15" max="25">      <!-- input tipo number-->
         <br><br>
         
         <!-- Información académica -->
         <h2>Información Académica</h2>
         
         <label for="grado">Grado:</label>
-        <select id="grado" name="grado" required>
+        <select id="grado" name="grado" required>      <!-- Lista desplegable-->
             <option value="">Selecciona...</option>
             <option value="10">Décimo</option>
             <option value="11">Undécimo</option>
@@ -260,7 +238,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <br><br>
         
         <p>¿Qué modalidad prefieres?</p>
-        <input type="radio" id="presencial" name="modalidad" value="presencial">
+        <input type="radio" id="presencial" name="modalidad" value="presencial">       <!-- input tipo radio button-->
         <label for="presencial">Presencial</label>
         <br>
         
@@ -269,7 +247,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <br><br>
         
         <p>¿Qué materias te interesan más?</p>
-        <input type="checkbox" id="matematicas" name="materias" value="matematicas">
+        <input type="checkbox" id="matematicas" name="materias" value="matematicas">          <!-- input tipo checkbox-->
         <label for="matematicas">Matemáticas</label>
         <br>
         
@@ -283,7 +261,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
         
         <label for="comentarios">Comentarios adicionales:</label>
         <br>
-        <textarea id="comentarios" name="comentarios" 
+        <textarea id="comentarios" name="comentarios"         <!-- textArea-->
                   rows="4" cols="50" 
                   placeholder="Cuéntanos algo más sobre ti...">
         </textarea>
@@ -294,8 +272,8 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <label for="acepto">Acepto los términos y condiciones</label>
         <br><br>
         
-        <input type="submit" value="Registrarme">
-        <input type="reset" value="Limpiar Formulario">
+        <input type="submit" value="Registrarme">       <!-- Botón de envio-->
+        <input type="reset" value="Limpiar Formulario">      <!-- Botón de reset-->
     </form>
 </body>
 </html>
