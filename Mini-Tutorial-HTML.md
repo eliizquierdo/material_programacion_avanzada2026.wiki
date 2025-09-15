@@ -156,22 +156,26 @@
 
 ## 5. Formularios Básicos (¡Muy Importante para Java Web!)
 
-> **🚀 Los formularios son CLAVE para:**
-> - Enviar datos a servlets
-> - Procesar información en JSP
-> - Crear aplicaciones interactivas
+---
 
-**Código**
-<pre><code>
- <form action="#" method="get">
-        <!-- Texto simple -->
-        <label for="usuario">Usuario:</label>
-        <input type="text" id="usuario" name="usuario" placeholder="Ingrese su usuario" />
- </code></pre>
+## 5. Formularios 📝
 
-### ✏️ Campos de Texto
+Los formularios en HTML se usan para **recopilar información del usuario**. Son esenciales para páginas que necesitan interacción, como formularios de contacto, registros de usuario o campos de búsqueda. Se definen con la etiqueta `<form>`.
 
+El código de un formulario siempre va dentro de la etiqueta `<form>` y sus elementos más comunes son las etiquetas `<input>`, `<label>` y `<button>`.
 
+### Código:
+
+```html
+<form action="/procesar-formulario" method="post">
+  <label for="nombre">Nombre:</label><br>
+  <input type="text" id="nombre" name="nombre"><br><br>
+  
+  <label for="email">Correo electrónico:</label><br>
+  <input type="email" id="email" name="email"><br><br>
+  
+  <input type="submit" value="Enviar">
+</form>
 ------------
 
 ------------
