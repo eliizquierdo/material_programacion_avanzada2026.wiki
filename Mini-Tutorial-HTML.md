@@ -156,13 +156,7 @@
 
 ## 5. Formularios Básicos (¡Muy Importante para Java Web!)
 
----
-
-## 5. Formularios 📝
-
 Los formularios en HTML se usan para **recopilar información del usuario**. Son esenciales para páginas que necesitan interacción, como formularios de contacto, registros de usuario o campos de búsqueda. Se definen con la etiqueta `<form>`.
-
-El código de un formulario siempre va dentro de la etiqueta `<form>` y sus elementos más comunes son las etiquetas `<input>`, `<label>` y `<button>`.
 
 ### Código:
 
@@ -176,9 +170,7 @@ El código de un formulario siempre va dentro de la etiqueta `<form>` y sus elem
   
   <input type="submit" value="Enviar">
 </form>
-------------
-
-------------
+```html
 
 **Tipos de input más usados:**
 - `type="text"` - Texto normal
@@ -186,6 +178,8 @@ El código de un formulario siempre va dentro de la etiqueta `<form>` y sus elem
 - `type="password"` - Contraseña (oculta el texto)
 - `type="number"` - Solo números
 - `type="date"` - Selector de fecha
+
+**Otros elementos de los formularios:**
 
 ### 📝 Área de Texto
 
