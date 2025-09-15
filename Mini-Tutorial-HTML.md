@@ -171,7 +171,7 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 * **Definición:** El contenedor principal del formulario. Todo lo que esté dentro de esta etiqueta será considerado parte del formulario.
 * **Atributos importantes:**
     * **`action`**: La URL a la que se enviará la información del formulario.
-    * **`method`**: El método HTTP para enviar los datos, siendo los más comunes `post` y `get`.
+    * **`method`**: El método HTTP para enviar los datos, siendo los más comunes `post` (para datos sensibles o grandes) y `get` (para búsquedas).
 
 **2. `<input>`**
 * **Definición:** El elemento más versátil, usado para crear diferentes tipos de campos de entrada. El tipo de campo se especifica con el atributo **`type`**.
