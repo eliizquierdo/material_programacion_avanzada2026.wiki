@@ -163,7 +163,7 @@
 
 ### ✏️ Campos de Texto
 
-[<script src="https://gist.github.com/eliizquierdo/36b3581625e5bdbf15bec8fbfde624a9.js"></script>](https://gist.github.com/eliizquierdo/36b3581625e5bdbf15bec8fbfde624a9)
+https://gist.github.com/eliizquierdo/36b3581625e5bdbf15bec8fbfde624a9
 ------------
 <table style="width:100%">
   <tr>
