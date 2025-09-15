@@ -190,13 +190,8 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 * **Atributo importante:**
     * **`for`**: Debe tener el mismo valor que el atributo **`id`** del campo `<input>` al que se asocia. Esto mejora la accesibilidad.
 
-**4. `<button>`**
-* **Definición:** Crea un botón interactivo. Se usa a menudo para el envío del formulario. A diferencia de `<input type="submit">`, un `<button>` puede contener otros elementos como imágenes o texto con formato.
 
-
-**Otros elementos de los formularios:**
-
-### 📝 Área de Texto
+**4. `<Área de Texto>`**
 
 **Código:**
 ```html
@@ -207,7 +202,7 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 </textarea>
 ```
 
-### 📋 Lista Desplegable (Select)
+**5. `<Lista Desplegable (Select)>`**
 
 **Código:**
 ```html
@@ -221,65 +216,6 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
     <option value="cl">Chile</option>
 </select>
 ```
-
-### 🔘 Radio Buttons (Solo una opción)
-
-**Código:**
-```html
-<p>¿Cuál es tu nivel?</p>
-<input type="radio" id="principiante" name="nivel" value="principiante">
-<label for="principiante">Principiante</label>
-<br>
-
-<input type="radio" id="intermedio" name="nivel" value="intermedio">
-<label for="intermedio">Intermedio</label>
-<br>
-
-<input type="radio" id="avanzado" name="nivel" value="avanzado">
-<label for="avanzado">Avanzado</label>
-```
-
-> **💡 Importante:** Todos los radio buttons del mismo grupo deben tener el mismo `name`.
-
-### ☑️ Checkboxes (Múltiples opciones)
-
-**Código:**
-```html
-<p>¿Qué tecnologías te interesan? (puedes elegir varias)</p>
-
-<input type="checkbox" id="html" name="tecnologias" value="html">
-<label for="html">HTML</label>
-<br>
-
-<input type="checkbox" id="css" name="tecnologias" value="css">
-<label for="css">CSS</label>
-<br>
-
-<input type="checkbox" id="javascript" name="tecnologias" value="javascript">
-<label for="javascript">JavaScript</label>
-<br>
-
-<input type="checkbox" id="java" name="tecnologias" value="java">
-<label for="java">Java</label>
-<br><br>
-
-<input type="checkbox" id="acepto" name="acepto" required>
-<label for="acepto">Acepto los términos y condiciones</label>
-```
-
-### 🚀 Botones
-
-**Código:**
-```html
-<input type="submit" value="Enviar Formulario">
-<input type="reset" value="Limpiar Todo">
-<button type="button" onclick="alert('¡Hola!')">Botón Personalizado</button>
-```
-
-**Tipos de botones:**
-- `type="submit"` - Envía el formulario
-- `type="reset"` - Limpia todos los campos
-- `type="button"` - Botón personalizado (necesita JavaScript)
 
 ---
 
