@@ -5,7 +5,7 @@
 **Tema 1: Manejo básico de Java Web con VSCode y Maven**
   - [Preparación del entorno](S3.1.1‐Preparación-del-entorno)
   - [Introducción a Maven](S3.1.2‐Introducción-a-Maven)
-  - [¿Qué es un archivo JSP](S3.1.3‐Archivos-jsp)
+  - [¿Qué es un archivo JSP?](S3.1.3‐Archivos-jsp)
   - [¿Qué es un Servlet?](S3.1.4‐Servlet)
  
 **Tema 2: Modelo Vista Controlador (MVC)**
