@@ -238,7 +238,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <br><br>
         
         <p>¿Qué modalidad prefieres?</p>
-        <input type="radio" id="presencial" name="modalidad" value="presencial">       <!-- input tipo radio button-->
+        <input type="radio" id="presencial" name="modalidad" value="presencial">    <!-- input tipo radio button-->
         <label for="presencial">Presencial</label>
         <br>
         
@@ -247,7 +247,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
         <br><br>
         
         <p>¿Qué materias te interesan más?</p>
-        <input type="checkbox" id="matematicas" name="materias" value="matematicas">       <!-- input tipo checkbox-->
+        <input type="checkbox" id="matematicas" name="materias" value="matematicas">    <!-- input tipo checkbox-->
         <label for="matematicas">Matemáticas</label>
         <br>
         
