@@ -240,64 +240,7 @@
     </td>
     <td style="width:50%; vertical-align: top; background-color: #ffffff; padding: 20px;">
       <h4>Resultado:</h4>
-      <!DOCTYPE html>
-      <html lang="es">
-      <head>
-          <meta charset="UTF-8" />
-          <title>Ejemplos de Formulario</title>
-      </head>
-      <body>
-          <h1>Formulario de ejemplo</h1>
-          <form action="#" method="get">
-              <label for="usuario">Usuario:</label>
-              <input type="text" id="usuario" name="usuario" placeholder="Ingrese su usuario" />
-              <br><br>
-              <label for="edad">Edad:</label>
-              <input type="number" id="edad" name="edad" min="0" max="120" step="1" />
-              <br><br>
-              <label for="clave">Contraseña:</label>
-              <input type="password" id="clave" name="clave" required />
-              <br><br>
-              <label for="correo">Correo:</label>
-              <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" />
-              <br><br>
-              <label for="fecha">Fecha de nacimiento:</label>
-              <input type="date" id="fecha" name="fecha" />
-              <br><br>
-              <p>Género:</p>
-              <input type="radio" id="masc" name="genero" value="M" />
-              <label for="masc">Masculino</label>
-              <input type="radio" id="fem" name="genero" value="F" />
-              <label for="fem">Femenino</label>
-              <br><br>
-              <p>Intereses:</p>
-              <input type="checkbox" id="musica" name="interes" value="musica" />
-              <label for="musica">Música</label>
-              <input type="checkbox" id="deporte" name="interes" value="deporte" />
-              <label for="deporte">Deporte</label>
-              <br><br>
-              <label for="pais">País:</label>
-              <select id="pais" name="pais">
-                  <option value="">Seleccione...</option>
-                  <option value="UY">Uruguay</option>
-                  <option value="AR">Argentina</option>
-                  <option value="BR">Brasil</option>
-              </select>
-              <br><br>
-              <label for="comentarios">Comentarios:</label><br />
-              <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea>
-              <br><br>
-              <label for="archivo">Subir archivo:</label>
-              <input type="file" id="archivo" name="archivo" />
-              <br><br>
-              <input type="submit" value="Enviar formulario" />
-              <input type="reset" value="Borrar todo" />
-              <button type="button" onclick="alert('Botón normal presionado')">
-                  Botón JS
-              </button>
-          </form>
-      </body>
-      </html>
+      <img src="https://via.placeholder.com/600x400.png?text=Imagen+de+ejemplo" alt="Una imagen de ejemplo" style="max-width:100%; height:auto;">
     </td>
   </tr>
 </table>
