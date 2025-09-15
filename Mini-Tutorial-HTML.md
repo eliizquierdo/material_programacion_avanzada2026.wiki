@@ -200,7 +200,8 @@ Cada <option> dentro del <select> representa una opción de la lista.
 
 ## 6. Ejemplo Completo de Formulario
 
-![Código del formulario](https://codepen.io/Elizabeth-Izquierdo/pen/bNVXLWp)
+[Código del formulario](https://codepen.io/Elizabeth-Izquierdo/pen/bNVXLWp)
+
 ![Formulario desplegado](https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/S3-2/ejFormulario.png)
 ---
 
