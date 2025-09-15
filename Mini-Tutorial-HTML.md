@@ -170,7 +170,7 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
   
   <input type="submit" value="Enviar">
 </form>
-```html
+```
 
 **Tipos de input más usados:**
 - `type="text"` - Texto normal
