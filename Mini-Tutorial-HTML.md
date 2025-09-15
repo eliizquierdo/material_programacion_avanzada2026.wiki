@@ -158,13 +158,6 @@
 
 Los formularios en HTML se usan para **recopilar información del usuario**. Son esenciales para páginas que necesitan interacción, como formularios de contacto, registros de usuario o campos de búsqueda. Se definen con la etiqueta `<form>`.
 
-### Código:
-
-```html
-<form action="/procesar-formulario" method="post">
-  Cuerpo del formulario
-</form>
-```
 ### Elementos más comunes:
 
 **1. `<form>`**
@@ -193,6 +186,8 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 
 **4. `<Área de Texto>`**
 
+* **Definición:** Es una etiqueta independiente que se usa para crear un campo donde el usuario puede escribir varias líneas de texto. Es ideal para comentarios, mensajes largos o descripciones.
+
 **Código:**
 ```html
 <label for="comentarios">Comentarios:</label>
@@ -203,6 +198,12 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
 ```
 
 **5. `<Lista Desplegable (Select)>`**
+
+* **Definición:** Se crean usando una combinación de etiquetas:
+
+El <select> define la lista desplegable en sí.
+
+Cada <option> dentro del <select> representa una opción de la lista.
 
 **Código:**
 ```html
