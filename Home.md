@@ -32,5 +32,5 @@
   - [PROXIMAMENTE]()
 
 **ANEXOS**
-- [Instalación en otro sistema operativo](S3.5‐Anexo1‐Instalación-en-otro-sistema-operativo)
+- [Instalación en UBUNTU](S3.5‐Anexo1‐ubuntu)
 - [Patron-PRG](S3.5‐Anexo2)
