@@ -30,6 +30,9 @@
 
 **Tema 3: Conexión a Base de Datos**
   - [Introducción](S3.3.1-Introduccion)
+  - [Clase Conexion](S3.3.2-Clase-Conexion)
+  - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
+  - [Resumen](S3.3.4-Resumen)
 
 **ANEXOS**
 - [Instalación en UBUNTU](S3.5‐Anexo1‐ubuntu)
