@@ -29,7 +29,7 @@
 
 
 **Tema 3: Conexión a Base de Datos** 
-  👉**Proyecto mini-crud persona**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
+  - 👉**Proyecto mini-crud persona**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
   - [Introducción](S3.3.1-Introduccion)
   - [Clase Conexion](S3.3.2-Clase-Conexion)
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
