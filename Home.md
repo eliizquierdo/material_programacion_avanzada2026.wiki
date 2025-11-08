@@ -34,6 +34,13 @@
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
   - [Resumen](S3.3.4-Resumen)
 
+**Tema 4: Conexión a Base de Datos con herencia**
+  - [Introducción](S3.4.1-Introduccion)
+  - [Clase del modelo.vo: AlumnoVO](S3.4.2-Clase-AlumnoVO)
+  - [Clase del modelo.dao: AlumnoDAO](S3.4.3-Clase-AlumnoDAO)
+  - [Clase del modelo.controlador: AlumnoControladorServlet](S3.4.4-Clase-AlumnoControladorServlet)
+  - [Resumen](S3.4.5-Resumen)
+
 **ANEXOS**
 - [Instalación en UBUNTU](S3.5‐Anexo1‐ubuntu)
 - [Patron-PRG](S3.5‐Anexo2)
