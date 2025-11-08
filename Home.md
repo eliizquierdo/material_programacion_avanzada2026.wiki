@@ -35,7 +35,9 @@
   - [Resumen](S3.3.4-Resumen)
 
 **Tema 4: Conexión a Base de Datos con herencia**
+  **Fase 1- Modificar BD**
   - [Introducción](S3.4.1-Introduccion)
+  **Fase 2- Agregar al VO clases que heredan**
   - [Clase del modelo.vo: AlumnoVO](S3.4.2-Clase-AlumnoVO)
   - [Clase del modelo.dao: AlumnoDAO](S3.4.3-Clase-AlumnoDAO)
   - [Clase del modelo.controlador: AlumnoControladorServlet](S3.4.4-Clase-AlumnoControladorServlet)
