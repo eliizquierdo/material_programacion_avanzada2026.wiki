@@ -34,7 +34,7 @@
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
   - [Resumen](S3.3.4-Resumen)
 
-   **Proyecto mini-crud persona** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
+  - **Proyecto mini-crud persona** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
 
 **Tema 4: Conexión a Base de Datos con herencia**
   - [Introducción](S3.4.1-Introduccion)
