@@ -39,7 +39,8 @@
   - [Clase del modelo.vo: AlumnoVO](S3.4.2-Clase-AlumnoVO)
   - [Clase del modelo.dao: AlumnoDAO](S3.4.3-Clase-AlumnoDAO)
   - [Clase del modelo.controlador: AlumnoControladorServlet](S3.4.4-Clase-AlumnoControladorServlet)
-  - [Resumen](S3.4.5-Resumen)
+  - [Modificaciones a la capa VISTA](S3.4.5-VISTA)
+  - [Resumen](S3.4.6-Resumen)
 
 **ANEXOS**
 - [Instalación en UBUNTU](S3.5‐Anexo1‐ubuntu)
