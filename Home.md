@@ -19,12 +19,12 @@
    - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4PersonaControladorServlet)
    - [MODELO- DAO/VO](s3.2.2‐5PersonaDAO‐VO)
    
-   **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/Leeme.md) o   [**AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/mini-crud1.zip)
+   **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/mini-crud1.zip)
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2‐6PersonaControladorServlet2)
    - [VISTA- Editar Persona](s3.2.2‐7vista‐editar‐persona)
    - [VISTA- Listar Persona](s3.2.2‐8vista‐listar‐personas)
 
-   **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/Leeme.md)
+   **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud2/mini-crud2.zip)
 
    - [Uso de JSTL para control de unicidad de código](s3.2.2‐9jstl)
    - [Comparativa de persona-form.jsp: De Simple a Robusta](s3.2.2-persona-form-simple-vs-robusta)
