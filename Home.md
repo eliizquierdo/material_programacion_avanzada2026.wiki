@@ -23,10 +23,12 @@
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2‐6PersonaControladorServlet2)
    - [VISTA- Editar Persona](s3.2.2‐7vista‐editar‐persona)
    - [VISTA- Listar Persona](s3.2.2‐8vista‐listar‐personas)
+
    **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/Leeme.md)
+
    - [CONTROLADOR- PersonaControladorServlet3](s3.2.2‐9PersonaControladorServlet3)
 **Resumen**
-  - [Clase Servlet](S3.2.2‐9Servlet)
+  - [Clase Servlet](S3.2.2‐90Servlet)
 
 **Tema 3: Conexión a Base de Datos** 
   - 👉**Proyecto mini-crud persona**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
