@@ -28,9 +28,6 @@
 
    - [CONTROLADOR- PersonaControladorServlet3](s3.2.2‐9PersonaControladorServlet3)
 
-**Resumen**
-  - [Clase Servlet](S3.2.2‐90Servlet)
-
 **Tema 3: Conexión a Base de Datos** 
   - 👉**Proyecto mini-crud persona**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
   - [Introducción](S3.3.1-Introduccion)
