@@ -26,7 +26,7 @@
 
    **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/Leeme.md)
 
-   - [CONTROLADOR- PersonaControladorServlet3](s3.2.2‐9PersonaControladorServlet3)
+   - [Uso de JSTL para control de unicidad de código](s3.2.2‐9jstl)
 
 **Tema 3: Conexión a Base de Datos** 
   - 👉**Proyecto mini-crud persona**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
