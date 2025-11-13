@@ -30,7 +30,7 @@
    - [Comparativa de persona-form.jsp: De Simple a Robusta](s3.2.2-persona-form-simple-vs-robusta)
 
 **Tema 3: Conexión a Base de Datos** 
-  - 👉**Proyecto mini-crud persona**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
+  - 👉**Proyecto mini-crud-sql (persona)**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
   - [Introducción](S3.3.1-Introduccion)
   - [Clase Conexion](S3.3.2-Clase-Conexion)
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
@@ -38,7 +38,7 @@
 
     
 **Tema 4: Conexión a Base de Datos con herencia**
-  -  👉 **Proyecto mini-crud alumno** [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud-alumno-sql/mini-crud-alumno-sql.zip)
+  -  👉 **Proyecto mini-crud-alumno-sql** [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud-alumno-sql/mini-crud-alumno-sql.zip)
   - [Introducción](S3.4.1-Introduccion)
   - [Clases del modelo.vo y modelo.dao](S3.4.2-Clase-AlumnoVO-y-AlumnoDAO)
   - [Clase del modelo.controlador: AlumnoControladorServlet](S3.4.4-Clase-AlumnoControladorServlet)
