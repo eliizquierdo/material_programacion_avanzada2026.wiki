@@ -40,8 +40,7 @@
 **Tema 4: Conexión a Base de Datos con herencia**
   -  👉 **Proyecto mini-crud alumno** [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-alumno-sql)
   - [Introducción](S3.4.1-Introduccion)
-  - [Clase del modelo.vo: AlumnoVO](S3.4.2-Clase-AlumnoVO)
-  - [Clase del modelo.dao: AlumnoDAO](S3.4.3-Clase-AlumnoDAO)
+  - [Clases del modelo.vo y modelo.dao](S3.4.2-Clase-AlumnoVO-y-AlumnoDAO)
   - [Clase del modelo.controlador: AlumnoControladorServlet](S3.4.4-Clase-AlumnoControladorServlet)
   - [Modificaciones a la capa VISTA](S3.4.5-VISTA)
   - [Resumen](S3.4.6-Resumen)
