@@ -49,6 +49,6 @@
 **ANEXOS**
 - [Instalación en UBUNTU](S3.5‐Anexo1‐ubuntu)
 - [Resumen completo de Servlet](S3.5-Anexo2-resumen-completo-servlets)
-- [Patron-PRG](S3.5‐Anexo2)
+- [Patron-PRG](S3.5‐Anexo3)
 - [Transacciones (**NUEVO**)](S3.5‐Anexo4)
 - [Mejoras en la clase Conexion (**NUEVO**)](S3.5‐Anexo5)
