@@ -1,8 +1,11 @@
-INDICE
+# INDICE
+
+**PARTE 1**
 
 **INTRODUCCIÓN**
 - [Preparando el entorno](Arrancando-con-vsCode)
 
+**PARTE 2**
 **INTRODUCCIÓN a JAVA WEB**
  - [Introducción a la Web](Introducción-a-la-Web)
  - [Mini Tutorial de HTML](Mini-Tutorial-HTML)
