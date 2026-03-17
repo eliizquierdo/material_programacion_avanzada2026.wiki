@@ -7,8 +7,9 @@ Esta guía está diseñada para facilitar la transición hacia **Visual Studio C
 ## 1. Instalación y Preparación del Entorno
 A diferencia de IDEs como NetBeans o Eclipse, VS Code funciona mediante extensiones. Debés asegurarte de tener los siguientes componentes:
 
-1. **Java Development Kit (JDK):** Es imprescindible contar con el JDK instalado en el sistema (versión 17 o superior).
-2. **Extension Pack for Java:** Buscá en el Marketplace de VS Code e instalá el paquete de extensiones de Microsoft, que incluye soporte para lenguaje, depuración y herramientas de construcción.
+1. **Descargar VS Code:** Podés obtener el instalador oficial desde [code.visualstudio.com](https://code.visualstudio.com/).
+2. **Java Development Kit (JDK):** Es imprescindible contar con el JDK instalado en el sistema (versión 17 o superior).
+3. **Extension Pack for Java:** Buscá en el Marketplace de VS Code e instalá el paquete de extensiones de Microsoft, que incluye soporte para lenguaje, depuración y herramientas de construcción.
 
 ## 2. Creación de un Nuevo Proyecto
 En VS Code, la gestión de proyectos se centraliza en la **Paleta de Comandos**:
@@ -41,4 +42,4 @@ Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos equivale
 Podés personalizar la apariencia del editor para mejorar la visibilidad:
 
 1. **Fuentes y Colores:** Accedé a la configuración con `Ctrl + ,` (coma) para modificar el tamaño de fuente o el tema de color, similar al menú *Tools -> Options* de NetBeans.
-2. **Terminal de Salida:** Los resultados de la ejecución se visualizarán en la **Terminal Integrada** ubicada en la parte inferior, cumpliendo la misma función que la sección *Output*.
+2. **Terminal de Salida:** Los resultados de la ejecución se visualizarán en la **Terminal Integrada** ubicada en la parte inferior, cumpliendo la misma función que la sección *Output*.Podés abrir o cerrar la terminal rápidamente utilizando la combinación de teclas `Ctrl + ñ`.
