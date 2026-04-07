@@ -30,7 +30,7 @@ Es fundamental mantener la organización del código para que el compilador func
 Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos equivalentes a los de NetBeans:
 
 | Acción | Atajo en VS Code | 
-| :--- | :--- | :--- |
+| :--- | :--- | 
 | **Formatear código** | `Shift + Alt + F` |
 | **Sugerencias de código** | `Ctrl + Espacio` | 
 | **Imprimir en consola** | Escribir `sysout` + `Tab` | 
