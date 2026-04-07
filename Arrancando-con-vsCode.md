@@ -27,7 +27,7 @@ Es fundamental mantener la organización del código para que el compilador func
 3. **Código base:** El archivo debe comenzar con la declaración `package paquete;` y el nombre de la clase debe coincidir con el del archivo (`public class Principal`).
 
 ## 4. Atajos de Teclado y Productividad
-Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos equivalentes a los de NetBeans:
+Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos:
 
 | Acción | Atajo en VS Code | 
 | :--- | :--- | 
