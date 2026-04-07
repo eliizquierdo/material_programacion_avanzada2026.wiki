@@ -29,17 +29,17 @@ Es fundamental mantener la organización del código para que el compilador func
 ## 4. Atajos de Teclado y Productividad
 Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos equivalentes a los de NetBeans:
 
-| Acción | Atajo en VS Code | Equivalente NetBeans |
+| Acción | Atajo en VS Code | 
 | :--- | :--- | :--- |
-| **Formatear código** | `Shift + Alt + F` | `Alt + Shift + F` |
-| **Sugerencias de código** | `Ctrl + Espacio` | `Ctrl + Espacio` |
-| **Imprimir en consola** | Escribir `sysout` + `Tab` | Escribir `sout` + `Tab` |
-| **Ejecutar programa** | `F5` o `F6` | `F6` |
+| **Formatear código** | `Shift + Alt + F` |
+| **Sugerencias de código** | `Ctrl + Espacio` | 
+| **Imprimir en consola** | Escribir `sysout` + `Tab` | 
+| **Ejecutar programa** | `F5` o `F6` | 
 
-> **Nota pedagógica:** Al igual que en NetBeans, recordá eliminar los comentarios automáticos innecesarios y mantener la sangría (indentación) correcta para facilitar la lectura del código.
+> **Nota:** Recordá eliminar los comentarios automáticos innecesarios y mantener la sangría (indentación) correcta para facilitar la lectura del código.
 
 ## 5. Configuración Visual y Output
 Podés personalizar la apariencia del editor para mejorar la visibilidad:
 
-1. **Fuentes y Colores:** Accedé a la configuración con `Ctrl + ,` (coma) para modificar el tamaño de fuente o el tema de color, similar al menú *Tools -> Options* de NetBeans.
+1. **Fuentes y Colores:** Accedé a la configuración con `Ctrl + ,` (coma) para modificar el tamaño de fuente o el tema de color.
 2. **Terminal de Salida:** Los resultados de la ejecución se visualizarán en la **Terminal Integrada** ubicada en la parte inferior, cumpliendo la misma función que la sección *Output*.Podés abrir o cerrar la terminal rápidamente utilizando la combinación de teclas `Ctrl + ñ`.
