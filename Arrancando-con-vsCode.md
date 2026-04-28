@@ -8,25 +8,150 @@ Esta guía está diseñada para facilitar la transición hacia **Visual Studio C
 A diferencia de IDEs como NetBeans o Eclipse, VS Code funciona mediante extensiones. Debés asegurarte de tener los siguientes componentes:
 
 1. **Descargar VS Code:** Podés obtener el instalador oficial desde [code.visualstudio.com](https://code.visualstudio.com/).
-2. **Java Development Kit (JDK):** Es imprescindible contar con el JDK instalado en el sistema (versión 17 o superior).
-3. **Extension Pack for Java:** Buscá en el Marketplace de VS Code e instalá el paquete de extensiones de Microsoft, que incluye soporte para lenguaje, depuración y herramientas de construcción.
 
-## 2. Creación de un Nuevo Proyecto
-En VS Code, la gestión de proyectos se centraliza en la **Paleta de Comandos**:
+# Instalación de Extensión Java en Visual Studio Code
 
-1. Presioná `Ctrl + Shift + P` para abrir la paleta de comandos.
-2. Escribí y seleccioná `Java: Create Java Project`.
-3. Seleccioná la opción **No Build Tools** para ejercicios iniciales o **Maven** para proyectos complejos.
-4. Seleccioná la carpeta de destino y asigná un nombre descriptivo al proyecto, tal como se recomienda en las buenas prácticas de desarrollo.
+---
+<div align="center">
+  <img src="images/1.png" alt="Opciones de instalación de VSCode for Java" width="40%">
+</div>
 
-## 3. Estructura de Clases y Paquetes
-Es fundamental mantener la organización del código para que el compilador funcione correctamente:
+Para trabajar con el lenguaje de programación Java en Visual Studio Code, tenemos dos opciones de instalación:
 
-1. **Creación del paquete:** Dentro de la carpeta `src`, creá una carpeta llamada `paquete`.
-2. **Clase Principal:** Creá el archivo `Principal.java` dentro de dicha carpeta.
-3. **Código base:** El archivo debe comenzar con la declaración `package paquete;` y el nombre de la clase debe coincidir con el del archivo (`public class Principal`).
+1. **Descarga de la versión de Visual Studio Code for Java**, la cual contiene los elementos necesarios y recomendados para trabajar con este lenguaje. Dicho instalador está disponible para Windows y para MacOS.
+![Página de descarga de VSCode for Java](images/2.png)
 
-## 4. Atajos de Teclado y Productividad
+2. **Si ya tiene instalado el Visual Studio Code anteriormente**, puede instalar el **Java Extension Pack** que contiene las extensiones recomendadas para el trabajo con Java.
+
+
+
+
+---
+
+En este documento se ilustra el proceso de instalación de la **opción número 2**.
+
+## Java Extension Pack
+
+Java Extension Pack está compuesta por varias extensiones que se han identificado como las necesarias para la gestión de proyectos Java:
+
+- **Soporte del Lenguaje Java™ por Red Hat**
+  - Navegación de código
+  - Autocompletado
+  - Refactoring
+  - Atajos de código
+- **Debugger para Java**
+  - Debugging
+- **Java Test Runner**
+  - Ejecución y depuración de casos de prueba JUnit/TestNG
+- **Maven para Java**
+  - Estructuras de Proyectos
+  - Metas personalizadas
+- **Gestor de proyectos para Java**
+  - Gestiona proyectos Java, biblioteca referenciadas, archivos de recurso, paquetes, clases y miembros de clase.
+- **Visual Studio IntelliCode**
+  - Desarrollo asistido por IA
+  - Lista de finalización clasificada por IA
+
+## Prerrequisitos
+
+Para el correcto funcionamiento de la extensión de Java, es necesario tener instalado los siguientes componentes:
+
+1. **Visual Studio Code** actualizado.
+2. **Java Development Kit JDK 11 (LTS)**
+   - OracleJDK (OTN License)
+   - OpenJDK (Open Source)
+     - AdoptOpenJDK (IBM, JClarity)
+     - Zulu (Azul)
+     - Coretto (Amazon)
+     - SapMachine (SAP)
+     - Liberica JDK (BellSoft)
+
+> Se recomienda que instalen la versión distribuida por **AdoptOpenJDK**.
+
+---
+
+## Instalación de Java Extension Pack
+
+### Paso 1 — Abrir el Visual Studio Code
+
+### Paso 2 — Ir al menú Extensiones
+![Menú de extensiones en VSCode](images/3.png)
+### Paso 3 — Filtrar por Language Packs
+![Java Extension Pack en la lista de extensiones](images/4.png)
+Ir a **Filtrar de extensiones > Categoría > Language Packs**.
+
+---
+
+### Paso 4 — Instalar Java Extension Pack
+
+En la lista de extensiones existentes, instalar la **Java Extension Pack**.
+![Explorador con opción de crear proyecto Java](images/5.png)
+
+
+### Paso 5 — Verificar la instalación
+
+Una vez instalada, volvemos al **Explorador** (`Ctrl + Shift + E`) y veremos que al lado izquierdo aparece la opción de crear un proyecto Java.
+
+![Selección del tipo de proyecto Java](images/6.png)
+
+---
+
+### Paso 6 — Crear un nuevo proyecto Java
+
+Al presionar el botón **"Create Java Project"** aparecerá una ventana donde podremos escoger el tipo de proyecto a crear. Seleccionamos **"No build tools"** para crear un proyecto básico sin gestor de construcción y luego `Enter`.
+
+
+
+![Opciones de tipo de proyecto](images/7.png)
+
+---
+
+### Paso 7 — Seleccionar la ubicación del proyecto
+
+Aparecerá una ventana que nos pide la ruta dentro del disco donde crearemos el proyecto. Al llegar a la ubicación seleccionada, dar click en **"Select the project location"**.
+
+![Selección de la ubicación del proyecto](images/8.png)
+
+---
+
+### Paso 8 — Asignar nombre al proyecto
+
+Se pedirá el nombre del proyecto que queremos crear. Como ejemplo podemos dar el nombre **"Ciclo2-clase01"** y damos `Enter`.
+
+![Nombre del proyecto Java](images/9.png)
+
+---
+
+### Paso 9 — Explorar la estructura del proyecto
+
+Visual Studio Code creará el proyecto y lo abrirá en el Explorador. Este proyecto de ejemplo solo incluye un archivo llamado `App.java` en la carpeta `src` que imprime en pantalla `"Hello, World!"`.
+
+![Estructura del proyecto en el Explorador](images/10.png)
+
+---
+
+### Paso 10 — Ejecutar el programa Java
+
+Para ejecutar el programa Java, podremos darle en el botón de la parte superior derecha de la ventana y la opción **Run Java**, o en el enlace **Run** que se encuentra en la parte superior del método `main()`.
+![Ejecución del proyecto Java en la terminal](images/11.png)
+
+### Paso 11 — Ver el resultado en la terminal
+
+Visual Studio Code iniciará el proceso de compilación y ejecución de la clase. Cuando termine ese proceso, en la terminal aparecerá el mensaje **"Hello, World!"**.
+
+![Ejecución del proyecto Java en la terminal](images/12.png)
+
+---
+
+### Paso 12 — ¡Listo!
+
+Ya tenemos Visual Studio Code configurado con la extensión para el trabajo con Java.
+
+> **Ahora sí estamos listos para codificar en Lenguaje Java.**
+
+----
+
+## EXTRAS. Atajos de Teclado y Productividad
 Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos:
 
 | Acción | Atajo en VS Code | 
@@ -38,7 +163,7 @@ Para mantener un flujo de trabajo ágil, utilizá los siguientes atajos:
 
 > **Nota:** Recordá eliminar los comentarios automáticos innecesarios y mantener la sangría (indentación) correcta para facilitar la lectura del código.
 
-## 5. Configuración Visual y Output
+## . Configuración Visual y Output
 Podés personalizar la apariencia del editor para mejorar la visibilidad:
 
 1. **Fuentes y Colores:** Accedé a la configuración con `Ctrl + ,` (coma) para modificar el tamaño de fuente o el tema de color.
