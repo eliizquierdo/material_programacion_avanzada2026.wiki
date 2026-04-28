@@ -13,7 +13,7 @@ A diferencia de IDEs como NetBeans o Eclipse, VS Code funciona mediante extensio
 
 ---
 <div align="center">
-  <img src="/main/s0/1.png" alt="Opciones de instalación de VSCode for Java" width="40%">
+  <img src="main/s0/1.png" alt="Opciones de instalación de VSCode for Java" width="40%">
 </div>
 
 Para trabajar con el lenguaje de programación Java en Visual Studio Code, tenemos dos opciones de instalación:
