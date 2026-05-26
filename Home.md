@@ -44,7 +44,7 @@
 **Tema 3: Conexión a Base de Datos** 
   - 👉**Proyecto mini-crud-sql (persona)**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
   - [Introducción](S3.3.1-Introduccion)
-  - [Clase Conexion](S3.3.2-Clase-Conexion)
+  - [Clase Conexion](S3.5‐Anexo5)
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
   - [Resumen](S3.3.4-Resumen)
 
@@ -63,5 +63,5 @@
 - [Resumen completo de Servlet](S3.5-Anexo2-resumen-completo-servlets)
 - [Patron-PRG](S3.5‐Anexo3)
 - [Transacciones (**NUEVO**)](S3.5‐Anexo4)
-- [Mejoras en la clase Conexion (**NUEVO**)](S3.5‐Anexo5)
+- [Mejoras en la clase Conexion](S3.3.2-Clase-Conexion)
 - [Errores frecuentes (**NUEVO**)](S3.5-Anexo6-Errores-frecuentes)
