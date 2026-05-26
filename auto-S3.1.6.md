@@ -149,3 +149,8 @@ Respondé cada pregunta antes de ver la respuesta.
 ---
 
 🏠 [Volver al índice](Home)
+
+
+---
+
+← [Volver a HTTP Sessions](S3.1.6-HTTP-Sessions) · [🏠 Inicio](Home)

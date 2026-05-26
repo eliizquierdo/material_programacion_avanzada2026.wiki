@@ -159,3 +159,7 @@ Podés personalizar la apariencia del editor para mejorar la visibilidad:
 
 1. **Fuentes y Colores:** Accedé a la configuración con `Ctrl + ,` (coma) para modificar el tamaño de fuente o el tema de color.
 2. **Terminal de Salida:** Los resultados de la ejecución se visualizarán en la **Terminal Integrada** ubicada en la parte inferior. Podés abrir o cerrar la terminal rápidamente utilizando la combinación de teclas `Ctrl + ñ`.
+
+---
+
+[🏠 Inicio](Home) · [Introducción a la Web →](Introducción-a-la-Web)

@@ -131,3 +131,8 @@ En el patrón PRG aplicado al CRUD, ¿cuál es la secuencia correcta al agregar 
 ---
 
 🏠 [Volver al índice](Home)
+
+
+---
+
+← [Volver a Patrón PRG](S3.2.0-Patron-PRG) · [🏠 Inicio](Home)

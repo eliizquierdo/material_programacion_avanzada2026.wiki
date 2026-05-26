@@ -149,3 +149,8 @@ En el JSP de lista de personas, ¿qué hace la expresión `${p.nombre}`?
 ---
 
 🏠 [Volver al índice](Home)
+
+
+---
+
+← [Volver a MINI-CRUD](S3.2.2‐0Ejemplo-de-proyecto-básico-con-MVC) · [🏠 Inicio](Home)

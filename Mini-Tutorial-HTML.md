@@ -292,3 +292,7 @@ Con este HTML básico ya estás listo para entender:
 ---
 
 🧠 **[Autoevaluación — Introducción a la Web](auto-intro-web)**
+
+---
+
+← [Introducción a la Web](Introducción-a-la-Web) · [🏠 Inicio](Home) · [Preparación del entorno →](S3.1.1‐Preparación-del-entorno)
