@@ -18,6 +18,7 @@
   - [¿Qué es un archivo JSP?](S3.1.3‐Archivos-jsp)
   - [¿Qué es un Servlet?](S3.1.4‐Servlet)
   - [Mi primer formulario con Servlet](S3.1.5-Primer-formulario-con-Servlet)
+  - [HTTP Sessions](S3.1.6-HTTP-Sessions)
  
 **Tema 2: Modelo Vista Controlador (MVC)**
  - [Patrón PRG (Post/Redirect/Get)](S3.2.0-Patron-PRG)
@@ -44,7 +45,7 @@
 **Tema 3: Conexión a Base de Datos** 
   - 👉**Proyecto mini-crud-sql (persona)**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
   - [Introducción](S3.3.1-Introduccion)
-  - [Clase Conexion](S3.5‐Anexo5)
+  - [Clase Conexion](S3.3.2-Clase-Conexion)
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
   - [Resumen](S3.3.4-Resumen)
 
