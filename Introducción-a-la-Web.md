@@ -61,3 +61,13 @@ Un proyecto Java Web es una aplicación que:
 - Usa **Servlets** para procesar las solicitudes y controlar la lógica de la aplicación.
 - Usa **JSP** (Java Server Pages) para generar la interfaz HTML con contenido dinámico.
 
+---
+
+## 📋 Palabras clave
+
+`HTTP` · `cliente-servidor` · `GET` · `POST` · `URL` · `puerto` · `request` · `response` · `servidor web` · `Tomcat` · `arquitectura web` · `protocolo`
+
+---
+
+🧠 **[Autoevaluación — Introducción a la Web](auto-intro-web)**
+

@@ -282,3 +282,13 @@ Con este HTML básico ya estás listo para entender:
 > **💡 Recuerda:** Este HTML es solo el inicio. En Java Web, todo este contenido puede ser generado dinámicamente por tus servlets y JSPs, lo que hace las aplicaciones realmente poderosas.
 
 **¡Ahora estás listo para dar el salto a Java Web! 🚀**
+
+---
+
+## 📋 Palabras clave
+
+`HTML` · `etiquetas` · `formulario` · `input` · `method` · `action` · `GET` · `POST` · `atributo name` · `estructura HTML` · `head` · `body` · `tabla` · `lista`
+
+---
+
+🧠 **[Autoevaluación — Introducción a la Web](auto-intro-web)**
