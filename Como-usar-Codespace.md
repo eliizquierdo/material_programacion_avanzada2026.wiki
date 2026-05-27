@@ -15,7 +15,7 @@ Hacé clic en **☁️ Abrir en Codespace**.
 Se abre una pantalla de GitHub. Hacé clic en **Create new codespace**:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/raw/main/S3-codespace/crear-codespace.png?raw=true" alt="Crear Codespace" width="500">
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/crear-codespace.png?raw=true" alt="Crear Codespace" width="400">            
 </p>
 
 > ⏳ La primera vez tarda **2 a 3 minutos** mientras instala Maven, MariaDB y Tomcat automáticamente.
