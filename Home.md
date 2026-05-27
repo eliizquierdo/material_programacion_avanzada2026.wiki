@@ -4,6 +4,7 @@
 
 **INTRODUCCIÓN**
 - [Preparando el entorno](Arrancando-con-vsCode)
+- [☁️ Cómo usar GitHub Codespace](Como-usar-Codespace)
 
 **PARTE 2**
 
