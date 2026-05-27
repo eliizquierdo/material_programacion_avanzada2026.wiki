@@ -32,21 +32,21 @@ O desde el menú: **Terminal → New Terminal**
 
 ---
 
-## 3. Iniciar Tomcat y desplegar el proyecto
+## 3. Correr el proyecto
 
-En la terminal escribí estos dos comandos, **en ese orden**:
-
-```bash
-tomcat-start
-```
-
-Esperá que diga `✅ Tomcat iniciado en puerto 8080`, y después:
+En la terminal escribí:
 
 ```bash
-deploy
+run
 ```
 
-Esperá que diga `✅ Desplegado.`
+Maven compila el proyecto y arranca Tomcat 7 automáticamente. Cuando veas una línea como:
+
+```
+INFO: Starting Coyote HTTP/1.1 on http-8080
+```
+
+...la app está lista en el puerto 8080.
 
 ---
 
@@ -76,10 +76,10 @@ https://xxxx-8080.app.github.dev/mini-crud-sql
 
 El código del proyecto está en `src/main/java/`. Podés abrirlo desde el explorador de archivos de VS Code (panel izquierdo).
 
-Cada vez que modifiques algo, volvé a correr `deploy` en la terminal para ver los cambios:
+Cada vez que modifiques algo, presioná **Ctrl+C** en la terminal para detener Tomcat, y volvé a correr:
 
 ```bash
-deploy
+run
 ```
 
 ---
@@ -94,10 +94,10 @@ Los Codespaces se guardan automáticamente. Si cerraste el navegador y querés v
 Al abrirse, solo necesitás correr:
 
 ```bash
-tomcat-start
+run
 ```
 
-> MariaDB arranca sola. No hace falta correr `deploy` de nuevo si no cambiaste el código.
+> MariaDB arranca sola. `run` recompila y levanta Tomcat en un solo comando.
 
 ---
 
@@ -105,23 +105,15 @@ tomcat-start
 
 | Comando | ¿Qué hace? |
 |---|---|
-| `tomcat-start` | Inicia el servidor Tomcat en el puerto 8080 |
-| `tomcat-stop` | Detiene Tomcat |
-| `tomcat-log` | Muestra los logs en tiempo real (útil para ver errores) |
-| `deploy` | Compila el proyecto y lo despliega en Tomcat |
+| `run` | Compila el proyecto y arranca Tomcat 7 en el puerto 8080 |
 | `mysql-escuela` | Abre la consola de MariaDB en la base de datos `escuela` |
+| **Ctrl+C** | Detiene Tomcat (en la terminal donde corre `run`) |
 
 ---
 
 ## 8. Ver errores
 
-Si la app no funciona, mirá los logs de Tomcat:
-
-```bash
-tomcat-log
-```
-
-Presioná `Ctrl + C` para salir del log.
+Los errores aparecen directamente en la terminal donde corre `run`. Si la app no responde, revisá el output en esa misma terminal.
 
 ---
 
