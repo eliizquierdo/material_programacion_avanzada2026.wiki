@@ -30,11 +30,10 @@ Cuando cargue VS Code en el navegador, abrí la terminal con:
 
 O desde el menú: **Terminal → New Terminal** 
 
----
 Para verificar si todo corre normal, ejecutá lo que ves en la siguiente imagen:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/comprobar-funciona-todo.png?raw=true" alt="comprobar que funciona todo" width="400">            
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/comprobar-funciona-todo.png?raw=true" alt="comprobar que funciona todo" width="600">            
 </p>
 
 ---
