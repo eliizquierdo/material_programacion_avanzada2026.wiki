@@ -10,9 +10,9 @@ En cada página de la wiki que tiene código Java vas a ver este banner al princ
 
 > 📦 **Proyecto:** `mini-crud-sql` (Tema 3 — JDBC + MySQL) — [⬇️ Descargar ZIP](#) · [☁️ Abrir en Codespace](#)
 
-Hacé clic en **☁️ Abrir en Codespace**.
+Haz clic en **☁️ Abrir en Codespace**.
 
-Se abre una pantalla de GitHub. Hacé clic en **Create new codespace**:
+Se abre una pantalla de GitHub. Haz clic en **Create new codespace**:
 
 <p align="center">
   <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/crear-codespace.png?raw=true" alt="Crear Codespace" width="400">            
@@ -24,7 +24,7 @@ Se abre una pantalla de GitHub. Hacé clic en **Create new codespace**:
 
 ## 2. Abrir la terminal si no está abierta
 
-Cuando cargue VS Code en el navegador, abrí la terminal con:
+Cuando cargue VS Code en el navegador, abre la terminal con:
 
 **`` Ctrl + ` ``** (la tecla del acento grave, abajo a la izquierda)
 
@@ -40,7 +40,7 @@ Para verificar si todo corre normal, ejecutá lo que ves en la siguiente imagen:
 
 ## 3. Correr el proyecto
 
-En la terminal escribí:
+En la terminal escribe:
 
 ```bash
 run
@@ -58,11 +58,11 @@ INFO: Starting Coyote HTTP/1.1 on http-8080
 
 ## 4. Abrir la app en el navegador
 
-Codespaces va a mostrar una notificación azul abajo a la derecha para abrir el puerto 8080. Hacé clic en **Open in Browser**.
+Codespaces va a mostrar una notificación azul abajo a la derecha para abrir el puerto 8080. Haz clic en **Open in Browser**.
 
-Si no aparece la notificación, andá a la pestaña **Ports** en el panel inferior y hacé clic en el 🌐 del puerto 8080.
+Si no aparece la notificación, ve a la pestaña **Ports** en el panel inferior y hacé clic en el 🌐 del puerto 8080.
 
-La URL que se abre muestra la página de inicio de Tomcat. Agregale el nombre del proyecto al final:
+La URL que se abre muestra la página de inicio de Tomcat. Agrega el nombre del proyecto al final:
 
 | Proyecto | URL a agregar |
 |---|---|
@@ -80,9 +80,9 @@ https://xxxx-8080.app.github.dev/mini-crud-sql
 
 ## 5. Explorar y editar el código
 
-El código del proyecto está en `src/main/java/`. Podés abrirlo desde el explorador de archivos de VS Code (panel izquierdo).
+El código del proyecto está en `src/main/java/`. Puedes abrirlo desde el explorador de archivos de VS Code (panel izquierdo).
 
-Cada vez que modifiques algo, presioná **Ctrl+C** en la terminal para detener Tomcat, y volvé a correr:
+Cada vez que modifiques algo, presiona **Ctrl+C** en la terminal para detener Tomcat, y volvé a correr:
 
 ```bash
 run
@@ -94,10 +94,10 @@ run
 
 Los Codespaces se guardan automáticamente. Si cerraste el navegador y querés volver:
 
-1. Andá a [github.com/codespaces](https://github.com/codespaces)
+1. Ve a [github.com/codespaces](https://github.com/codespaces)
 2. Hacé clic en el Codespace que creaste antes
 
-Al abrirse, solo necesitás correr:
+Al abrirse, solo necesitas correr:
 
 ```bash
 run

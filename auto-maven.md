@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — Maven
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 
@@ -71,7 +71,7 @@ Respondé cada pregunta antes de ver la respuesta.
 
 ✅ **B) Maven descarga y gestiona las versiones automáticamente, evitando inconsistencias**
 
-💡 Con Maven solo declarás la dependencia con su versión; Maven la descarga del repositorio central. Con JARs manuales, tenés que buscarlos, copiarlos y gestionar versiones a mano.
+💡 Con Maven solo declaras la dependencia con su versión; Maven la descarga del repositorio central. Con JARs manuales, tienes que buscarlos, copiarlos y gestionar versiones a mano.
 </details>
 
 ---

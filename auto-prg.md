@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — Patrón PRG (Post / Redirect / Get)
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 

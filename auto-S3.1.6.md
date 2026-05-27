@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — HTTP Sessions
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 
@@ -35,7 +35,7 @@ Respondé cada pregunta antes de ver la respuesta.
 
 ✅ **C) Devuelve la sesión existente del usuario**
 
-💡 `getSession()` es "obtener o crear": si ya existe sesión para ese usuario, la devuelve. Si no existe, la crea y la devuelve. Solo usa `getSession(false)` cuando querés solo obtener sin crear.
+💡 `getSession()` es "obtener o crear": si ya existe sesión para ese usuario, la devuelve. Si no existe, la crea y la devuelve. Solo usa `getSession(false)` cuando quieres solo obtener sin crear.
 </details>
 
 ---
@@ -71,7 +71,7 @@ Respondé cada pregunta antes de ver la respuesta.
 
 ✅ **B) `getSession()` crea una nueva sesión si no existe; `getSession(false)` devuelve `null` si no existe**
 
-💡 Para verificar si el usuario está logueado, usá `getSession(false)` y comprobá si devuelve `null`. Si usaras `getSession()`, crearías una sesión vacía para cualquier visitante anónimo.
+💡 Para verificar si el usuario está logueado, usa `getSession(false)` y comprueba si devuelve `null`. Si usaras `getSession()`, crearías una sesión vacía para cualquier visitante anónimo.
 </details>
 
 ---
