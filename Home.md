@@ -3,7 +3,8 @@
 **PARTE 1**
 
 **INTRODUCCIÓN**
-- [Preparando el entorno](Arrancando-con-vsCode)
+- [Primeros pasos en VS Code](Arrancando-con-vsCode)
+- [Preparación del entorno Java Web](S3.1.1‐Preparación-del-entorno)
 - [☁️ Cómo usar GitHub Codespace](Como-usar-Codespace)
 
 **PARTE 2**
@@ -13,7 +14,6 @@
  - [Mini Tutorial de HTML](Mini-Tutorial-HTML)
 
 **Tema 1: Manejo básico de Java Web con VSCode y Maven**
-  - [Preparación del entorno](S3.1.1‐Preparación-del-entorno)
   - [Introducción a Maven](S3.1.2‐Introducción-a-Maven)
   - [Ciclo de una petición web](S3.1.2b-Ciclo-de-una-peticion-web)
   - [¿Qué es un archivo JSP?](S3.1.3‐Archivos-jsp)

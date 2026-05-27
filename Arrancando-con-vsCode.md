@@ -162,4 +162,4 @@ Podés personalizar la apariencia del editor para mejorar la visibilidad:
 
 ---
 
-[🏠 Inicio](Home) · [Introducción a la Web →](Introducción-a-la-Web)
+[🏠 Inicio](Home) · [Preparación del entorno Java Web →](S3.1.1‐Preparación-del-entorno)
