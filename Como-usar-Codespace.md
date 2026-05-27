@@ -1,6 +1,6 @@
 # ☁️ Cómo usar GitHub Codespace
 
-GitHub Codespace es un entorno de desarrollo que corre **directamente en el navegador**, con Java, Maven, Tomcat y la base de datos ya configurados. No necesitás instalar nada en tu computadora.
+GitHub Codespace es un entorno de desarrollo que corre **directamente en el navegador**, con Java, Maven, Tomcat y la base de datos ya configurados. No necesitas instalar nada en tu computadora.
 
 ---
 
@@ -30,7 +30,7 @@ Cuando cargue VS Code en el navegador, abre la terminal con:
 
 O desde el menú: **Terminal → New Terminal** 
 
-Para verificar si todo corre normal, ejecutá lo que ves en la siguiente imagen:
+Para verificar si todo corre normal, ejecuta lo que ves en la siguiente imagen:
 
 <p align="center">
   <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/comprobar-funciona-todo.png?raw=true" alt="comprobar que funciona todo" width="600">            
@@ -60,7 +60,7 @@ INFO: Starting Coyote HTTP/1.1 on http-8080
 
 Codespaces va a mostrar una notificación azul abajo a la derecha para abrir el puerto 8080. Haz clic en **Open in Browser**.
 
-Si no aparece la notificación, ve a la pestaña **Ports** en el panel inferior y hacé clic en el 🌐 del puerto 8080.
+Si no aparece la notificación, ve a la pestaña **Ports** en el panel inferior y haz clic en el 🌐 del puerto 8080.
 
 La URL que se abre muestra la página de inicio de Tomcat. Agrega el nombre del proyecto al final:
 
@@ -82,7 +82,7 @@ https://xxxx-8080.app.github.dev/mini-crud-sql
 
 El código del proyecto está en `src/main/java/`. Puedes abrirlo desde el explorador de archivos de VS Code (panel izquierdo).
 
-Cada vez que modifiques algo, presiona **Ctrl+C** en la terminal para detener Tomcat, y volvé a correr:
+Cada vez que modifiques algo, presiona **Ctrl+C** en la terminal para detener Tomcat, y vuelve a correr:
 
 ```bash
 run
@@ -92,7 +92,7 @@ run
 
 ## 6. Volver a usar un Codespace que ya creaste
 
-Los Codespaces se guardan automáticamente. Si cerraste el navegador y querés volver:
+Los Codespaces se guardan automáticamente. Si cerraste el navegador y quieres volver:
 
 1. Ve a [github.com/codespaces](https://github.com/codespaces)
 2. Hacé clic en el Codespace que creaste antes
@@ -119,7 +119,7 @@ run
 
 ## 8. Ver errores
 
-Los errores aparecen directamente en la terminal donde corre `run`. Si la app no responde, revisá el output en esa misma terminal.
+Los errores aparecen directamente en la terminal donde corre `run`. Si la app no responde, revisa el output en esa misma terminal.
 
 ---
 
