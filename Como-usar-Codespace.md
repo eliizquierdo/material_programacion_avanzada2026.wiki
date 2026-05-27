@@ -22,13 +22,20 @@ Se abre una pantalla de GitHub. Hacé clic en **Create new codespace**:
 
 ---
 
-## 2. Abrir la terminal
+## 2. Abrir la terminal si no está abierta
 
 Cuando cargue VS Code en el navegador, abrí la terminal con:
 
 **`` Ctrl + ` ``** (la tecla del acento grave, abajo a la izquierda)
 
-O desde el menú: **Terminal → New Terminal**
+O desde el menú: **Terminal → New Terminal** 
+
+---
+Para verificar si todo corre normal, ejecutá lo que ves en la siguiente imagen:
+
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/crear-codespace.png?raw=true" alt="Variables de entorno" width="400">            
+</p>
 
 ---
 
