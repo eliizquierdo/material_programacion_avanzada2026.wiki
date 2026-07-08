@@ -3,6 +3,7 @@
 **PARTE 1**
 
 **INTRODUCCIÓN**
+- [Introducción a VS Code](Introducción-a-vsCode)
 - [Primeros pasos en VS Code](Arrancando-con-vsCode)
 - [Preparación del entorno Java Web](S3.1.1‐Preparación-del-entorno)
 - [☁️ Cómo usar GitHub Codespace](Como-usar-Codespace)
