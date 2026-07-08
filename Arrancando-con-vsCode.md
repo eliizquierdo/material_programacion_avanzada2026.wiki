@@ -57,7 +57,7 @@ Para el correcto funcionamiento de la extensión de Java, es necesario tener ins
 1. **Visual Studio Code** actualizado.
 2. **Java Development Kit JDK 11 (LTS)** o superior.
 
-> Se recomienda que instalen la versión distribuida por **AdoptOpenJDK**.
+> Se recomienda que instalen la versión distribuida por **AdoptOpenJDK** o **Zulu**
 
 ---
 
@@ -87,6 +87,25 @@ Una vez instalada, volvemos al **Explorador** (`Ctrl + Shift + E`) y veremos que
 ![Selección del tipo de proyecto Java](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/6.png?raw=true)
 
 ---
+Si la conexión es muy lenta y no descarga, se puede instalar manualmente siguiendo estos pasos:
+
+# Instalar una extensión de VS Code desde un archivo .vsix
+
+## Opción A — Desde la interfaz de VS Code
+
+1. Abrí la pestaña **Extensiones**: `Ctrl+Shift+X`
+2. Hacé clic en los **`...`** (menú de tres puntos, arriba a la derecha del panel)
+3. Elegí **Install from VSIX...**
+4. Seleccioná el archivo `.vsix` que descargaste
+
+## Opción B — Desde línea de comandos
+
+​```bash
+code --install-extension ruta/al/archivo.vsix
+​```
+
+Reemplazá `ruta/al/archivo.vsix` por la ubicación real del archivo descargado (de aquí: https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-pack/latest/vspackage)
+
 
 ### Paso 6 — Crear un nuevo proyecto Java
 
