@@ -96,7 +96,7 @@ Si la conexión es muy lenta y no descarga, se puede instalar manualmente siguie
 1. Abrí la pestaña **Extensiones**: `Ctrl+Shift+X`
 2. Hacé clic en los **`...`** (menú de tres puntos, arriba a la derecha del panel)
 3. Elegí **Install from VSIX...**
-4. Seleccioná el archivo `.vsix` que descargaste
+4. Seleccioná el archivo `.vsix` que descargaste (de aquí: https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-pack/latest/vspackage)
 
 ## Opción B — Desde línea de comandos
 
