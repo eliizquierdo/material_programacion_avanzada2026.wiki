@@ -27,3 +27,6 @@ Su funcionalidad no está fija: mediante el Marketplace de extensiones se puede 
 
 ### Git integrado
 Trae soporte nativo para Git, de modo que se pueden ver los cambios pendientes, hacer *commits*, cambiar de rama o resolver conflictos sin necesidad de usar la terminal ni una aplicación externa.
+---
+
+· [🏠 Inicio](Home) · [Primeros pasos en VS Code](Arrancando-con-vsCode) 
