@@ -1,3 +1,4 @@
+
 # Primeros pasos en VS Code para Java
 
 Esta guía está diseñada para facilitar la transición hacia **Visual Studio Code (VS Code)**, optimizando el entorno de desarrollo para los cursos de programación avanzada.
