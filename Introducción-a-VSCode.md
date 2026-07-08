@@ -1,6 +1,6 @@
 ## Introducción
 
-**Visual Studio Code** (VS Code) es un editor de código creado por Microsoft, **multiplataforma** (Windows, macOS y Linux), gratuito y de código abierto. Combina la ligereza de un editor de texto con capacidades típicas de un IDE completo: resaltado de sintaxis, autocompletado, detección de errores y depuración, entre otras. A diferencia de un IDE tradicional, que suele venir "cargado" de funcionalidades desde el primer momento, VS Code parte de una base minimalista y crece según las extensiones que se le instalan, lo que permite mantenerlo liviano incluso cuando se usa para proyectos complejos.
+**Visual Studio Code** (VS Code) es un **editor de código** creado por Microsoft, **multiplataforma** (Windows, macOS y Linux), **gratuito** y de **código abierto**. Combina la ligereza de un editor de texto con capacidades típicas de un IDE completo: resaltado de sintaxis, autocompletado, detección de errores y depuración, entre otras. A diferencia de un IDE tradicional, que suele venir "cargado" de funcionalidades desde el primer momento, VS Code parte de una base minimalista y crece según las extensiones que se le instalan, lo que permite mantenerlo liviano incluso cuando se usa para proyectos complejos.
 
 En los últimos años se ha convertido en una de las herramientas más utilizadas por desarrolladores de todo el mundo, tanto en entornos profesionales como educativos, gracias a que funciona igual en cualquier sistema operativo y se adapta fácilmente a distintos lenguajes y flujos de trabajo mediante extensiones.
 
