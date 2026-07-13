@@ -148,7 +148,7 @@
     </td>
     <td style="width:50%; vertical-align: top; background-color: #ffffff; text-align: center;">
       <h4>Resultado:</h4>
-      <img src="https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/S3-2/html5.png" alt="HTML5" width="300">
+      <img src="https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/imagenes-wiki/parte2-java-web/tema2-mvc/html5.png" alt="HTML5" width="300">
     </td>
   </tr>
 </table>
@@ -202,7 +202,7 @@ Cada <option> dentro del <select> representa una opción de la lista.
 
 [Código del formulario](https://codepen.io/Elizabeth-Izquierdo/pen/bNVXLWp)
 
-![Formulario desplegado](https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/S3-2/ejFormulario.png)
+![Formulario desplegado](https://raw.githubusercontent.com/eliizquierdo/material-programacion-avanzada/main/imagenes-wiki/parte2-java-web/tema2-mvc/ejFormulario.png)
 ---
 
 ## 7. Prácticas y Ejercicios

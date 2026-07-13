@@ -27,25 +27,25 @@
  - [¿Qué es el MVC?](S3.2.1‐Qué-es-el-MVC)
  - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](S3.2.2‐0Ejemplo-de-proyecto-básico-con-MVC)
 
-   **Fase 1** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/ProyectosZIP/mini-crud0.zip)
+   **Fase 1** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/mini-crud0.zip)
    - [VISTA-index](s3.2.2‐1vista‐index)
    - [VISTA- Agregar Persona](s3.2.2‐2vista‐agregar-persona)  
    - [VISTA- Listar Personas](s3.2.2‐3vista‐listar-personas)
    - [CONTROLADOR- PersonaControladorServlet](s3.2.2‐4PersonaControladorServlet)
    - [MODELO- DAO/VO](s3.2.2‐5PersonaDAO‐VO)
    
-   **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud1/mini-crud1.zip)
+   **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud1/mini-crud1.zip)
    - [CONTROLADOR- PersonaControladorServlet2](s3.2.2‐6PersonaControladorServlet2)
    - [VISTA- Editar Persona](s3.2.2‐7vista‐editar‐persona)
    - [VISTA- Listar Persona](s3.2.2‐8vista‐listar‐personas)
 
-   **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud2/mini-crud2.zip)
+   **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip)
 
    - [Uso de JSTL para control de unicidad de código](s3.2.2‐9jstl)
    - [Comparativa de persona-form.jsp: De Simple a Robusta](s3.2.2-persona-form-simple-vs-robusta)
 
 **Tema 3: Conexión a Base de Datos** 
-  - 👉**Proyecto mini-crud-sql (persona)**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/ProyectosTeoricos/mini-crud-sql)
+  - 👉**Proyecto mini-crud-sql (persona)**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/proyectos-teoricos/mini-crud-sql)
   - [Introducción](S3.3.1-Introduccion)
   - [Clase Conexion](S3.3.2-Clase-Conexion)
   - [Clase PersonaDAO actualizada](S3.3.3-Clase-PersonaDAO-actualizada)
@@ -53,7 +53,7 @@
 
     
 **Tema 4: Conexión a Base de Datos con herencia**
-  -  👉 **Proyecto mini-crud-alumno-sql** [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/ProyectosTeoricos/mini-crud-alumno-sql/mini-crud-alumno-sql.zip)
+  -  👉 **Proyecto mini-crud-alumno-sql** [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud-alumno-sql/mini-crud-alumno-sql.zip)
   - [Introducción](S3.4.1-Introduccion)
   - [Clases del modelo.vo y modelo.dao](S3.4.2-Clase-AlumnoVO-y-AlumnoDAO)
   - [Clase del modelo.controlador: AlumnoControladorServlet](S3.4.4-Clase-AlumnoControladorServlet)

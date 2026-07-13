@@ -6,7 +6,7 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
 
 
 📂 **Carpeta Recursos disponible en GitHub:**  
-👉 [Acceder a Recursos](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/Recursos)
+👉 [Acceder a Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos)
 
 ---
 
@@ -26,20 +26,20 @@ Buscar e instalar:
 - `MySQL` *(opcional, si se trabajará con bases de datos)*  
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/2.png?raw=true" alt="Extensiones de VSCode" >
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/2.png?raw=true" alt="Extensiones de VSCode" >
 </p>
 
 > 💡 Para instalar una extensión: se busca en el marketplace (1) y luego se presiona **Install** (2).
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/3.png?raw=true" alt="Instalar extensiones de VSCode" width="500" >
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/3.png?raw=true" alt="Instalar extensiones de VSCode" width="500" >
 </p>
 
 ---
 
 ## 📂 Paso 2: Copiar carpetas necesarias
 
-Desde la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/Recursos):
+Desde la carpeta [Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos):
 
 - Copiar **`apache-maven-3.9.10`** y **`apache-tomcat-7.0.109`** en `C:\`.
 
@@ -47,7 +47,7 @@ Desde la carpeta [Recursos](https://github.com/eliizquierdo/material-programacio
 
 ## ☕ Paso 3: Instalar JDK 1.8 (si no está instalado)
 
-En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/Recursos) se encuentra el instalador:
+En la carpeta [Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos) se encuentra el instalador:
 
 - Copiar el archivo **`zulu8.86.0.25-ca-jdk8.0.452-win_x64`** al Escritorio.  
 - Ejecutarlo e instalar normalmente.
@@ -56,7 +56,7 @@ En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-a
 
 ## 📁 Paso 4: Copiar el workspace
 
-- Copiar la carpeta **`vs_workspace`** (disponible en [Recursos](https://github.com/eliizquierdo/material-programacion-avanzada/tree/main/Recursos)) a **Documentos**.
+- Copiar la carpeta **`vs_workspace`** (disponible en [Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos)) a **Documentos**.
 
 ---
 
@@ -65,13 +65,13 @@ En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-a
 1. Ir a **Inicio > Variables de entorno** o clic derecho sobre **Mi Equipo > Propiedades**.  
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/7.png?raw=true" alt="Variables de entorno" width="400">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/7.png?raw=true" alt="Variables de entorno" width="400">            
 </p>
 
 2. Crear una variable del sistema para **JAVA_HOME**.  
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/8.png?raw=true" alt="JAVA_HOME" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/8.png?raw=true" alt="JAVA_HOME" width="500">            
 </p>
 
 3. Verificamos desde la terminal (Tecla windows + R, abrimos la terminal escribiendo **cmd**):
@@ -83,13 +83,13 @@ En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-a
 4. creamos una variable del sistema para MAVEN:
 
   <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/9.png?raw=true" alt="MAVEN_HOME" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/9.png?raw=true" alt="MAVEN_HOME" width="500">            
 </p>
 
 5. Editamos la variable `Path`:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/11.png?raw=true" alt="PATH " width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/11.png?raw=true" alt="PATH " width="500">            
 </p>
 
  y agregamos:
@@ -100,11 +100,11 @@ En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-a
    %MAVEN_HOME%\bin
    ```
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/12_1.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_1.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 
 6. Verificamos:
@@ -115,7 +115,7 @@ En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-a
    ```
 
   <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/java-version.png?raw=true" alt="java-version" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png?raw=true" alt="java-version" width="500">            
 </p>
 
 > 💡Reiniciar la maquina si no se reconocen las versiones de java y maven
@@ -127,7 +127,7 @@ En la carpeta [Recursos](https://github.com/eliizquierdo/material-programacion-a
 ###  1: Abrimos la carpeta del proyecto demo
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/13.png?raw=true" alt="Abrir Carpeta"width="200" >
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/13.png?raw=true" alt="Abrir Carpeta"width="200" >
 </p>
 
 
@@ -141,7 +141,7 @@ mvn tomcat7:run
 ```
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/14.png?raw=true" alt="Terminal integrada en VS Code" >
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/14.png?raw=true" alt="Terminal integrada en VS Code" >
 </p>
 
 ### 3:Verificamos en el navegador
@@ -150,7 +150,7 @@ mvn tomcat7:run
  http://localhost:8080/demo
 ```
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-prog2-respaldo/blob/main/S3-1-1/6.png?raw=true" alt="Despliegue en el navegador" >
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/6.png?raw=true" alt="Despliegue en el navegador" >
 </p>
 
 Si aparece esta ventana es porque todo salió ok.

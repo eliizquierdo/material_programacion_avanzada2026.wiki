@@ -18,7 +18,7 @@ Toda URL de una aplicación, página o recurso web está compuesta por una serie
 
 ### ¿Qué son las URL?
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/S3-0/1.png?raw=true" alt="Forma de una URL" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/introduccion-web/1.png?raw=true" alt="Forma de una URL" width="500">            
 </p>
 
 Si bien la forma más conocida que tiene una URL suele ser como la de la imagen, en realidad esto se trata de una “traducción” de una **dirección IP** que apunta al servidor del cual será consumida determinada información o acceso a un servicio.
@@ -44,7 +44,7 @@ La principal característica de este modelo es el hecho de que **un mismo servic
 > Por ejemplo, no es lo mismo un servidor que podamos armar de forma casera con una computadora vieja, que un servidor de Google o de Amazon con todas las prestaciones técnicas de última generación.
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/S3-0/2.png?raw=true" alt="Forma de una URL" >            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/introduccion-web/2.png?raw=true" alt="Forma de una URL" >            
 </p>
 ---
 

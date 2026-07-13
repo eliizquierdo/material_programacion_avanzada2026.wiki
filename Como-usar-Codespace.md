@@ -15,7 +15,7 @@ Haz clic en **☁️ Abrir en Codespace**.
 Se abre una pantalla de GitHub. Haz clic en **Create new codespace**:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/crear-codespace.png?raw=true" alt="Crear Codespace" width="400">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/crear-codespace.png?raw=true" alt="Crear Codespace" width="400">            
 </p>
 
 > ⏳ La primera vez tarda **2 a 3 minutos** mientras instala Maven, MariaDB y Tomcat automáticamente.
@@ -33,7 +33,7 @@ O desde el menú: **Terminal → New Terminal**
 Para verificar si todo corre normal, ejecuta lo que ves en la siguiente imagen:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/s0/comprobar-funciona-todo.png?raw=true" alt="comprobar que funciona todo" width="600">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/comprobar-funciona-todo.png?raw=true" alt="comprobar que funciona todo" width="600">            
 </p>
 
 ---
