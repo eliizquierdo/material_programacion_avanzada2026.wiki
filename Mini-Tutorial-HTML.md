@@ -295,4 +295,4 @@ Con este HTML básico ya estás listo para entender:
 
 ---
 
-← [Introducción a la Web](Introducción-a-la-Web) · [🏠 Inicio](Home) · [Introducción a Maven →](S3.1.2‐Introducción-a-Maven)
+← [Introducción a la Web](Introducción-a-la-Web) · [🏠 Inicio](Home) · [Introducción a Maven →](Introducción-a-Maven)

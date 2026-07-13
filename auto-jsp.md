@@ -153,4 +153,4 @@ En el patrón MVC, ¿cuál es el rol del JSP?
 
 ---
 
-← [Volver a Archivos JSP](S3.1.3‐Archivos-jsp) · [🏠 Inicio](Home)
+← [Volver a Archivos JSP](Archivos-JSP) · [🏠 Inicio](Home)

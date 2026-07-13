@@ -182,7 +182,7 @@ Podés personalizar la apariencia del editor para mejorar la visibilidad:
 
 ---
 
-← [Introducción a VS Code](Introducción-a-vsCode) . [🏠 Inicio](Home) · [Preparación del entorno Java Web →](S3.1.1‐Preparación-del-entorno)
+← [Introducción a VS Code](Introducción-a-vsCode) . [🏠 Inicio](Home) · [Preparación del entorno Java Web →](Preparación-del-entorno-Java-Web)
 
 ---
 

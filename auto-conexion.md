@@ -135,4 +135,4 @@ Responde cada pregunta antes de ver la respuesta.
 
 ---
 
-← [Volver a Clase Conexion](S3.3.2-Clase-Conexion) · [🏠 Inicio](Home)
+← [Volver a Clase Conexion](Clase-Conexion) · [🏠 Inicio](Home)

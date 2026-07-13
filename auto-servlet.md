@@ -153,4 +153,4 @@ Respondé cada pregunta antes de ver la respuesta.
 
 ---
 
-← [Volver a ¿Qué es un Servlet?](S3.1.4‐Servlet) · [🏠 Inicio](Home)
+← [Volver a ¿Qué es un Servlet?](Servlet) · [🏠 Inicio](Home)

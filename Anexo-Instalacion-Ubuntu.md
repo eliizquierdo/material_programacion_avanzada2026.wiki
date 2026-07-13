@@ -1,0 +1,320 @@
+# Configuración de entorno Java Web en Ubuntu
+## Visual Studio Code + Maven + Tomcat 7
+
+Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 7.
+
+---
+
+## 🛠️ Paso 1: Instalamos Visual Studio Code y extensiones para Java Web
+
+### 1.1 Descargamos e instalamos VSCode
+
+**Opción 1: Desde Snap Store (Recomendada)**
+```bash
+sudo snap install code --classic
+```
+
+**Opción 2: Desde repositorio oficial de Microsoft**
+```bash
+# Agregar clave GPG de Microsoft
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+sudo install -o root -g root -m 644 packages.microsoft.gpg /etc/apt/trusted.gpg.d/
+
+# Agregar repositorio
+echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/trusted.gpg.d/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
+
+# Actualizar e instalar
+sudo apt update
+sudo apt install code
+```
+
+### 1.2 Instalamos extensiones necesarias
+
+Desde la barra lateral izquierda de VSCode, hacemos clic en el ícono de **Extensiones**.
+
+Buscamos e instalamos:
+* `Extension Pack for Java`
+* `JSP Language Support`
+* `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
+
+> 💡 Para instalar una extensión, se busca en el marketplace y una vez encontrada se presiona Install.
+
+---
+
+## ✅ Paso 2: Instalamos el JDK 8
+
+### 2.1 Actualizar repositorios del sistema
+```bash
+sudo apt update
+```
+
+### 2.2 Instalar OpenJDK 8
+```bash
+sudo apt install openjdk-8-jdk
+```
+
+### 2.3 Verificar instalación
+```bash
+java -version
+javac -version
+```
+
+### 2.4 Configurar versión predeterminada (si tienes múltiples versiones)
+```bash
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
+```
+
+> ⚠️ La ubicación típica del JDK en Ubuntu es: `/usr/lib/jvm/java-8-openjdk-amd64`
+
+---
+
+## ⚙️ Paso 3: Instalamos Apache Maven
+
+### Opción 1: Instalación desde repositorios (Recomendada)
+```bash
+sudo apt install maven
+```
+
+### Opción 2: Instalación manual
+```bash
+# Descargar Maven
+wget https://archive.apache.org/dist/maven/maven-3/3.8.8/binaries/apache-maven-3.8.8-bin.tar.gz
+
+# Extraer a directorio del sistema
+sudo tar -xzf apache-maven-3.8.8-bin.tar.gz -C /opt/
+
+# Crear enlace simbólico
+sudo ln -s /opt/apache-maven-3.8.8 /opt/maven
+```
+
+---
+
+## 🧹 Paso 4: Configuramos las variables de entorno de Java y Maven
+
+### 4.1 Editar archivo de configuración del perfil
+```bash
+nano ~/.bashrc
+```
+
+### 4.2 Agregar variables de entorno
+Agregar al final del archivo `~/.bashrc`:
+
+```bash
+# Configuración Java y Maven
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+export PATH=$PATH:$JAVA_HOME/bin
+
+# Solo si instalaste Maven manualmente
+export MAVEN_HOME=/opt/maven
+export PATH=$PATH:$MAVEN_HOME/bin
+```
+
+### 4.3 Recargar configuración
+```bash
+source ~/.bashrc
+```
+
+### 4.4 Verificar configuración
+```bash
+java -version
+mvn -version
+```
+
+> 💡 Si instalaste Maven desde repositorios, no necesitas configurar `MAVEN_HOME`.
+
+---
+
+## 🐱 Paso 5: Instalamos y configuramos Tomcat 7
+
+### 5.1 Crear usuario dedicado para Tomcat
+```bash
+sudo useradd -r -m -U -d /opt/tomcat -s /bin/false tomcat
+```
+
+### 5.2 Descargar Tomcat 7
+```bash
+cd /tmp
+wget https://archive.apache.org/dist/tomcat/tomcat-7/v7.0.109/bin/apache-tomcat-7.0.109.tar.gz
+```
+
+### 5.3 Extraer e instalar
+```bash
+# Extraer a directorio final
+sudo tar -xzf apache-tomcat-7.0.109.tar.gz -C /opt/tomcat --strip-components=1
+
+# Cambiar propietario
+sudo chown -R tomcat: /opt/tomcat
+
+# Hacer ejecutables los scripts
+sudo chmod +x /opt/tomcat/bin/*.sh
+```
+
+### 5.4 Configurar variable de entorno para Tomcat
+```bash
+echo 'export CATALINA_HOME=/opt/tomcat' | sudo tee -a /etc/environment
+```
+
+### 5.5 (OPCIONAL) Iniciar el servidor Tomcat
+```bash
+sudo /opt/tomcat/bin/startup.sh
+```
+
+Verificar en el navegador:
+```
+http://localhost:8080
+```
+
+### 5.6 (OPCIONAL) Parar el servidor Tomcat
+```bash
+sudo /opt/tomcat/bin/shutdown.sh
+```
+
+---
+
+## 🚀 Probamos ejecutar el proyecto demo
+
+### Paso 1: Abrir el proyecto en VSCode
+```bash
+# Navegar a la carpeta del proyecto
+cd /ruta/del/proyecto
+
+# Abrir VSCode en la carpeta actual
+code .
+```
+
+### Paso 2: Desplegar el proyecto a Tomcat
+
+Desde la terminal integrada de VSCode (Ctrl+ñ para visualizarla si no está visible):
+
+```bash
+mvn clean package
+mvn tomcat7:run
+```
+
+### Paso 3: Verificar en el navegador
+```
+http://localhost:8080/demo
+```
+
+---
+
+## 🎯 Comandos útiles para el desarrollo diario
+
+### Gestión de Tomcat
+```bash
+# Iniciar Tomcat standalone
+sudo /opt/tomcat/bin/startup.sh
+
+# Parar Tomcat standalone
+sudo /opt/tomcat/bin/shutdown.sh
+
+# Ver logs de Tomcat
+sudo tail -f /opt/tomcat/logs/catalina.out
+```
+
+### Comandos Maven útiles
+```bash
+# Limpiar y compilar proyecto
+mvn clean compile
+
+# Ejecutar pruebas
+mvn test
+
+# Crear WAR
+mvn package
+
+# Ejecutar con Tomcat embebido
+mvn tomcat7:run
+
+# Limpiar completamente el proyecto
+mvn clean
+```
+
+### Verificación del entorno
+```bash
+# Verificar versiones instaladas
+java -version
+javac -version
+mvn -version
+
+# Ver variables de entorno
+echo $JAVA_HOME
+echo $CATALINA_HOME
+echo $PATH
+```
+
+---
+
+## 🔧 Solución de problemas comunes
+
+### Error: JAVA_HOME no encontrado
+```bash
+# Verificar ruta correcta
+ls /usr/lib/jvm/
+# Ajustar la variable en ~/.bashrc con la ruta correcta
+```
+
+### Error: Puerto 8080 en uso
+```bash
+# Ver qué proceso usa el puerto
+sudo lsof -i :8080
+
+# Matar proceso si es necesario
+sudo kill -9 <PID>
+```
+
+### Maven no encuentra dependencias
+```bash
+# Limpiar repositorio local
+rm -rf ~/.m2/repository
+
+# Forzar descarga de dependencias
+mvn dependency:purge-local-repository
+```
+
+### Permisos de Tomcat
+```bash
+# Asegurar permisos correctos
+sudo chown -R tomcat: /opt/tomcat
+sudo chmod +x /opt/tomcat/bin/*.sh
+```
+
+---
+
+## 📋 Resumen de ubicaciones importantes
+
+| Componente | Ubicación en Ubuntu |
+|------------|---------------------|
+| Java JDK | `/usr/lib/jvm/java-8-openjdk-amd64` |
+| Maven (repositorio) | `/usr/share/maven` |
+| Maven (manual) | `/opt/maven` |
+| Tomcat | `/opt/tomcat` |
+| Variables de entorno | `~/.bashrc` |
+| Repositorio Maven local | `~/.m2/repository` |
+
+---
+
+## 🎉 ¡Listo!
+
+Ahora tienes un entorno de desarrollo Java Web completo en Ubuntu, integrado con:
+- ✅ Visual Studio Code con extensiones Java
+- ✅ OpenJDK 8 
+- ✅ Apache Maven
+- ✅ Apache Tomcat 7
+- ✅ Variables de entorno configuradas
+
+Puedes comenzar a desarrollar aplicaciones web Java con JSP, Servlets y Maven como gestor de dependencias.
+
+---
+
+## 📚 Referencias adicionales
+
+- [Documentación oficial de OpenJDK](https://openjdk.java.net/)
+- [Guía de Maven](https://maven.apache.org/guides/getting-started/)
+- [Documentación de Apache Tomcat](https://tomcat.apache.org/tomcat-7.0-doc/)
+- [Extensiones Java para VSCode](https://code.visualstudio.com/docs/java/java-tutorial)
+
+---
+
+← [Resumen Tema 4](Resumen-BD-Herencia) · [🏠 Inicio](Home) · [Resumen completo de Servlets →](Anexo-Resumen-completo-Servlets)

@@ -123,4 +123,4 @@ Los errores aparecen directamente en la terminal donde corre `run`. Si la app no
 
 ---
 
-← [Preparación del entorno Java Web](S3.1.1‐Preparación-del-entorno) · [🏠 Inicio](Home) · [Introducción a la Web →](Introducción-a-la-Web)
+← [Preparación del entorno Java Web](Preparación-del-entorno-Java-Web) · [🏠 Inicio](Home) · [Introducción a la Web →](Introducción-a-la-Web)

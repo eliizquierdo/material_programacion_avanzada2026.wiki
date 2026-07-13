@@ -135,4 +135,4 @@ En el flujo Servlet → JSP, ¿qué hace el método `forward()`?
 
 ---
 
-← [Volver a Ciclo de una petición web](S3.1.2b-Ciclo-de-una-peticion-web) · [🏠 Inicio](Home)
+← [Volver a Ciclo de una petición web](Ciclo-de-una-peticion-web) · [🏠 Inicio](Home)

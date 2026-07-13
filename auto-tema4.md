@@ -153,4 +153,4 @@ Respondé cada pregunta antes de ver la respuesta.
 
 ---
 
-← [Volver a Resumen Tema 4](S3.4.6-Resumen) · [🏠 Inicio](Home)
+← [Volver a Resumen Tema 4](Resumen-BD-Herencia) · [🏠 Inicio](Home)

@@ -153,4 +153,4 @@ Responde cada pregunta antes de ver la respuesta.
 
 ---
 
-← [Volver a Introducción a Maven](S3.1.2‐Introducción-a-Maven) · [🏠 Inicio](Home)
+← [Volver a Introducción a Maven](Introducción-a-Maven) · [🏠 Inicio](Home)
