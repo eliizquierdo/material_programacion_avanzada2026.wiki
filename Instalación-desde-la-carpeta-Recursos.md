@@ -2,7 +2,7 @@
 
 > ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows 11**.  
 En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aquí:  
-👉 [Preparación del entorno](https://github.com/eliizquierdo/material-programacion-avanzada/wiki/S3.1.1%E2%80%90Preparaci%C3%B3n-del-entorno)
+👉 [Preparación del entorno](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/S3.1.1%E2%80%90Preparaci%C3%B3n-del-entorno)
 
 
 📂 **Carpeta Recursos disponible en GitHub:**  
