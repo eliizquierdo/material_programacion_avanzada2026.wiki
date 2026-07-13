@@ -1,5 +1,3 @@
-# Transacciones en Bases de Datos
-
 El concepto de transacción en bases de datos es fundamental para garantizar la integridad y consistencia de los datos. Una transacción es una secuencia de una o más operaciones (como insertar, actualizar o eliminar) que se ejecutan como una unidad lógica, única e indivisible.
 
 ## 🔑 Principio Fundamental: Todo o Nada

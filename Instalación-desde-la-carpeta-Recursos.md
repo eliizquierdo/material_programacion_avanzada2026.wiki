@@ -1,5 +1,3 @@
-# 🚀 Pasos para instalar desde Recursos
-
 > ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows 11**.  
 En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aquí:  
 👉 [Preparación del entorno](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Preparaci%C3%B3n-del-entorno-Java-Web)

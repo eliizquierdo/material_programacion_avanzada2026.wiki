@@ -1,5 +1,3 @@
-# Comparativa de `persona-form.jsp`: De Simple a Robusto
-
 El nuevo formulario (`persona-form.jsp`) incorpora JSTL y Expression Language (EL) para manejar dinámicamente los mensajes de error y precargar los datos, eliminando la necesidad de código Java (`scriptlets`) dentro de la vista.
 
 ## Tabla Comparativa

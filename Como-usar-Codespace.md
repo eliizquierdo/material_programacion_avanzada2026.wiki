@@ -1,5 +1,3 @@
-# ☁️ Cómo usar GitHub Codespace
-
 GitHub Codespace es un entorno de desarrollo que corre **directamente en el navegador**, con Java, Maven, Tomcat y la base de datos ya configurados. No necesitas instalar nada en tu computadora.
 
 ---

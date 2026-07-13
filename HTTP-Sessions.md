@@ -1,5 +1,3 @@
-# 🔐 HTTP Sessions (Sesiones)
-
 ## El problema: HTTP no tiene memoria
 
 Cada vez que el navegador hace una petición al servidor, HTTP la trata como si fuera la primera. El servidor no recuerda quién eres.

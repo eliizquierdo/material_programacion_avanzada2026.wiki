@@ -1,4 +1,4 @@
-# ¿Cómo funciona la WEB?
+## ¿Cómo funciona la WEB?
 
 El ámbito del desarrollo web es totalmente distinto al ámbito del desarrollo de aplicaciones de escritorio, no solo por utilizar tecnologías diferentes en cuanto a lenguajes de programación, sino también por el tipo de arquitectura sobre el cual los programas desarrollados van a tener que trabajar.
 

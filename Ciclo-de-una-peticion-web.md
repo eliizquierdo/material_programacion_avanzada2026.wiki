@@ -1,5 +1,3 @@
-# Ciclo de una petición web
-
 Antes de ver JSP y Servlets en detalle, es importante entender **qué pasa exactamente** desde que el usuario escribe una URL hasta que ve la página en pantalla.
 
 ---

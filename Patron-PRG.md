@@ -1,5 +1,3 @@
-# Patrón PRG (Post / Redirect / Get)
-
 El patrón **PRG** resuelve un problema muy común al trabajar con formularios: el doble envío accidental al recargar la página.
 
 ---

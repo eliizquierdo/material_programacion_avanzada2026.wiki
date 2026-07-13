@@ -1,5 +1,3 @@
-# 📚 Mini Tutorial de HTML - Lo Esencial
-
 *Para estudiantes de bachillerato - Preparación para Java Web (JSP/Servlets)*
 
 ---

@@ -1,5 +1,3 @@
-# Mi primer formulario con Servlet
-
 Antes de encarar el Mini-CRUD completo, vamos a hacer el ejemplo más simple posible:
 un formulario que recibe un **nombre** y lo muestra de vuelta en pantalla.
 

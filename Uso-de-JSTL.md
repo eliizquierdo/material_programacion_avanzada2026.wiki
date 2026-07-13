@@ -1,4 +1,4 @@
-# Control de Unicidad del Código (Clave Primaria en Memoria)
+## Control de Unicidad del Código (Clave Primaria en Memoria)
 
 Antes de integrar una Base de Datos (BD) real, donde el motor impondrá la restricción de Clave Primaria (PK), debemos implementar la validación de unicidad en nuestra capa de control (Servlet). Esto asegura una mejor experiencia de usuario, evitando que los errores de la BD se muestren directamente.
 

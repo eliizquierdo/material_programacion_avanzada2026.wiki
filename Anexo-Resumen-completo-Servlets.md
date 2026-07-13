@@ -1,5 +1,3 @@
-# Servlets - Resumen Completo
-
 ## Estructura básica de un Servlet
 
 ### 1. Declaración y anotaciones

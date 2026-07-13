@@ -1,5 +1,3 @@
-# Errores frecuentes en Java Web
-
 Esta página reúne los errores más comunes al trabajar con Servlets, JSP y Tomcat, con su causa y solución.
 
 ---
