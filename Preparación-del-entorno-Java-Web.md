@@ -77,9 +77,11 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 6. Verificamos:
-```bash
+
+```
    java -version
-   mvn -version
+    y
+   maven -version
 ```
  
   <p align="center">
