@@ -139,7 +139,7 @@ Si aparece esta ventana es porque todo salió ok.
  
  
 📦 Proyecto de ejemplo:
-[Descargar Demo](https://drive.google.com/file/d/1h1vHeaP-RL9eM4NgprmJDHNA0ARyWnI7/view?usp=sharing) 
+[Descargar Demo](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/demo17.zip) 
  
 ---
  
