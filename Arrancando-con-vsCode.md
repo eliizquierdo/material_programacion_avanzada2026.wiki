@@ -53,7 +53,7 @@ Java Extension Pack está compuesta por varias extensiones que se han identifica
 Para el correcto funcionamiento de la extensión de Java, es necesario tener instalado los siguientes componentes:
 
 1. **Visual Studio Code** actualizado.
-2. **Java Development Kit JDK 11 (LTS)** o superior.
+2. **Java Development Kit JDK 17 (LTS)** o superior.
 
 > Se recomienda que instalen la versión distribuida por **AdoptOpenJDK** o **Zulu**
 
