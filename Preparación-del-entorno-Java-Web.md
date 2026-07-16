@@ -35,7 +35,7 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
 <ul>
 <li>Descargá el archivo <strong><code>demo.zip</code></strong> desde el repositorio:<br>
 👉 <a href="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/demo.zip">demo.zip</a></li>
-<li>Descomprimilo en la carpeta que prefieras (por ejemplo, en <strong>Documentos</strong>).</li>
+<li>Descomprimilo en la carpeta que prefieras (por ejemplo, en <strong>Workspace (carpeta donde guardas tus proyectos)</strong>).</li>
 <li>Abrí la carpeta descomprimida con <strong>VS Code</strong> (<code>Archivo &gt; Abrir carpeta...</code>).</li>
 </ul>
 <hr>
