@@ -23,7 +23,8 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
 <p>💡 Al descomprimir Tomcat, verificá que dentro de <code>C:\apache-tomcat-10.1.x</code> estén directamente las carpetas <code>bin</code>, <code>conf</code>, <code>webapps</code>, etc. Si en cambio aparece una subcarpeta con el mismo nombre repetida adentro, movés todo un nivel hacia arriba.</p>
 </blockquote>
 <hr>
-<h2>☕ Paso 2: Instalar JDK 17 (si no está instalado)</h2>
+<h2>☕ Paso 2: Instalar JDK 17 (**si no está instalado**)</h2>
+Si tenes dudas si lo tenes instalado, abrí una terminal y ejecuta: **java -version**
 <p>El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde <code>recursos-instalacion</code>, descargalo directo desde la página oficial de <strong>Eclipse Temurin</strong>:</p>
 <p>👉 <a href="https://adoptium.net/temurin/releases/?version=17&amp;os=windows&amp;arch=x64">Descargar Eclipse Temurin JDK 17 (Windows x64, .msi)</a></p>
 <ul>
