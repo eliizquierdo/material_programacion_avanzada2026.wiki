@@ -4,28 +4,21 @@ Antes de ver JSP y Servlets en detalle, es importante entender **qué pasa exact
 
 ## El ciclo completo
 
-```
- CLIENTE (navegador)              SERVIDOR (Tomcat)
- ┌─────────────────┐              ┌──────────────────────────────┐
- │                 │              │                               │
- │  1. El usuario  │──────────────▶  2. Tomcat recibe el request │
- │  escribe la URL │   HTTP GET   │                              │
- │  o envía form   │              │  3. ¿Quién maneja esta URL?  │
- │                 │              │     ┌─────────────────────┐  │
- │                 │              │     │  web.xml / @WebServlet│ │
- │                 │              │     └────────┬────────────┘  │
- │                 │              │              │               │
- │                 │              │     ┌────────▼────────────┐  │
- │                 │              │     │      Servlet        │  │
- │                 │              │     │  (lógica Java)      │  │
- │                 │              │     └────────┬────────────┘  │
- │                 │              │              │               │
- │                 │              │     ┌────────▼────────────┐  │
- │  6. El navegador│◀─────────────│     │    JSP / HTML       │  │
- │  muestra la     │   HTTP 200   │     │  (genera respuesta) │  │
- │  respuesta      │   + HTML     │     └─────────────────────┘  │
- └─────────────────┘              └──────────────────────────────┘
-```
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
+</p>
+
+## El ciclo completo
+
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
+</p>
+
+## El ciclo completo
+
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
+</p>
 
 ---
 
