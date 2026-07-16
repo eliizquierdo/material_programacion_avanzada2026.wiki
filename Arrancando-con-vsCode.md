@@ -1,4 +1,3 @@
-
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><p>Esta guía está diseñada para facilitar la transición hacia <strong>Visual Studio Code (VS Code)</strong>, optimizando el entorno de desarrollo para los cursos de programación avanzada.</p>
