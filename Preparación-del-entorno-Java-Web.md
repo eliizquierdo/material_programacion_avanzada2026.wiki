@@ -1,4 +1,4 @@
-En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las herramientas necesarias y desplegar nuestra primera aplicación web en Java. A medida que avancemos, iremos comprendiendo el propósito de cada paso y cómo se integra en el desarrollo profesional de software.
+EEn este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las herramientas necesarias y desplegar nuestra primera aplicación web en Java. A medida que avancemos, iremos comprendiendo el propósito de cada paso y cómo se integra en el desarrollo profesional de software.
  
 # 🚀 Pasos para instalar desde Recursos
 > ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows 11**.  
@@ -6,8 +6,8 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
 👉 [Anexo](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Instalaci%C3%B3n-desde-la-carpeta-Recursos)
  
  
-📂 **Carpeta Recursos disponible en GitHub:**  
-👉 [Acceder a Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos)
+📂 **Carpeta recursos-instalacion disponible en GitHub:**  
+👉 [Acceder a recursos-instalacion](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/recursos-instalacion)
  
 ---
  
@@ -17,7 +17,7 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
  
 ## 📂 Paso 1: Copiar carpetas necesarias
  
-Desde la carpeta [Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos):
+Desde la carpeta [recursos-instalacion](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/recursos-instalacion):
  
 - Copiar **`apache-maven-3.9.10`** y **`apache-tomcat-10.1.x`** en `C:\`.
 > 💡 Al descomprimir Tomcat, verificá que dentro de `C:\apache-tomcat-10.1.x` estén directamente las carpetas `bin`, `conf`, `webapps`, etc. Si en cambio aparece una subcarpeta con el mismo nombre repetida adentro, movés todo un nivel hacia arriba.
@@ -26,15 +26,17 @@ Desde la carpeta [Recursos](https://github.com/eliizquierdo/material_programacio
  
 ## ☕ Paso 2: Instalar JDK 17 (si no está instalado)
  
-En la carpeta [Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos) se encuentra el instalador:
+El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recursos-instalacion`, descargalo directo desde la página oficial de **Eclipse Temurin**:
  
-- Copiar el archivo **`jdk-17-hotspot-win_x64`** al Escritorio.  
-- Ejecutarlo e instalar normalmente.
+👉 [Descargar Eclipse Temurin JDK 17 (Windows x64, .msi)](https://adoptium.net/temurin/releases/?version=17&os=windows&arch=x64)
+ 
+- Elegí el paquete **JDK**, tipo **.msi**, para Windows x64.
+- Ejecutalo e instalá normalmente (dejá tildada la opción de agregar al PATH si la ofrece el instalador).
 ---
  
 ## 📁 Paso 3: Copiar el workspace
  
-- Mover la carpeta **`vs_workspace`** (disponible en [Recursos](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/Recursos)) a **Documentos**.
+- Mover la carpeta **`vs_workspace`** (disponible en [recursos-instalacion](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/recursos-instalacion)) a **Documentos**.
 ---
  
 ## 🧹 Paso 4: Configurar variables de entorno de Java y Maven
