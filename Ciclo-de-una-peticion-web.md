@@ -5,19 +5,7 @@ Antes de ver JSP y Servlets en detalle, es importante entender **qué pasa exact
 ## El ciclo completo
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
-</p>
-
-## El ciclo completo
-
-<p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
-</p>
-
-## El ciclo completo
-
-<p align="center">
-  <img src="https://github.com/eliizquierdo/material-programacion-avanzada/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/tema1-manejo-basico/cliente-servidor.png?raw=true" alt="Ciclo de una petición web: cliente y servidor" width="600">
 </p>
 
 ---
