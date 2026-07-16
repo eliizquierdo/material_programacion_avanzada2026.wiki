@@ -77,7 +77,9 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 6. Verificamos:
 ```bash
    java -version
+
    mvn -version
+
 ```
  
   <p align="center">
