@@ -89,7 +89,7 @@ Una de sus grandes ventajas es que nos permite <strong>unificar la estructura de
 &lt;/dependency&gt;
 </code></pre>
 <blockquote>
-<p>⚠️ Ojo con el <code>groupId</code>/<code>artifactId</code>: es <code>jakarta.servlet</code> (no <code>javax.servlet</code>). Tomcat 10 y versiones posteriores usan el namespace <code>jakarta.*</code>, por eso también los <code>import</code> en el código Java van a cambiar más adelante.</p>
+<p>⚠️ Ojo con el <code>groupId</code>/<code>artifactId</code>: es <code>jakarta.servlet</code> (no <code>javax.servlet</code>). Tomcat 10 y versiones posteriores usan el namespace <code>jakarta.*</code>.</p>
 </blockquote>
 <h3>📌 Plugin de Tomcat</h3>
 <p>Dentro de <code>&lt;plugins&gt;</code>, vamos a incluir:</p>
