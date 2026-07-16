@@ -1,3 +1,5 @@
+
+Preparacion del entorno java web v2 · MD
 En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las herramientas necesarias y desplegar nuestra primera aplicación web en Java. A medida que avancemos, iremos comprendiendo el propósito de cada paso y cómo se integra en el desarrollo profesional de software.
  
 # 🚀 Pasos para instalar desde Recursos
@@ -78,8 +80,8 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ```bash
    java -version
    mvn -version
-  
-``` 
+```
+ 
   <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png?raw=true" alt="java-version" width="500">            
 </p>
