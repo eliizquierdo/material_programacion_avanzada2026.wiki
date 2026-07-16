@@ -77,11 +77,8 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 6. Verificamos:
 ```bash
    java -version
-
    mvn -version
-
-```
- 
+``` 
   <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png?raw=true" alt="java-version" width="500">            
 </p>
