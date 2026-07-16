@@ -111,6 +111,19 @@ Al presionar el botón **"Create Java Project"** aparecerá una ventana donde po
 
 ![Opciones de tipo de proyecto](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/7.png?raw=true)
 
+> **¿No aparece el botón "Create Java Project"?**
+>
+> Si al ir al Explorador (`Ctrl + Shift + E`) no ves la opción de crear un proyecto Java, hacé lo siguiente:
+>
+> 1. Abrí la paleta de comandos con `Ctrl + Shift + P`.
+> 2. Escribí **"Java: Create Java Project"** y seleccionalo de la lista.
+> 3. Vas a ver las mismas opciones que en la imagen de arriba (Maven, Gradle, No build tools, etc.). Seleccioná **"No build tools"** y continuá con el Paso 7 con normalidad.
+>
+> Si tampoco aparece ese comando en la paleta, es señal de que el Java Extension Pack no terminó de instalarse o de activarse. Probá:
+> - Reiniciar VS Code por completo.
+> - Correr **"Java: Clean Java Language Server Workspace"** desde la paleta de comandos (`Ctrl + Shift + P`) y reiniciar de nuevo.
+> - Verificar en la pestaña de Extensiones que el **Extension Pack for Java** figure como instalado (no solo "descargando").
+
 ---
 
 ### Paso 7 — Seleccionar la ubicación del proyecto
