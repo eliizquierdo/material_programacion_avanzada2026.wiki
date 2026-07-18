@@ -96,7 +96,7 @@ Agregamos:
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 
-6. Verificamos:
+6. Verificamos  desde la terminal:
 
 ```bash
    java -version
@@ -121,7 +121,7 @@ Agregamos:
 
 ### 5.1 (OPCIONAL) Iniciamos el servidor Tomcat
 
-Ejecutamos: 
+Ejecutamos  desde la terminal: 
 
 ```bat
 C:\tomcat10\bin\startup.bat
