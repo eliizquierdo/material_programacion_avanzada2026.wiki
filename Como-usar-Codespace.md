@@ -102,6 +102,7 @@ Editar código en el Codespace **no** actualiza automáticamente la página de G
 ```
 
 **Sobre quién puede modificar tus archivos:** 
+
 Cualquiera puede abrir un Codespace desde el link de la wiki y probar el proyecto, pero si no es colaborador de tu repositorio, sus cambios **no** pueden llegar a tu repo — GitHub los manda automáticamente a una copia (fork) propia de esa persona. Tu código está a salvo salvo que agregues a alguien explícitamente como colaborador en Settings → Collaborators.
 ---
 
