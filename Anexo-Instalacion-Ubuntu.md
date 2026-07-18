@@ -35,7 +35,8 @@ Desde la barra lateral izquierda de VSCode, hacemos clic en el ícono de **Exten
 
 Buscamos e instalamos:
 * `Extension Pack for Java`
-* `JSP Language Support`
+* `JSP Language Support` *(opcional, mejora el resaltado de sintaxis y autocompletado en los .jsp)*
+* `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
 * `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
 
 > 💡 Para instalar una extensión, se busca en el marketplace y una vez encontrada se presiona Install.
