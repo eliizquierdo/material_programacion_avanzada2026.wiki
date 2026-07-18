@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — Patrón MVC
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 
@@ -89,7 +89,7 @@ Respondé cada pregunta antes de ver la respuesta.
 
 ✅ **C) Para facilitar el mantenimiento, las pruebas y la colaboración, ya que cada capa puede cambiar sin afectar las otras**
 
-💡 Si cambias de MySQL a PostgreSQL, solo modificás el DAO. Si cambiás el diseño visual, solo modificás el JSP. El Servlet (controlador) no necesita cambiar en ninguno de los dos casos.
+💡 Si se cambia de MySQL a PostgreSQL, solo se modifica el DAO. Si se cambia el diseño visual, solo se modifica el JSP. El Servlet (controlador) no necesita cambiar en ninguno de los dos casos.
 </details>
 
 ---
