@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — Patrón DAO y JDBC
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 
