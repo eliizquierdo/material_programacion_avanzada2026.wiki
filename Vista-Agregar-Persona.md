@@ -1,4 +1,4 @@
-> 📦 **Proyecto:** `mini-crud0` (Fase 1) — [⬇️ Descargar ZIP](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/mini-crud0.zip) · [☁️ Abrir en Codespace](https://codespaces.new/Programacion2-Teoricos/javaWeb/tree/mini-crud0)
+> 📦 **Proyecto:** `mini-crud0` (Fase 1) — [⬇️ Descargar ZIP](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud0/mini-crud0.zip) · [☁️ Abrir en Codespace](https://codespaces.new/Programacion2-Teoricos/javaWeb/tree/mini-crud0)
 
 ### 🌐 Página Agregar Persona: persona-form.jsp
 
