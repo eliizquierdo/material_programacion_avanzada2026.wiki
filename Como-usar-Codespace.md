@@ -86,6 +86,22 @@ Cada vez que modifiques algo, presiona **Ctrl+C** en la terminal para detener To
 run
 ```
 
+### ⚠️ Importante: los cambios no se guardan solos en GitHub
+
+Editar código en el Codespace **no** actualiza automáticamente la página de GitHub, ni al revés. Son dos copias separadas hasta que las sincronices a mano:
+
+- **Codespace → GitHub:** si modificás algo en el Codespace y querés que quede guardado en el repositorio, hay que hacer en la terminal:
+```bash
+  git add .
+  git commit -m "describe brevemente el cambio"
+  git push
+```
+- **GitHub → Codespace:** si editaste algo directo en GitHub (por ejemplo desde el navegador) mientras tenías un Codespace abierto, hay que traer ese cambio con:
+```bash
+  git pull
+```
+
+**Sobre quién puede modificar tus archivos:** cualquiera puede abrir un Codespace desde el link de la wiki y probar el proyecto, pero si no es colaborador de tu repositorio, sus cambios **no** pueden llegar a tu repo — GitHub los manda automáticamente a una copia (fork) propia de esa persona. Tu código está a salvo salvo que agregues a alguien explícitamente como colaborador en Settings → Collaborators.
 ---
 
 ## 6. Volver a usar un Codespace que ya creaste
