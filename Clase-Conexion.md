@@ -1,3 +1,69 @@
+> 📦 **Proyecto:** `mini-crud-sql` (Tema 3 — JDBC + MySQL) — [⬇️ Descargar ZIP](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud-sql/mini-crud-sql.zip) · [☁️ Abrir en Codespace](https://codespaces.new/Programacion2-Teoricos/javaWeb/tree/mini-crud-sql)
+
+# 🔌 Clase Conexion
+
+## ¿Por qué necesitamos esta clase?
+
+Sin una clase `Conexion`, cada vez que un DAO necesita acceder a la base de datos tendría que repetir todo esto:
+
+```java
+// ❌ Código repetitivo en CADA método del DAO
+String url = "jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC";
+Connection con = DriverManager.getConnection(url, "root", "admin123");
+// ... usar la conexión
+con.close();
+```
+
+Si la contraseña cambia, hay que buscar y cambiar en 10 lugares distintos.
+
+Con la clase `Conexion`, cualquier DAO hace simplemente:
+
+```java
+// ✅ Una sola línea
+Connection con = Conexion.obtener();
+```
+
+**Ventajas:**
+- Los parámetros de conexión están en **un solo lugar**
+- Las credenciales van en un archivo separado, no en el código Java
+- El cierre de la conexión lo maneja `try-with-resources` automáticamente
+
+---
+
+## ¿Qué es una Factoría Estática?
+
+La clase usa el patrón **Static Factory Method**: un método `static` que crea y devuelve objetos sin necesidad de usar `new`.
+
+La palabra clave `static` permite llamar al método usando el nombre de la clase directamente:
+
+```java
+Connection con = Conexion.obtener(); // sin new, sin instancia
+```
+
+---
+
+## Paso 1 — Archivo de configuración (db.properties)
+
+Las credenciales van en un archivo de texto separado, **no en el código Java**. Esto es importante porque:
+- Si alguien ve tu código en GitHub, no ve la contraseña
+- Si cambia la contraseña, solo cambias el `.properties`, no el `.java`
+
+Ubicación: `src/main/resources/db.properties`
+
+```properties
+# Configuración de la base de datos
+db.url=jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
+db.username=java_dev
+db.password=java2026
+```
+
+### Anatomía de la URL JDBC
+jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
+└─┬─┘└───┬──┘└──────┬──────┘└─────┬─────┘└──────────────┬──────────────┘
+│      │          │             │                     │
+Protocolo │      Servidor      Base de               Parámetros
+Subprot.    :puerto      datos                 opcionales
+
 | Parte | Descripción |
 |---|---|
 | `jdbc:mysql` | Protocolo para conectarse a MySQL desde Java |
