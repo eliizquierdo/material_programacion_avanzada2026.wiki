@@ -5,9 +5,6 @@ Esta guía te ayudará a configurar un entorno de desarrollo completo para Java 
 
 > ⚠️ **Nota:** Esta guía fue actualizada a JDK 17 y Tomcat 10, pero no pudo verificarse paso a paso en un entorno Ubuntu real. Si encontrás algún error o comando que no funcione, avisá para corregirlo.
 
-Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 10.
-
----
 ---
 
 ## 🛠️ Paso 1: Instalamos Visual Studio Code y extensiones para Java Web
