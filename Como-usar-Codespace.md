@@ -44,7 +44,7 @@ En la terminal escribe:
 run
 ```
 
-Maven compila el proyecto y arranca Tomcat 7 automáticamente. Cuando veas una línea como:
+Maven compila el proyecto y arranca Tomcat 10 automáticamente. Cuando veas una línea como:
 
 ```
 INFO: Starting Coyote HTTP/1.1 on http-8080
@@ -109,7 +109,7 @@ run
 
 | Comando | ¿Qué hace? |
 |---|---|
-| `run` | Compila el proyecto y arranca Tomcat 7 en el puerto 8080 |
+| `run` | Compila el proyecto y arranca Tomcat 10 en el puerto 8080 |
 | `mysql-escuela` | Abre la consola de MariaDB en la base de datos `escuela` |
 | **Ctrl+C** | Detiene Tomcat (en la terminal donde corre `run`) |
 
