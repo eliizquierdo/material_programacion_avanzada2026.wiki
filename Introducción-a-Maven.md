@@ -105,7 +105,7 @@ Entre las etiquetas `<dependencies>`, agregamos:
 </dependency>
 ```
 
-> ⚠️ Ojo con el `groupId`/`artifactId`: es `jakarta.servlet` (no `javax.servlet`). Tomcat 10 y versiones posteriores usan el namespace `jakarta.*`, por eso también los `import` en el código Java van a cambiar más adelante.
+> ⚠️ Ojo con el `groupId`/`artifactId`: es `jakarta.servlet` (no `javax.servlet`). Tomcat 10 y versiones posteriores usan el namespace `jakarta.*`.
 
 ### 📌 Plugin de Tomcat
 
