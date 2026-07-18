@@ -77,14 +77,19 @@ JSTL (JavaServer Pages Standard Tag Library) es un conjunto de etiquetas persona
 
 ### 2.1. Adición de la Dependencia JSTL en pom.xml
 
-Para usar JSTL, debes asegurarte de que la dependencia esté declarada en tu archivo `pom.xml`:
+Para usar JSTL, debes asegurarte de que las dependencias estén declaradas en tu archivo `pom.xml`:
 
 ```xml
 <dependencies>
     <dependency>
-        <groupId>javax.servlet</groupId>
-        <artifactId>jstl</artifactId>
-        <version>1.2</version>
+        <groupId>jakarta.servlet.jsp.jstl</groupId>
+        <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+        <version>3.0.0</version>
+    </dependency>
+    <dependency>
+        <groupId>org.glassfish.web</groupId>
+        <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+        <version>3.0.1</version>
     </dependency>
 </dependencies>
 ```
@@ -101,7 +106,7 @@ El JSP debe hacer tres cosas:
 
 ```jsp
 <%@ page contentType="text/html; charset=UTF-8" %>
-<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 
 <!DOCTYPE html>
 <html lang="es">
@@ -149,7 +154,7 @@ El JSP debe hacer tres cosas:
             />
 
             <button class="btn" type="submit">Guardar</button>
-            <a
+            
               class="btn btn-secondary"
               href="${pageContext.request.contextPath}/persona"
               >Volver</a
