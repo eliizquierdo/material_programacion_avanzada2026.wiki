@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — Herencia en Java y BD (AlumnoVO/AlumnoDAO)
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 
