@@ -132,9 +132,6 @@ Verificamos en el navegador:
 ```html
 http://localhost:8080
 ```
-<p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/4.png?raw=true" alt="Página de Inicio de Tomcat" width="500">
-</p>
 
 ---
 
