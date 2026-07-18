@@ -62,10 +62,8 @@ db.password=java2026
 ```
 jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
 └────┬───┘   └──────┬─────┘ └─────┬────┘ └──────────────┬──────────────┘
-     Protocolo  Servidor    Base de datos  Parámetros opcionales
-                y puerto     
-                                  
-                                                        
+ Protocolo      Servidor    Base de datos     Parámetros opcionales
+                y puerto                                                                                
 ```
 
 
