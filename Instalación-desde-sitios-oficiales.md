@@ -42,7 +42,7 @@ Buscamos e instalamos:
 
 1. Vamos a: [https://maven.apache.org/download.cgi](https://maven.apache.org/download.cgi)
 2. Descargamos el ZIP bajo la sección **Binary zip archive**.
-3. Lo descomprimimos en, por ejemplo en Windows:C:\Program Files\Apache\Maven
+3. Lo descomprimimos, por ejemplo en Windows:C:\Program Files\Apache\Maven
 
 ---
 
