@@ -4,7 +4,7 @@ El nuevo formulario (`persona-form.jsp`) incorpora JSTL y Expression Language (E
 
 | Aspecto | Versión Antigua (Solo Captura) | Versión Nueva (Con Validación y JSTL) | Explicación del Cambio |
 |---------|-------------------------------|---------------------------------------|------------------------|
-| **Declaración JSTL** | No existe. | `<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>` | Obligatorio para usar etiquetas condicionales como `<c:if>` y acceder a los datos de forma limpia. |
+| **Declaración JSTL** | No existe. | `<%@ taglib prefix="c" uri="jakarta.tags.core" %>` | Obligatorio para usar etiquetas condicionales como `<c:if>` y acceder a los datos de forma limpia. |
 | **Ruta Base (CSS/Form)** | `<% String baseURL = request.getContextPath(); %>` y luego `<%= baseURL %>` | Se elimina el scriptlet y se usa `${pageContext.request.contextPath}` | Se sustituye el código Java (`scriptlet`) por la Expression Language (EL), manteniendo el código del JSP limpio y enfocado en la presentación. |
 | **Manejo de Errores** | No existe. Si falla el `agregar`, el usuario ve un error 500 de Tomcat. | Se usa `<c:if test="${requestScope.error != null}">` para mostrar el mensaje. | El Servlet ahora usa `forward` y establece el atributo `"error"`. JSTL se encarga de mostrarlo solo si existe. |
 | **Campo `Código`** | `<input type="number" name="codigo" required />` | `<input type="number" name="codigo" required value="${requestScope.persona.codigo}" />` | Se añade el atributo `value="${...}"`. Esto es vital para la usabilidad, ya que mantiene el dato ingresado por el usuario visible si el servidor detecta un error (por ejemplo, código duplicado). |
