@@ -1,6 +1,6 @@
 # 🧠 Autoevaluación — Introducción a la Web
 
-Respondé cada pregunta antes de ver la respuesta.
+Responde cada pregunta antes de ver la respuesta.
 
 ---
 
