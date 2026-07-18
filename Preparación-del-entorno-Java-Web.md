@@ -36,8 +36,8 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 ## 📁 Paso 3: Descargar el proyecto demo
  
-- Descargar el archivo **`demo.zip`** desde el repositorio:  
-  👉 [demo.zip](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/demo.zip)
+- Descargar el archivo **`demo17.zip`** desde el repositorio:  
+  👉 [demo17.zip](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/demo17.zip)
 - Descomprimirlo en la carpeta que se prefiera (por ejemplo, en **Documentos**).
 - Abrir la carpeta descomprimida con **VS Code** (`Archivo > Abrir carpeta...`).
 ---
