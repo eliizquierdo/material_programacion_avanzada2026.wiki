@@ -27,7 +27,7 @@
  - [¿Qué es el MVC?](Que-es-el-MVC)
  - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](Ejemplo-de-proyecto-basico-con-MVC)
 
-   **Fase 1** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/ProyectosZIP/mini-crud0.zip)
+   **Fase 1** 👉 [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud0/mini-crud0.zip)
    - [VISTA-index](Vista-index)
    - [VISTA- Agregar Persona](Vista-Agregar-Persona)  
    - [VISTA- Listar Personas](Vista-Listar-Personas-Fase1)
