@@ -78,16 +78,19 @@ Buscamos e instalamos:
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/11.png?raw=true" alt="PATH " width="500">            
 </p>
 
- y agregamos: 
+Agregamos: 
 ```bash
 %JAVA_HOME%\bin
-y
-%MAVEN_HOME%\bin
 ```
 
 <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_1.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
+
+Agregamos: 
+```bash
+%MAVEN_HOME%\bin
+```
 
 <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
