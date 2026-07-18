@@ -1,7 +1,13 @@
-## Visual Studio Code + Maven + Tomcat 7
+## Visual Studio Code + Maven + Tomcat 10
 
-Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 7.
+Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 10.
+## Visual Studio Code + Maven + Tomcat 10
 
+> ⚠️ **Nota:** Esta guía fue actualizada a JDK 17 y Tomcat 10, pero no pudo verificarse paso a paso en un entorno Ubuntu real. Si encontrás algún error o comando que no funcione, avisá para corregirlo.
+
+Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 10.
+
+---
 ---
 
 ## 🛠️ Paso 1: Instalamos Visual Studio Code y extensiones para Java Web
@@ -40,16 +46,16 @@ Buscamos e instalamos:
 
 ---
 
-## ✅ Paso 2: Instalamos el JDK 8
+## ✅ Paso 2: Instalamos el JDK 17
 
 ### 2.1 Actualizar repositorios del sistema
 ```bash
 sudo apt update
 ```
 
-### 2.2 Instalar OpenJDK 8
+### 2.2 Instalar OpenJDK 17
 ```bash
-sudo apt install openjdk-8-jdk
+sudo apt install openjdk-17-jdk
 ```
 
 ### 2.3 Verificar instalación
@@ -64,7 +70,7 @@ sudo update-alternatives --config java
 sudo update-alternatives --config javac
 ```
 
-> ⚠️ La ubicación típica del JDK en Ubuntu es: `/usr/lib/jvm/java-8-openjdk-amd64`
+> ⚠️ La ubicación típica del JDK en Ubuntu es: `/usr/lib/jvm/java-17-openjdk-amd64`
 
 ---
 
@@ -101,7 +107,7 @@ Agregar al final del archivo `~/.bashrc`:
 
 ```bash
 # Configuración Java y Maven
-export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
 export PATH=$PATH:$JAVA_HOME/bin
 
 # Solo si instalaste Maven manualmente
@@ -124,23 +130,23 @@ mvn -version
 
 ---
 
-## 🐱 Paso 5: Instalamos y configuramos Tomcat 7
+## 🐱 Paso 5: Instalamos y configuramos Tomcat 10
 
 ### 5.1 Crear usuario dedicado para Tomcat
 ```bash
 sudo useradd -r -m -U -d /opt/tomcat -s /bin/false tomcat
 ```
 
-### 5.2 Descargar Tomcat 7
+### 5.2 Descargar Tomcat 10
 ```bash
 cd /tmp
-wget https://archive.apache.org/dist/tomcat/tomcat-7/v7.0.109/bin/apache-tomcat-7.0.109.tar.gz
+wget https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.57/bin/apache-tomcat-10.1.57.tar.gz
 ```
 
 ### 5.3 Extraer e instalar
 ```bash
 # Extraer a directorio final
-sudo tar -xzf apache-tomcat-7.0.109.tar.gz -C /opt/tomcat --strip-components=1
+sudo tar -xzf apache-tomcat-10.1.57.tar.gz -C /opt/tomcat --strip-components=1
 
 # Cambiar propietario
 sudo chown -R tomcat: /opt/tomcat
@@ -159,10 +165,7 @@ echo 'export CATALINA_HOME=/opt/tomcat' | sudo tee -a /etc/environment
 sudo /opt/tomcat/bin/startup.sh
 ```
 
-Verificar en el navegador:
-```
-http://localhost:8080
-```
+Verificar en el navegador:http://localhost:8080
 
 ### 5.6 (OPCIONAL) Parar el servidor Tomcat
 ```bash
@@ -188,13 +191,13 @@ Desde la terminal integrada de VSCode (Ctrl+ñ para visualizarla si no está vis
 
 ```bash
 mvn clean package
-mvn tomcat7:run
+mvn cargo:run
 ```
 
+> 💡 Esto requiere el plugin `cargo-maven3-plugin` configurado en el `pom.xml`, apuntando a `/opt/tomcat` como Tomcat existente (tipo `existing`).
+
 ### Paso 3: Verificar en el navegador
-```
 http://localhost:8080/demo
-```
 
 ---
 
@@ -223,8 +226,8 @@ mvn test
 # Crear WAR
 mvn package
 
-# Ejecutar con Tomcat embebido
-mvn tomcat7:run
+# Desplegar en el Tomcat instalado
+mvn cargo:run
 
 # Limpiar completamente el proyecto
 mvn clean
@@ -285,7 +288,7 @@ sudo chmod +x /opt/tomcat/bin/*.sh
 
 | Componente | Ubicación en Ubuntu |
 |------------|---------------------|
-| Java JDK | `/usr/lib/jvm/java-8-openjdk-amd64` |
+| Java JDK | `/usr/lib/jvm/java-17-openjdk-amd64` |
 | Maven (repositorio) | `/usr/share/maven` |
 | Maven (manual) | `/opt/maven` |
 | Tomcat | `/opt/tomcat` |
@@ -298,9 +301,9 @@ sudo chmod +x /opt/tomcat/bin/*.sh
 
 Ahora tienes un entorno de desarrollo Java Web completo en Ubuntu, integrado con:
 - ✅ Visual Studio Code con extensiones Java
-- ✅ OpenJDK 8 
+- ✅ OpenJDK 17 
 - ✅ Apache Maven
-- ✅ Apache Tomcat 7
+- ✅ Apache Tomcat 10
 - ✅ Variables de entorno configuradas
 
 Puedes comenzar a desarrollar aplicaciones web Java con JSP, Servlets y Maven como gestor de dependencias.
@@ -311,7 +314,7 @@ Puedes comenzar a desarrollar aplicaciones web Java con JSP, Servlets y Maven co
 
 - [Documentación oficial de OpenJDK](https://openjdk.java.net/)
 - [Guía de Maven](https://maven.apache.org/guides/getting-started/)
-- [Documentación de Apache Tomcat](https://tomcat.apache.org/tomcat-7.0-doc/)
+- [Documentación de Apache Tomcat](https://tomcat.apache.org/tomcat-10.1-doc/)
 - [Extensiones Java para VSCode](https://code.visualstudio.com/docs/java/java-tutorial)
 
 ---
