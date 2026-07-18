@@ -30,26 +30,20 @@ Buscamos e instalamos:
 
 ---
 
-## ✅ Paso 2: Instalamos el JDK 8
->⚠️ Si en nuestra maquina está instalada alguna versión del JDK se puede dejar, de todas maneras tiene que estar la versión 8.
-1. Vamos por ejemplo al sitio : [https://www.azul.com](https://www.azul.com/downloads/?version=java-8-lts&package=jdk#zulu)
-2. Seleccionamos **JDK 8**, el sistema operativo que tengamos y descargamos el instalador.
-3. Instalamos y tomamos nota de la ruta, por ejemplo en Windows es:
+## ✅ Paso 2: Instalamos el JDK 17
+>⚠️ Si en nuestra maquina está instalada alguna versión del JDK se puede dejar, de todas maneras tiene que estar la versión 17.
+1. Vamos por ejemplo al sitio : [https://www.azul.com](https://www.azul.com/downloads/?version=java-17-lts&package=jdk#zulu)
+2. Seleccionamos **JDK 17**, el sistema operativo que tengamos y descargamos el instalador.
+3. Instalamos y tomamos nota de la ruta, por ejemplo en Windows es: C:\Program Files\Zulu\zulu-17
 
-   ```
-   C:\Program Files\Zulu\zulu-8
-   ```
 ---
 
 ## ⚙️ Paso 3: Instalamos Apache Maven
 
 1. Vamos a: [https://maven.apache.org/download.cgi](https://maven.apache.org/download.cgi)
 2. Descargamos el ZIP bajo la sección **Binary zip archive**.
-3. Lo descomprimimos en, por ejemplo en Windows:
+3. Lo descomprimimos en, por ejemplo en Windows:C:\Program Files\Apache\Maven
 
-   ```
-   C:\Program Files\Apache\Maven
-   ```
 ---
 
 ## 🧹 Paso 4: Configuramos las variables de entorno de Java y Maven
@@ -68,10 +62,10 @@ Buscamos e instalamos:
 
 3. Verificamos desde la terminal (Tecla windows + R, abrimos la terminal escribiendo **cmd**):
 
-   ```bash
+```bash
    java -version
    javac -version
-   ``` 
+``` 
 4. creamos una variable del sistema para MAVEN:
 
   <p align="center">
@@ -84,13 +78,10 @@ Buscamos e instalamos:
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/11.png?raw=true" alt="PATH " width="500">            
 </p>
 
- y agregamos:
+ y agregamos: %JAVA_HOME%\bin
+y
+%MAVEN_HOME%\bin
 
-   ```
-   %JAVA_HOME%\bin
-    y
-   %MAVEN_HOME%\bin
-   ```
 <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_1.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
@@ -101,10 +92,10 @@ Buscamos e instalamos:
 
 6. Verificamos:
 
-   ```bash
+```bash
    java -version
    mvn -version
-   ```
+```
 
   <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png?raw=true" alt="java-version" width="500">            
@@ -114,26 +105,20 @@ Buscamos e instalamos:
 
 ---
 
-## 🐱 Paso 5: Instalamos y configuramos Tomcat 7
+## 🐱 Paso 5: Instalamos y configuramos Tomcat 10
 
-1. Vamos al sitio: [https://archive.apache.org/dist/tomcat/tomcat-7/](https://archive.apache.org/dist/tomcat/tomcat-7/)
-2. Entramos a la versión `v7.0.109` → `bin/`
-3. Descargamos:
+1. Vamos al sitio: [https://archive.apache.org/dist/tomcat/tomcat-10/](https://archive.apache.org/dist/tomcat/tomcat-10/)
+2. Entramos a la versión `v10.1.57` → `bin/`
+3. Descargamos:apache-tomcat-10.1.57-windows-x64.zip
 
-   ```
-   apache-tomcat-7.0.109-windows-x64.zip
-   ```
-4. Lo descomprimimos en:
+4. Lo descomprimimos en:C:\tomcat10
 
-   ```
-   C:\tomcat7
-   ```
 ### 5.1 (OPCIONAL) Iniciamos el servidor Tomcat
 
 Ejecutamos: 
 
 ```bat
-C:\tomcat7\bin\startup.bat
+C:\tomcat10\bin\startup.bat
 ```
 
 Verificamos en el navegador:
@@ -165,7 +150,7 @@ Desde la terminal, dentro del proyecto, ejecutamos  **(Ctrl+ñ para visualizarla
 
 ```bash
 mvn clean package
-mvn tomcat7:run
+mvn cargo:run
 ```
 
 <p align="center">
@@ -182,7 +167,7 @@ mvn tomcat7:run
 </p>
 
 Si aparece esta ventana es porque todo salió ok.
-🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 7.
+🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 10.
 
 
 
