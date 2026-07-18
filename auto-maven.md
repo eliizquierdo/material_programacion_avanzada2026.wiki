@@ -98,14 +98,17 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué comando se usa para levantar Tomcat desde Maven con el plugin configurado?
 
 - A) `mvn tomcat:start`
-- B) `mvn tomcat7:run`
+- B) `mvn cargo:run`
 - C) `mvn server:deploy`
 - D) `mvn web:start`
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) `mvn tomcat7:run`**
+✅ **B) `mvn cargo:run`**
+
+💡 El plugin `cargo-maven3-plugin` declarado en el `pom.xml` permite desplegar el proyecto en el Tomcat 10.1 instalado con este comando.
+</details>
 
 💡 El plugin `tomcat7-maven-plugin` declarado en el `pom.xml` permite levantar un Tomcat embebido con este comando, sin necesidad de instalarlo por separado.
 </details>
