@@ -58,12 +58,14 @@ db.password=java2026
 ```
 
 ### Anatomía de la URL JDBC
+
 jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
 └────┬───┘   └──────┬─────┘ └─────┬────┘ └──────────────┬──────────────┘
      Protocolo
                     Servidor y puerto
                                   Base de datos
                                                         Parámetros opcionales
+
 
 | Parte | Descripción |
 |---|---|
