@@ -41,7 +41,7 @@
 
    **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip)
 
-   - [Uso de JSTL para control de unicidad de código](Uso-de-JSTL)
+   - [Validación de unicidad de código](Validación-de-unicidad-de-código)
    - [Comparativa de persona-form.jsp: De Simple a Robusta](Comparativa-persona-form)
 
 **Tema 3: Conexión a Base de Datos** 
