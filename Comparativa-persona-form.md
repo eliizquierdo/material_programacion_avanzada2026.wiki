@@ -43,4 +43,4 @@ Este enfoque garantiza que el control de la aplicación esté siempre en manos d
 
 ---
 
-← [JSTL: unicidad de código](Uso-de-JSTL) · [🏠 Inicio](Home) · [Introducción: BD + Web →](Introduccion-Conexion-BD)
+← [Validación de unicidad de código](Validación-de-unicidad-de-código) · [🏠 Inicio](Home) · [Introducción: BD + Web →](Introduccion-Conexion-BD)
