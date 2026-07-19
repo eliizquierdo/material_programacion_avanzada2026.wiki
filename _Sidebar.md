@@ -30,7 +30,7 @@
   - [CONTROLADOR- PersonaControladorServlet2](Controlador-PersonaControladorServlet2)
   - [VISTA- Editar Persona](Vista-Editar-Persona)
   - [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
-  - [Uso de JSTL](Uso-de-JSTL)
+  - [Validación de unicidad de código](Validación-de-unicidad-de-código)
   - [Comparativa persona-form.jsp](Comparativa-persona-form)
 
 **Tema 3: Conexión a Base de Datos**
