@@ -16,14 +16,11 @@ Esta página se llama `index.jsp` y será la puerta de entrada de nuestra aplica
 
 ```jsp
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<%
-  String baseURL = request.getContextPath();
-%>
 <!DOCTYPE html>
 <html>
 <head>
     <title>Inicio</title>
-    <link rel="stylesheet" href="<%= baseURL %>/css/styles.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css">
 </head>
 <body>
     <div class="form-container">
@@ -38,7 +35,7 @@ Esta página se llama `index.jsp` y será la puerta de entrada de nuestra aplica
 
 En este caso, solo vamos a mostrar dos botones que nos llevan a otras partes del sistema. (Más adelante sustituiremos esto por un menú de opciones).
 
-#### 1) Primeras líneas: configuración inicial
+#### 1) Primera línea: configuración inicial
 
 ```jsp
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
@@ -46,23 +43,21 @@ En este caso, solo vamos a mostrar dos botones que nos llevan a otras partes del
 
 Esta directiva le indica al servidor JSP dos cosas:
 - **`contentType="text/html;charset=UTF-8"`**: La página enviará una respuesta HTML al navegador y usará la codificación de caracteres UTF-8 para mostrar correctamente acentos y símbolos especiales. Esto se traduce en un encabezado HTTP Content-Type con esos valores.
-- **`language="java"`**: El código embebido dentro de la página JSP estará escrito en Java (lo habitual en JSP).
+- **`language="java"`**: Indica el lenguaje del contenedor JSP (valor por defecto, se mantiene por compatibilidad aunque en este archivo no usemos código Java embebido).
 
 En conjunto, define desde el inicio cómo se procesará y enviará la página, y garantiza que el navegador interprete correctamente el contenido y la codificación.
 
-#### 2) Obtener la ruta base de la aplicación
+#### 2) Obtener la ruta base de la aplicación con EL
 
 ```jsp
-<%
-  String baseURL = request.getContextPath();
-%>
+${pageContext.request.contextPath}
 ```
 
-Acá estamos escribiendo Java dentro de la página.
-- `request.getContextPath()` obtiene la raíz de la aplicación.
+Esta es una expresión de **Expression Language (EL)**, la forma moderna de acceder a datos en un JSP, sin escribir código Java.
+- `pageContext.request.contextPath` obtiene la raíz de la aplicación.
 - Por ejemplo, si estamos en `http://localhost:8080/mini-crud`, el context path es `/mini-crud`
-- Guardamos esa ruta en una variable `baseURL` para reutilizarla.
-- Con esto construiremos URLs que funcionarán tanto en local como en un servidor donde la app no está en la raíz.
+- La usamos directamente donde hace falta (como en el `href` del CSS), sin necesidad de guardarla en una variable primero.
+- Con esto construimos URLs que funcionarán tanto en local como en un servidor donde la app no está en la raíz.
 
 #### 3) Estructura HTML de la página
 
@@ -71,13 +66,13 @@ Acá estamos escribiendo Java dentro de la página.
 <html>
 <head>
     <title>Inicio</title>
-    <link rel="stylesheet" href="<%= baseURL %>/css/styles.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css">
 </head>
 ```
 
 - El `<!DOCTYPE html>` declara que vamos a usar HTML5.
 - En `<head>` ponemos el título de la pestaña y cargamos la hoja de estilos.
-- El `href` del `<link>` usa `<%= baseURL %>` para formar una URL segura al CSS:
+- El `href` del `<link>` usa `${pageContext.request.contextPath}` para formar una URL segura al CSS:
   - Si el archivo está en `webapp/css/styles.css`, la ruta final será `/<contexto>/css/styles.css`.
   - Así evitamos 404 cuando movamos o renombremos el contexto de la app.
 
@@ -135,7 +130,7 @@ En términos del modelo MVC:
 
 Este archivo `index.jsp` es el punto de entrada simple e intuitivo a nuestra aplicación. Nos permite acceder a las dos funciones principales: agregar y listar personas.
 
-Todo el contenido HTML se adapta al contexto de despliegue gracias a `baseURL`, y usamos JSP solo para facilitar enlaces y rutas dinámicas.
+Todo el contenido HTML se adapta al contexto de despliegue gracias a `${pageContext.request.contextPath}` (EL), sin necesidad de escribir código Java en la vista.
 
 Continuemos por [VISTA- Agregar Persona](Vista-Agregar-Persona)
 
@@ -143,7 +138,7 @@ Continuemos por [VISTA- Agregar Persona](Vista-Agregar-Persona)
 
 ## 📋 Palabras clave
 
-`index.jsp` · `baseURL` · `getContextPath` · `JSP` · `Vista MVC` · `enlace` · `navegación` · `punto de entrada` · `href`
+`index.jsp` · `Expression Language` · `EL` · `pageContext.request.contextPath` · `JSP` · `Vista MVC` · `enlace` · `navegación` · `punto de entrada` · `href`
 
 ---
 
