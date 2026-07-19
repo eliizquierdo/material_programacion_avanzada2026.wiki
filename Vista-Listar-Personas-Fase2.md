@@ -172,4 +172,4 @@ Lista → [Agregar] → GET /persona?action=agregar → Formulario → POST → 
 
 ---
 
-← [VISTA: Editar Persona](Vista-Editar-Persona) · [🏠 Inicio](Home) · [JSTL: unicidad de código →](Uso-de-JSTL)
+← [VISTA: Editar Persona](Vista-Editar-Persona) · [🏠 Inicio](Home) · [Validación de unicidad de código →](Validación-de-unicidad-de-código)
