@@ -64,45 +64,16 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
 
 ```
 
-## 2. 📦 Introducción a JSTL y Cambios en el pom.xml
+## 2. 🎨 Cambios en la Vista (persona-form.jsp)
 
-Para que el JSP pueda leer los atributos ("error" y "persona") que inyectamos en el request y aplicar lógica condicional (if), necesitamos utilizar la biblioteca JSTL.
+Ya venimos usando JSTL y EL desde el principio de este tema (ver [Archivos JSP](Archivos-JSP)), así que el `taglib` y la dependencia en el `pom.xml` ya están en el proyecto. Lo que agregamos ahora es nuevo: mostrar el mensaje de error del Servlet, condicionalmente, con `<c:if>`.
 
-### ¿Qué es JSTL?
+El JSP debe hacer dos cosas nuevas:
 
-JSTL (JavaServer Pages Standard Tag Library) es un conjunto de etiquetas personalizadas que permiten al desarrollador de la vista (el JSP) realizar tareas comunes como iteraciones, condicionales y acceso a datos, sin tener que escribir código Java (`<% ... %>`).
+1. Usar `<c:if>` y EL para mostrar el error solo si existe.
+2. Usar EL para precargar los valores que el usuario ya había ingresado (para que no se pierdan si hay un error).
 
-- Permite separar la lógica del negocio (en el Servlet) de la lógica de la presentación (en el JSP).
-- Se utiliza junto con EL (Expression Language, el: `${ ... }`) para acceder a los datos.
-
-### 2.1. Adición de la Dependencia JSTL en pom.xml
-
-Para usar JSTL, debes asegurarte de que las dependencias estén declaradas en tu archivo `pom.xml`:
-
-```xml
-<dependencies>
-    <dependency>
-        <groupId>jakarta.servlet.jsp.jstl</groupId>
-        <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
-        <version>3.0.0</version>
-    </dependency>
-    <dependency>
-        <groupId>org.glassfish.web</groupId>
-        <artifactId>jakarta.servlet.jsp.jstl</artifactId>
-        <version>3.0.1</version>
-    </dependency>
-</dependencies>
-```
-
-## 3. 🎨 Cambios en la Vista (persona-form.jsp)
-
-El JSP debe hacer tres cosas:
-
-1. Declarar el uso de JSTL.
-2. Usar JSTL y EL para mostrar condicionalmente el error.
-3. Usar EL para precargar los valores de los campos.
-
-### 3.1. Código persona-form.jsp Modificado
+### 2.1. Código persona-form.jsp Modificado
 
 ```jsp
 <%@ page contentType="text/html; charset=UTF-8" %>
@@ -154,7 +125,7 @@ El JSP debe hacer tres cosas:
             />
 
             <button class="btn" type="submit">Guardar</button>
-            
+            <a
               class="btn btn-secondary"
               href="${pageContext.request.contextPath}/persona"
               >Volver</a
@@ -175,7 +146,7 @@ Veamos una comparativa [aquí:](Comparativa-persona-form)
 
 ## 📋 Palabras clave
 
-`JSTL` · `c:forEach` · `c:if` · `c:out` · `taglib` · `Expression Language` · `EL` · `scriptlet` · `unicidad de código` · `persona-form.jsp` · `MVC` · `vista robusta`
+`unicidad de código` · `c:if` · `Expression Language` · `EL` · `persona-form.jsp` · `MVC` · `vista robusta` · `mensaje de error` · `PRG`
 
 ---
 
