@@ -1,5 +1,3 @@
-## Servlets - Resumen Completo
-
 ## ¿Qué son los Servlets?
 
 **Servlets** son clases Java que extienden las capacidades de los servidores web. Procesan peticiones HTTP y generan respuestas dinámicas. Son el **Controlador** en el patrón MVC.
