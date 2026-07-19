@@ -20,21 +20,18 @@ Ese enlace llama al Servlet `PersonaControladorServlet`, el cual interpreta la a
 
 ```jsp
 <%@ page contentType="text/html; charset=UTF-8" %>
-<%
-  String baseURL = request.getContextPath();
-%>
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <title>Agregar Persona</title>
-  <link rel="stylesheet" href="<%= baseURL %>/css/styles.css">
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css">
 </head>
 <body>
 <div class="form-container">
   <h1>Agregar Persona</h1>
   <!-- POST al Servlet con action=agregar -->
-  <form action="<%= baseURL %>/persona" method="post">
+  <form action="${pageContext.request.contextPath}/persona" method="post">
     <input type="hidden" name="action" value="agregar">
 
     <label>Código</label>
@@ -44,14 +41,14 @@ Ese enlace llama al Servlet `PersonaControladorServlet`, el cual interpreta la a
     <input type="text" name="nombre" required>
 
     <button class="btn" type="submit">Guardar</button>
-    <a class="btn btn-secondary" href="<%= baseURL %>/persona">Volver</a>
+    <a class="btn btn-secondary" href="${pageContext.request.contextPath}/persona">Volver</a>
   </form>
 </div>
 </body>
 </html>
 ```
 
-Las dos primeras partes con las directivas y la variable, son igual al anterior así que continuamos con la cabecera.
+La directiva de página es igual a la de `index.jsp`, así que continuamos con la cabecera.
 
 #### 3) Apertura del documento (HTML5 + cabecera)
 
@@ -61,7 +58,7 @@ Las dos primeras partes con las directivas y la variable, son igual al anterior 
 <head>
   <meta charset="UTF-8">
   <title>Agregar Persona</title>
-  <link rel="stylesheet" href="<%= baseURL %>/css/styles.css">
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css">
 </head>
 ```
 
@@ -72,7 +69,7 @@ Declaramos HTML5 con `<!DOCTYPE html>`. En `<head>` vamos a:
 - **`<meta charset="UTF-8">`**: Especifica que el documento usará la codificación UTF-8, que soporta caracteres especiales como tildes, ñ, signos de apertura de exclamación/interrogación, etc. Sin esto, podríamos ver caracteres raros como Ã± o Ã¡ en vez de ñ o á. Es crucial para que los datos que mostramos (especialmente si vienen de formularios o base de datos) aparezcan de forma correcta en todos los navegadores.
 
 - Definir el título de la pestaña (coherente con la acción "Agregar").
-- Cargar la hoja de estilos `styles.css` usando `baseURL` para evitar 404 por cambios de contexto.
+- Cargar la hoja de estilos `styles.css` usando `${pageContext.request.contextPath}` (EL) para evitar 404 por cambios de contexto.
 
 **Aclaración:**
 - **Directiva JSP** (`contentType`) → afecta al servidor y a los headers HTTP.
@@ -97,11 +94,11 @@ Lo ideal es tener ambas para cubrir cualquier caso donde el navegador no use (o 
 #### 5) Formulario (la "V" interactúa con el "C")
 
 ```html
-<form action="<%= baseURL %>/persona" method="post">
+<form action="${pageContext.request.contextPath}/persona" method="post">
     <input type="hidden" name="action" value="agregar">
     ....
     <button class="btn" type="submit">Guardar</button>
-    <a class="btn btn-secondary" href="<%= baseURL %>/persona">Volver</a>
+    <a class="btn btn-secondary" href="${pageContext.request.contextPath}/persona">Volver</a>
 </form>
 ```
 
@@ -139,7 +136,7 @@ Cuando se envía el formulario, el servidor recibe dos parámetros de texto: `co
 El botón "Guardar" dispara el POST a `action=agregar`. O sea que el botón envía los datos al servidor para que se procesen. El Servlet ejecuta la lógica de alta y aplica PRG (Post → Redirect → Get) redirigiendo a `/persona` (que lista).
 
 ```html
-<a class="btn btn-secondary" href="<%= baseURL %>/persona">Volver</a>
+<a class="btn btn-secondary" href="${pageContext.request.contextPath}/persona">Volver</a>
 ```
 
 El enlace "Volver" al listado hace un GET a `/persona` (acción por defecto: listar) para ver la tabla.
@@ -157,7 +154,7 @@ Continuamos por  [VISTA- Listar Personas](Vista-Listar-Personas-Fase1)
 
 ## 📋 Palabras clave
 
-`persona-form.jsp` · `formulario agregar` · `doPost` · `action=agregar` · `getParameter` · `PersonaVO` · `PRG` · `sendRedirect` · `forward` · `baseURL`
+`persona-form.jsp` · `formulario agregar` · `doPost` · `action=agregar` · `getParameter` · `PersonaVO` · `PRG` · `sendRedirect` · `forward` · `Expression Language` · `EL`
 
 ---
 
