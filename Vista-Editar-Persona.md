@@ -17,12 +17,12 @@ Es casi igual al formulario **persona-form.jsp** excepto en los siguientes detal
 
 ### 2. **Código**: viene precargado y **readonly**:
 ```jsp
-<input type="number" name="codigo" value="<%= persona.getCodigo() %>" readonly required>
+<input type="number" name="codigo" value="${requestScope.persona.codigo}" readonly required>
 ```
 
 ### 3. **Nombre**: viene precargado:
 ```jsp
-<input type="text" name="nombre" value="<%= persona.getNombre() %>" required>
+<input type="text" name="nombre" value="${requestScope.persona.nombre}" required>
 ```
 
 ### 4. Botón cambia el texto:
@@ -33,35 +33,30 @@ Es casi igual al formulario **persona-form.jsp** excepto en los siguientes detal
 ## Código completo del JSP:
 
 ```jsp
-<%@ page contentType="text/html; charset=UTF-8" %> 
-<%@ page import="modelo.vo.PersonaVO" %>
-<% 
-String baseURL = request.getContextPath(); 
-PersonaVO persona = (PersonaVO) request.getAttribute("persona");
-%>
+<%@ page contentType="text/html; charset=UTF-8" %>
 <!DOCTYPE html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <title>Editar Persona</title>
-    <link rel="stylesheet" href="<%= baseURL %>/css/styles.css" />
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css" />
   </head>
   <body>
     <div class="form-container">
       <h1>Editar Persona</h1>
 
       <!-- POST al Servlet con action=editar -->
-      <form action="<%= baseURL %>/persona" method="post">
+      <form action="${pageContext.request.contextPath}/persona" method="post">
         <input type="hidden" name="action" value="editar" />
 
         <label>Código</label>
-        <input type="number" name="codigo" value="<%= persona.getCodigo() %>" readonly required />
+        <input type="number" name="codigo" value="${requestScope.persona.codigo}" readonly required />
 
         <label>Nombre</label>
-        <input type="text" name="nombre" value="<%= persona.getNombre() %>" required />
+        <input type="text" name="nombre" value="${requestScope.persona.nombre}" required />
 
         <button class="btn" type="submit">Actualizar</button>
-        <a class="btn btn-secondary" href="<%= baseURL %>/persona">Volver</a>
+        <a class="btn btn-secondary" href="${pageContext.request.contextPath}/persona">Volver</a>
       </form>
     </div>
   </body>
@@ -73,8 +68,8 @@ PersonaVO persona = (PersonaVO) request.getAttribute("persona");
 1. **El controlador inyecta los datos**: Cuando el usuario hace clic en "Editar" desde la lista, el controlador ejecuta `cargarEditar()` que busca la persona y la inyecta como atributo `persona`
 
 2. **Los campos se precargan**: 
-   - El código viene con `value="<%= persona.getCodigo() %>"` y `readonly` para evitar modificaciones
-   - El nombre viene precargado con `value="<%= persona.getNombre() %>"`
+   - El código viene con `value="${requestScope.persona.codigo}"` y `readonly` para evitar modificaciones. EL llama automáticamente a `persona.getCodigo()` por nosotros.
+   - El nombre viene precargado con `value="${requestScope.persona.nombre}"`, que llama a `persona.getNombre()`.
 
 3. **El POST va con action=editar**: El formulario envía `action=editar` para que el controlador sepa que debe actualizar, no agregar
 
@@ -93,7 +88,7 @@ Continuemos en  [VISTA- Listar Personas](Vista-Listar-Personas-Fase2)
 
 ## 📋 Palabras clave
 
-`persona-editar.jsp` · `formulario editar` · `precarga de datos` · `readonly` · `action=editar` · `getCodigo` · `getNombre` · `request.getAttribute` · `PRG` · `Vista MVC`
+`persona-editar.jsp` · `formulario editar` · `precarga de datos` · `readonly` · `action=editar` · `Expression Language` · `EL` · `requestScope` · `PRG` · `Vista MVC`
 
 ---
 
