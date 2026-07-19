@@ -247,7 +247,7 @@ Y ahora, al hacer clic en el enlace, vamos a ver el contenido del servlet.
 
 ---
 
-> 📦 **Proyecto:** `demo1` (Introducción a Maven) — [⬇️ Descargar](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/ejemplos-resueltos/demo1) · [☁️ Abrir en Codespace](https://codespaces.new/Programacion2-Teoricos/javaWeb/tree/demo1)
+> 📦 **Proyecto:** `demo1` (Introducción a Maven) — [⬇️ Descargar](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/ejemplos-resueltos/demo1) · [☁️ Abrir en Codespace](https://github.com/codespaces/new?repo=eliizquierdo/material_programacion_avanzada2026&devcontainer_path=.devcontainer/demo1/devcontainer.json)
 
 > 📦 **Proyecto:** `EjemploWebBasico` — [⬇️ Descargar ZIP](https://drive.google.com/file/d/1QK9wj5YBJixVWK3mzMwrmbHB3COWcmiL/view?usp=sharing) · [☁️ Abrir en Codespace](https://codespaces.new/Programacion2-Teoricos/javaWeb/tree/ejemplo-web-basico)
 
