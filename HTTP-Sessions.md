@@ -1,3 +1,7 @@
+> 📦 **Proyecto:** `ejemplo-sesiones` — [⬇️ Descargar](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/ejemplos-resueltos/ejemplo-sesiones) · [☁️ Abrir en Codespace](https://github.com/codespaces/new?repo=eliizquierdo/material_programacion_avanzada2026&devcontainer_path=.devcontainer/ejemplo-sesiones/devcontainer.json)
+
+---
+
 ## El problema: HTTP no tiene memoria
 
 Cada vez que el navegador hace una petición al servidor, HTTP la trata como si fuera la primera. El servidor no recuerda quién eres.
