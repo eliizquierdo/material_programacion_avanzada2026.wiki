@@ -1,5 +1,3 @@
-## JSP - Resumen de Expression Language y JSTL
-
 ## ¿Qué son los JSP?
 
 **JSP (JavaServer Pages)** son páginas web dinámicas que combinan HTML estático con código para mostrar datos. Se ejecutan en el servidor y generan HTML que se envía al navegador del cliente.
