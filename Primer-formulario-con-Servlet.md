@@ -1,3 +1,7 @@
+> 📦 **Proyecto:** `primer-formulario-servlet` — [⬇️ Descargar](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/ejemplos-resueltos/primer-formulario-servlet) · [☁️ Abrir en Codespace](https://github.com/codespaces/new?repo=eliizquierdo/material_programacion_avanzada2026&devcontainer_path=.devcontainer/primer-formulario-servlet/devcontainer.json)
+
+---
+
 Antes de encarar el Mini-CRUD completo, vamos a hacer el ejemplo más simple posible:
 un formulario que recibe un **nombre** y lo muestra de vuelta en pantalla.
 
@@ -89,6 +93,7 @@ public class HolaMundoServlet extends HttpServlet {
 
 ```jsp
 <%@ page contentType="text/html;charset=UTF-8" %>
+<%@ taglib prefix="fn" uri="jakarta.tags.functions" %>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -106,6 +111,7 @@ public class HolaMundoServlet extends HttpServlet {
 
 > 📌 `${nombre}` lee el atributo que el Servlet guardó con `setAttribute`.  
 > 📌 Esto es **Expression Language (EL)** — una forma simple de mostrar datos en JSP sin escribir código Java.
+> 📌 La línea `<%@ taglib prefix="fn" uri="jakarta.tags.functions" %>` habilita las funciones JSTL como `fn:length(...)` — sin ella, esa expresión no funciona.
 
 ---
 
