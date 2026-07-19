@@ -26,108 +26,80 @@ Ese enlace invoca al Servlet `PersonaControladorServlet`, que:
 #### Analicemos el código:
 
 ```jsp
-<%@ page contentType="text/html; charset=UTF-8" %> 
-<%@ page import="java.util.List" %> 
-<%@ page import="modelo.vo.PersonaVO" %> 
-<% 
-  String baseURL = request.getContextPath(); 
-  List<PersonaVO>   listaPersonas = (List<PersonaVO>) request.getAttribute("personas"); 
-%>
-    <!DOCTYPE html>
-    <html lang="es">
-      <head>
-        <meta charset="UTF-8" />
-        <title>Listado de Personas</title>
-        <link rel="stylesheet" href="<%= baseURL %>/css/styles.css" />
-      </head>
-      <body>
-        <div class="page-container">
-          <h1>Listado de Personas</h1>
+<%@ page contentType="text/html; charset=UTF-8" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Listado de Personas</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <h1>Listado de Personas</h1>
 
-          <div class="table-wrap">
-            <table class="table">
-              <thead>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Nombre</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <c:if test="${not empty requestScope.personas}">
+              <c:forEach var="p" items="${requestScope.personas}">
                 <tr>
-                  <th>Código</th>
-                  <th>Nombre</th>
-                  <th>Acciones</th>
-                </tr>
-              </thead>
-              <tbody>
-                <% if (listaPersonas != null && !listaPersonas.isEmpty()) { for
-                (PersonaVO p : listaPersonas) { %>
-                <tr>
-                  <td><%= p.getCodigo() %></td>
-                  <td><%= p.getNombre() %></td>
+                  <td>${p.codigo}</td>
+                  <td>${p.nombre}</td>
                   <td class="actions">
                     <!-- Botón Editar deshabilitado -->
-                    <button
-                      disabled
-                      class="btn-disabled"
-                      title="Funcionalidad no disponible"
-                    >
+                    <button disabled class="btn-disabled" title="Funcionalidad no disponible">
                       Editar
                     </button>
 
                     <!-- Botón Eliminar deshabilitado -->
-                    <button
-                      disabled
-                      class="btn-disabled"
-                      title="Funcionalidad no disponible"
-                    >
+                    <button disabled class="btn-disabled" title="Funcionalidad no disponible">
                       Eliminar
                     </button>
                   </td>
                 </tr>
-                <% } } else { %>
-                <tr>
-                  <td colspan="3" style="text-align: center; color: #6b7280">
-                    No hay personas registradas
-                  </td>
-                </tr>
-                <% } %>
-              </tbody>
-            </table>
-          </div>
+              </c:forEach>
+            </c:if>
+            <c:if test="${empty requestScope.personas}">
+              <tr>
+                <td colspan="3" style="text-align: center; color: #6b7280">
+                  No hay personas registradas
+                </td>
+              </tr>
+            </c:if>
+          </tbody>
+        </table>
+      </div>
 
-          <div class="section-gap">
-            <a class="btn" href="<%= baseURL %>/persona?action=agregar"
-              >Agregar Persona</a
-            >
-          </div>
-        </div>
-      </body>
-    </html></PersonaVO
-  ></PersonaVO
->
-
+      <div class="section-gap">
+        <a class="btn" href="${pageContext.request.contextPath}/persona?action=agregar">Agregar Persona</a>
+      </div>
+    </div>
+  </body>
+</html>
 ```
 
-#### 1) Directiva de página (configura la respuesta)
+> 💡 En esta Fase 1, los botones **Editar** y **Eliminar** están deshabilitados a propósito — el Servlet todavía no implementa esas acciones. Vamos a habilitarlos más adelante, en la Fase 2.
+
+#### 1) Directiva de página y taglib
 
 ```jsp
 <%@ page contentType="text/html; charset=UTF-8" %>
-<%@ page import="java.util.List" %>
-<%@ page import="modelo.vo.PersonaVO" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 ```
 
 - Indicamos que el servidor enviará HTML en UTF‑8 (acentos correctos).
-- Importamos `List` para manejar listas y `PersonaVO` porque vamos a iterar objetos PersonaVO.
+- Habilitamos las etiquetas JSTL (`<c:if>`, `<c:forEach>`) con la directiva `taglib`. Sin esta línea, esas etiquetas no funcionarían.
 
-#### 2) Variables de apoyo (contexto y datos)
-
-```jsp
-<%
-  String baseURL = request.getContextPath();
-  List<PersonaVO> personas = (List<PersonaVO>)request.getAttribute("personas");
-%>
-```
-
-- Obtenemos la ruta base de la aplicación en `baseURL` (igual que en las otras vistas).
-- Recuperamos la lista de personas que el Servlet envió como atributo llamado "personas".
-- Esta lista será usada para llenar la tabla.
-
-#### 3) Estructura HTML y cabecera
+#### 2) Estructura HTML y cabecera
 
 ```html
 <!DOCTYPE html>
@@ -135,24 +107,24 @@ Ese enlace invoca al Servlet `PersonaControladorServlet`, que:
 <head>
   <meta charset="UTF-8">
   <title>Listado de Personas</title>
-  <link rel="stylesheet" href="<%= baseURL %>/css/styles.css">
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/css/styles.css">
 </head>
 ```
 
 - Declaramos HTML5, idioma español y confirmamos UTF‑8 también en el HTML.
-- Cargamos tu CSS para tener la tabla y botones con el estilo que ya definimos.
+- Cargamos el CSS usando `${pageContext.request.contextPath}` (EL) para tener la tabla y botones con el estilo que ya definimos.
 
-#### 4) Contenedor visual y título
+#### 3) Contenedor visual y título
 
 ```html
-<div class="form-container">
+<div class="page-container">
     <h1>Listado de Personas</h1>
 ```
 
-- Usamos `.form-container` como "tarjeta" envolvente (borde, sombra, padding).
+- Usamos `.page-container` como envoltorio general de la página.
 - El `<h1>` fija el propósito de la pantalla.
 
-#### 5) Tabla (cabecera)
+#### 4) Tabla (cabecera)
 
 ```html
 <table class="table">
@@ -160,7 +132,7 @@ Ese enlace invoca al Servlet `PersonaControladorServlet`, que:
       <tr>
         <th>Código</th>
         <th>Nombre</th>
-        <th style="width:220px;">Acciones</th>
+        <th>Acciones</th>
       </tr>
     </thead>
 ```
@@ -168,72 +140,51 @@ Ese enlace invoca al Servlet `PersonaControladorServlet`, que:
 - La clase `.table` trae el estilo desde el CSS.
 - Definimos los títulos de la tabla: Código, Nombre y Acciones.
 
-#### 6) Cuerpo de la tabla (iteración de la lista)
+#### 5) Cuerpo de la tabla (iteración con JSTL)
 
 ```jsp
 <tbody>
-    <%
-      if (listaPersonas != null && !listaPersonas.isEmpty()) {
-        for (PersonaVO p : listaPersonas) {
-    %>
+  <c:if test="${not empty requestScope.personas}">
+    <c:forEach var="p" items="${requestScope.personas}">
       <tr>
-        <td><%= p.getCodigo() %></td>
-        <td><%= p.getNombre() %></td>
-        <td>
-          <!-- Editar (GET) -->
-          <a class="btn" href="<%= baseURL %>/persona?action=cargarEditar&codigo=<%= p.getCodigo() %>">Editar</a>
-
-          <!-- Eliminar (POST) -->
-          <form action="<%= baseURL %>/persona?action=eliminar" method="post" style="display:inline;">
-            <input type="hidden" name="codigo" value="<%= p.getCodigo() %>">
-            <button class="btn btn-danger" type="submit"
-                    onclick="return confirm('¿Eliminar el registro <%= p.getNombre() %>?');">
-              Eliminar
-            </button>
-          </form>
+        <td>${p.codigo}</td>
+        <td>${p.nombre}</td>
+        <td class="actions">
+          <button disabled class="btn-disabled" title="Funcionalidad no disponible">Editar</button>
+          <button disabled class="btn-disabled" title="Funcionalidad no disponible">Eliminar</button>
         </td>
       </tr>
-    <%
-        }
-      } else {
-    %>
-      <tr><td colspan="3">No hay personas registradas</td></tr>
-    <%
-      }
-    %>
+    </c:forEach>
+  </c:if>
+  <c:if test="${empty requestScope.personas}">
+    <tr><td colspan="3">No hay personas registradas</td></tr>
+  </c:if>
 </tbody>
 ```
 
 **Explicación:**
 
-Si `listaPersonas` tiene elementos:
-- Recorremos cada `PersonaVO` y creamos una fila.
-- Mostramos código y nombre.
-- En la columna Acciones:
-  - **Editar** (GET): abre el formulario de edición precargado con `action=cargarEditar&codigo=...`
-  - **Eliminar** (POST): envía el código al Servlet con `action=eliminar`. Incluye un `confirm()` para evitar borrados accidentales.
+- `<c:if test="${not empty requestScope.personas}">` reemplaza al `if (listaPersonas != null && !listaPersonas.isEmpty())` que se escribiría con un scriptlet — `empty` en EL ya contempla tanto `null` como una lista vacía, en una sola condición.
+- `<c:forEach var="p" items="${requestScope.personas}">` reemplaza al `for (PersonaVO p : listaPersonas)` — recorre la lista y en cada vuelta expone la persona actual como `p`.
+- Dentro del `<c:forEach>`, `${p.codigo}` y `${p.nombre}` acceden a los getters del objeto automáticamente (EL llama a `getCodigo()` y `getNombre()` por nosotros).
+- Los botones Editar y Eliminar están `disabled` porque en esta Fase 1 el Servlet todavía no tiene esas acciones implementadas.
+- Si la lista está vacía o es `null`, el segundo `<c:if>` muestra la fila de "No hay personas registradas".
 
-Si la lista está vacía: mostramos una fila con el mensaje correspondiente (ocupando 3 columnas).
-
-#### 7) Enlace de navegación
+#### 6) Enlace de navegación
 
 ```html
-<!-- Abrir FORMULARIO DE ALTA -->
-<a class="btn" href="<%= baseURL %>/persona?action=form">Agregar Persona</a>
+<a class="btn" href="${pageContext.request.contextPath}/persona?action=agregar">Agregar Persona</a>
 ```
 
-- Abre el formulario de alta (vacío) mediante `action=form`.
-- El Servlet hace forward a `/vista/formularioAgregar.jsp`.
+- Lleva de vuelta al formulario de alta.
 
 #### 🔄 Resumen del flujo
 
 1. El usuario pide listar personas.
 2. El Servlet recupera la lista desde el modelo (`PersonaDAO`) y la envía a la vista.
-3. `persona-lista.jsp` recibe esa lista y la muestra en una tabla HTML.
-4. La tabla muestra Código, Nombre y las Acciones por fila:
-   - **Editar** → `action=cargarEditar&codigo=...` (muestra formularioEditar.jsp con datos).
-   - **Eliminar** → `action=eliminar` (POST) y vuelve al listado con PRG.
-5. Si no hay registros, se indica que la lista está vacía.
+3. `persona-lista.jsp` recibe esa lista y la muestra en una tabla HTML, usando `<c:forEach>` para iterar y EL para mostrar cada dato.
+4. Si no hay registros, `<c:if>` muestra el mensaje de lista vacía.
+5. Los botones Editar y Eliminar aparecen deshabilitados — se van a habilitar en la Fase 2, cuando el Servlet implemente esas acciones.
 6. El usuario puede volver a "Agregar Persona" con el botón al final.
 
 Continuemos con [CONTROLADOR- PersonaControladorServlet](Controlador-PersonaControladorServlet)
@@ -242,7 +193,7 @@ Continuemos con [CONTROLADOR- PersonaControladorServlet](Controlador-PersonaCont
 
 ## 📋 Palabras clave
 
-`persona-lista.jsp` · `lista de personas` · `tabla HTML` · `scriptlet` · `for` · `PersonaVO` · `listarPersonas` · `eliminar` · `cargarEditar` · `confirm` · `PRG` · `acción`
+`persona-lista.jsp` · `lista de personas` · `tabla HTML` · `c:forEach` · `c:if` · `empty` · `Expression Language` · `EL` · `PersonaVO` · `listarPersonas` · `taglib`
 
 ---
 
