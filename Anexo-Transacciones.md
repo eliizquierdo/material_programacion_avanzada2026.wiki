@@ -161,4 +161,4 @@ public boolean agregarAlumno(AlumnoVO alumno) throws SQLException {
 
 ---
 
-← [Patrón PRG (Anexo)](Anexo-Patron-PRG) · [🏠 Inicio](Home) · [Errores frecuentes →](Anexo-Errores-frecuentes)
+← [Patrón PRG](Anexo-Patron-PRG) · [🏠 Inicio](Home) · [Errores frecuentes →](Anexo-Errores-frecuentes)
