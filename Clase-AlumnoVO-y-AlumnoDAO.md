@@ -438,8 +438,8 @@ FASE                      | Descripción y Notas Clave                          
         boolean exito = false;
 
         // FASE 2: Definir las sentencias SQL
-        String sql1 = "UPDATE persona SET nombre = ? WHERE codigo = ?";
-        String sql2 = "UPDATE alumno SET telefono = ? WHERE codigo = ?";
+        String sql1 = "UPDATE personas SET nombre = ? WHERE codigo = ?";
+        String sql2 = "UPDATE alumnos SET telefono = ? WHERE codigo = ?";
 
         try (Connection con = Conexion.obtener();
              PreparedStatement ps1 = con.prepareStatement(sql1);
