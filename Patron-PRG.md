@@ -141,4 +141,4 @@ resp.sendRedirect(req.getContextPath() + "/personas");
 
 ---
 
-← [HTTP Sessions](HTTP-Sessions) · [🏠 Inicio](Home) · [¿Qué es el MVC? →](Que-es-el-MVC)
+← [¿Qué es el MVC?](Que-es-el-MVC) · [🏠 Inicio](Home) · [MINI-CRUD: Ejemplo completo →](Ejemplo-de-proyecto-basico-con-MVC)
