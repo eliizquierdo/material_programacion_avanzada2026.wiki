@@ -20,7 +20,6 @@
 
 **Tema 2: Modelo Vista Controlador (MVC)**
 - [¿Qué es el MVC?](Que-es-el-MVC)
-- [Patrón PRG](Patron-PRG)
 - [Ejemplo básico MVC (MINI-CRUD)](Ejemplo-de-proyecto-basico-con-MVC)
   - [VISTA-index](Vista-index)
   - [VISTA- Agregar Persona](Vista-Agregar-Persona)
