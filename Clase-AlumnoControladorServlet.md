@@ -225,7 +225,7 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
 
 - Recupera el `codigo` (obligatorio), `nombre` y `telefono`.
 - Crea un `AlumnoVO` completo.
-- Llama a `dao.actualizarAlumno()` (que maneja la transacción en las tablas `persona` y `alumno`).
+- Llama a `dao.actualizarAlumno()` (que maneja la transacción en las tablas `personas` y `alumnos`).
 - Aplica el **Patrón PRG** (`response.sendRedirect(...)`).
 - Si hay error, llama nuevamente a `mostrarEditar()` para volver al formulario con el error visible.
 
