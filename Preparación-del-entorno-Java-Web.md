@@ -4,7 +4,7 @@ En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las h
 # 🚀 Pasos para instalar desde Recursos
 > ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows 11**.  
 En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aquí:  
-👉 [Anexo](S3.5‐Anexo1‐Instalación-en-otro-sistema-operativo)
+👉 [Anexo](Instalación-desde-sitios-oficiales)
  
 📂 **Carpeta recursos-instalacion disponible en GitHub:**  
 👉 [Acceder a recursos-instalacion](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/recursos-instalacion)
