@@ -171,7 +171,7 @@ Se puede personalizar la apariencia del editor para mejorar la visibilidad:
 2. **Terminal de Salida:** Los resultados de la ejecución se visualizarán en la **Terminal Integrada** ubicada en la parte inferior. Se puede abrir o cerrar la terminal rápidamente utilizando la combinación de teclas `Ctrl + ñ`.
 ---
  
-← [Introducción a VS Code](Introducción-a-vsCode) . [🏠 Inicio](Home) · [Preparación del entorno Java Web →](Preparación-del-entorno-Java-Web)
+← [Introducción a VS Code](Introducción-a-VSCode) · [🏠 Inicio](Home) · [Preparación del entorno Java Web →](Preparación-del-entorno-Java-Web)
  
 ---
  
