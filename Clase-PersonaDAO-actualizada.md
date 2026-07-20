@@ -124,7 +124,7 @@ public List<PersonaVO> listarPersonas() {
     List<PersonaVO> lista = new ArrayList<>();
 
     // FASE 2: Definir la sentencia SQL
-    String sql = "SELECT * FROM personas";
+    String sql = "SELECT * FROM persona";
 
     // FASES 1, 3 y 4: conexión, PreparedStatement y ejecución en try-with-resources
     try (Connection con = Conexion.obtener();
@@ -157,10 +157,10 @@ List<PersonaVO> lista = new ArrayList<>();
 Creamos un ArrayList vacío donde iremos almacenando cada PersonaVO que recuperemos de la BD.
 
 ```java
-String sql = "SELECT * FROM personas";
+String sql = "SELECT * FROM persona";
 ```
 
-Definimos la consulta SQL. `SELECT *` recupera todas las columnas (codigo y nombre) de todas las filas de la tabla personas.
+Definimos la consulta SQL. `SELECT *` recupera todas las columnas (codigo y nombre) de todas las filas de la tabla persona.
 
 ### Paso 2: Abrir conexión y ejecutar la consulta
 
@@ -239,7 +239,7 @@ Este método inserta una nueva persona en la base de datos.
 ```java
 public boolean agregarPersona(PersonaVO persona) {
     // FASE 2: Definir la sentencia SQL
-    String sql = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
+    String sql = "INSERT INTO persona(codigo, nombre) VALUES (?, ?)";
     boolean exito = false;
 
     try (Connection con = Conexion.obtener();              // FASE 1
@@ -272,10 +272,10 @@ public boolean agregarPersona(PersonaVO persona) {
 ### Análisis de la consulta SQL
 
 ```java
-String sql = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
+String sql = "INSERT INTO persona(codigo, nombre) VALUES (?, ?)";
 ```
 
-- **INSERT INTO personas**: Indica que insertaremos en la tabla personas
+- **INSERT INTO persona**: Indica que insertaremos en la tabla persona
 - **(codigo, nombre)**: Especifica las columnas (orden importante)
 - **VALUES (?, ?)**: Los signos de interrogación son PLACEHOLDERS para los valores reales
 
@@ -283,12 +283,12 @@ String sql = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
 
 ❌ **MAL** (vulnerable a inyección SQL):
 ```java
-String sql = "INSERT INTO personas VALUES (" + codigo + ", '" + nombre + "')";
+String sql = "INSERT INTO persona VALUES (" + codigo + ", '" + nombre + "')";
 ```
 
 ✅ **BIEN** (seguro):
 ```java
-String sql = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
+String sql = "INSERT INTO persona(codigo, nombre) VALUES (?, ?)";
 ps.setInt(1, codigo);
 ps.setString(2, nombre);
 ```
@@ -356,7 +356,7 @@ Este método modifica una persona existente en la base de datos.
 ```java
 public boolean actualizarPersona(PersonaVO persona) {
     // FASE 2: Definir la sentencia SQL
-    String sql = "UPDATE personas SET nombre = ? WHERE codigo = ?";
+    String sql = "UPDATE persona SET nombre = ? WHERE codigo = ?";
     boolean exito = false;
 
     try (Connection con = Conexion.obtener();
@@ -387,10 +387,10 @@ public boolean actualizarPersona(PersonaVO persona) {
 ### Análisis de la consulta UPDATE
 
 ```java
-String sql = "UPDATE personas SET nombre = ? WHERE codigo = ?";
+String sql = "UPDATE persona SET nombre = ? WHERE codigo = ?";
 ```
 
-- **UPDATE personas**: Tabla a modificar
+- **UPDATE persona**: Tabla a modificar
 - **SET nombre = ?**: Columna que cambiaremos (primer ?)
 - **WHERE codigo = ?**: Condición para identificar QUÉ fila modificar (segundo ?)
 
@@ -398,12 +398,12 @@ String sql = "UPDATE personas SET nombre = ? WHERE codigo = ?";
 
 Sin WHERE, actualizaríamos TODAS las filas de la tabla:
 ```sql
-UPDATE personas SET nombre = 'Juan' -- ¡CAMBIA TODOS LOS NOMBRES A 'JUAN'!
+UPDATE persona SET nombre = 'Juan' -- ¡CAMBIA TODOS LOS NOMBRES A 'JUAN'!
 ```
 
 Con WHERE, solo afectamos la fila que coincida:
 ```sql
-UPDATE personas SET nombre = 'Juan' WHERE codigo = 5 -- Solo cambia codigo 5
+UPDATE persona SET nombre = 'Juan' WHERE codigo = 5 -- Solo cambia codigo 5
 ```
 
 ### Asignación de parámetros (orden importante)
@@ -456,7 +456,7 @@ Este método elimina una persona de la base de datos.
 ```java
 public boolean eliminarPersona(int codigo) {
     // FASE 2: Definir la sentencia SQL
-    String sql = "DELETE FROM personas WHERE codigo = ?";
+    String sql = "DELETE FROM persona WHERE codigo = ?";
     boolean exito = false;
 
     try (Connection con = Conexion.obtener();
@@ -486,17 +486,17 @@ public boolean eliminarPersona(int codigo) {
 ### Análisis de la consulta DELETE
 
 ```java
-String sql = "DELETE FROM personas WHERE codigo = ?";
+String sql = "DELETE FROM persona WHERE codigo = ?";
 ```
 
-- **DELETE FROM personas**: Elimina fila(s) de la tabla personas
+- **DELETE FROM persona**: Elimina fila(s) de la tabla persona
 - **WHERE codigo = ?**: Condición para identificar QUÉ fila eliminar
 
 **⚠️ SUPER CRÍTICO: La cláusula WHERE**
 
 ```sql
-DELETE FROM personas -- ¡BORRA TODA LA TABLA!
-DELETE FROM personas WHERE codigo = 5 -- Borra solo la persona con codigo 5
+DELETE FROM persona -- ¡BORRA TODA LA TABLA!
+DELETE FROM persona WHERE codigo = 5 -- Borra solo la persona con codigo 5
 ```
 
 Sin WHERE, eliminaríamos TODOS los registros. Por eso SIEMPRE debemos incluir WHERE en DELETE (salvo que realmente queramos vaciar la tabla).
@@ -538,7 +538,7 @@ Este método busca y retorna una persona específica por su código.
 ```java
 public PersonaVO obtenerPersonaPorCodigo(int codigo) {
     // FASE 2: Definir la sentencia SQL
-    String sql = "SELECT * FROM personas WHERE codigo = ?";
+    String sql = "SELECT * FROM persona WHERE codigo = ?";
     PersonaVO persona = null;
 
     try (Connection con = Conexion.obtener();
@@ -600,7 +600,7 @@ A diferencia de `listarPersonas()`, aquí necesitamos asignar el parámetro (`ps
 ### Consulta con filtro
 
 ```java
-String sql = "SELECT * FROM personas WHERE codigo = ?";
+String sql = "SELECT * FROM persona WHERE codigo = ?";
 ```
 
 Similar a listarPersonas(), pero con WHERE para filtrar por código específico.
@@ -674,7 +674,7 @@ Imagina si cada Servlet tuviera este código:
 ```java
 // ❌ Código duplicado en múltiples servlets
 Connection con = DriverManager.getConnection(...);
-PreparedStatement ps = con.prepareStatement("SELECT * FROM personas");
+PreparedStatement ps = con.prepareStatement("SELECT * FROM persona");
 ResultSet rs = ps.executeQuery();
 while (rs.next()) {
     // Procesar...
@@ -704,11 +704,11 @@ List<PersonaVO> personas = dao.listarPersonas();
 **Seguridad contra inyección SQL**:
 ```java
 // ❌ VULNERABLE
-String sql = "SELECT * FROM personas WHERE codigo = " + codigo;
+String sql = "SELECT * FROM persona WHERE codigo = " + codigo;
 // Si codigo = "1 OR 1=1", devuelve TODA la tabla
 
 // ✅ SEGURO
-String sql = "SELECT * FROM personas WHERE codigo = ?";
+String sql = "SELECT * FROM persona WHERE codigo = ?";
 ps.setInt(1, codigo);
 // El driver escapa automáticamente cualquier intento de inyección
 ```
