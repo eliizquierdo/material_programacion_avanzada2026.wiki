@@ -108,7 +108,6 @@ public class PersonaDAO {
 
 ## ¿Por qué así y no de otra forma?
 
-- **Vamos a proteger la lista interna** devolviendo una vista inmutable; evitamos que otras capas la modifiquen por fuera del DAO
 - **Vamos a aislar la lógica de validación y persistencia.** Cuando cambiemos a JDBC:
   - `agregar()` hará INSERT en la base
   - `getLista()` hará SELECT y mapeará filas a PersonaVO
@@ -133,7 +132,7 @@ Cuando decidamos persistir en base de datos, vamos a mantener la interfaz de Per
 - **Encapsulamiento de datos** en PersonaVO
 - **Separación de responsabilidades** con PersonaDAO (acceso a datos) y el Servlet (flujo)
 - **PRG (Post-Redirect-Get)** en el controlador para evitar reenvíos
-- **Rutas relativas robustas** con baseURL en las vistas
+- **Rutas relativas robustas** con `${pageContext.request.contextPath}` (EL) en las vistas
 - **Contrato estable** (métodos agregar, getLista) que nos permitirá refactorizar a JDBC sin romper el resto
 
 Continuemos con [CONTROLADOR- PersonaControladorServlet2](Controlador-PersonaControladorServlet2)
