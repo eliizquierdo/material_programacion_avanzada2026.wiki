@@ -32,12 +32,6 @@ Los comandos SQL (o los métodos de la capa DAO/JDBC en Java) que controlan el c
 2. **`COMMIT`**: Finaliza la transacción, haciendo que todos los cambios realizados sean permanentes en la base de datos (pasan a ser durables).
 3. **`ROLLBACK`**: Deshace todos los cambios realizados desde el `BEGIN TRANSACTION`, revirtiendo la base de datos al estado en que se encontraba antes de que la transacción comenzara. Esto se utiliza en caso de fallos.
 
-## 📹 Recurso Adicional
-
-El video a continuación es un recurso útil para entender en más detalle los conceptos detrás de la confiabilidad de las transacciones en bases de datos:
-
-[Database Transactions - Concepts - YouTube](https://www.youtube.com/watch?v=example)
-
 # Manejo de Transacciones en Java con JDBC
 
 El manejo de transacciones en Java se realiza principalmente a través de la API JDBC (Java Database Connectivity). JDBC te permite tomar el control de cuándo las operaciones son permanentes (commit) y cuándo deben ser desechadas (rollback), garantizando las propiedades ACID.
@@ -147,6 +141,63 @@ public boolean agregarAlumno(AlumnoVO alumno) throws SQLException {
     }
 }
 ```
+
+---
+
+## 🔑 Extra: Transacción con código autoincremental
+
+Este curso usa código manual (el usuario lo escribe en el formulario), así que las transacciones se hacen con ambos códigos ya conocidos de antemano. Pero si en algún momento trabajás con una tabla donde el código es autoincremental (lo genera la base de datos), la transacción necesita un paso extra: recuperar la clave que se acaba de generar antes de usarla en la segunda inserción.
+
+```java
+public boolean agregarAlumno(AlumnoVO alumno) {
+    boolean exito = false;
+
+    // sql1 NO incluye el código, ya que es autoincremental
+    String sql1 = "INSERT INTO personas(nombre) VALUES (?)";
+    // sql2 SÍ requiere el código generado
+    String sql2 = "INSERT INTO alumnos(codigo, telefono) VALUES (?, ?)";
+
+    try (Connection con = Conexion.obtener();
+         // Statement.RETURN_GENERATED_KEYS pide la clave autogenerada
+         PreparedStatement ps1 = con.prepareStatement(sql1, Statement.RETURN_GENERATED_KEYS)) {
+
+        con.setAutoCommit(false);
+
+        ps1.setString(1, alumno.getNombre());
+        int filasPersona = ps1.executeUpdate();
+
+        int codigoGenerado = 0;
+        if (filasPersona > 0) {
+            try (ResultSet rs = ps1.getGeneratedKeys()) {
+                if (rs.next()) {
+                    codigoGenerado = rs.getInt(1);
+                } else {
+                    throw new SQLException("No se pudo obtener el código autogenerado.");
+                }
+            }
+        }
+
+        try (PreparedStatement ps2 = con.prepareStatement(sql2)) {
+            ps2.setInt(1, codigoGenerado);
+            ps2.setString(2, alumno.getTelefono());
+            int filasAlumno = ps2.executeUpdate();
+
+            if (filasPersona > 0 && filasAlumno > 0) {
+                con.commit();
+                exito = true;
+            } else {
+                con.rollback();
+            }
+        }
+    } catch (SQLException e) {
+        System.err.println("Error al agregar alumno: " + e.getMessage());
+        e.printStackTrace();
+    }
+    return exito;
+}
+```
+
+> 💡 Este proyecto **no** usa esta variante (la columna `codigo` no es autoincremental acá), pero es útil conocerla para otros contextos donde sí lo sea.
 
 ---
 
