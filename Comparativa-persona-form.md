@@ -1,3 +1,7 @@
+> 📦 **Proyecto:** `mini-crud2` — [⬇️ Descargar ZIP](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip) · [☁️ Abrir en Codespace](https://github.com/codespaces/new?repo=eliizquierdo/material_programacion_avanzada2026&devcontainer_path=.devcontainer/mini-crud2/devcontainer.json)
+
+---
+
 El formulario `persona-form.jsp` ya usaba Expression Language (EL) desde la Fase 1 (para mostrar la ruta base y armar las URLs). Lo que agregamos ahora es JSTL (`<c:if>`) para manejar dinámicamente los mensajes de error y precargar los datos si algo falla.
 
 ## Tabla Comparativa
