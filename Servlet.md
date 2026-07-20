@@ -77,7 +77,7 @@ response.sendRedirect(request.getContextPath() + "/persona");
 - El navegador recibe la respuesta y **automáticamente hace una nueva petición** a la URL especificada
 - Es una **nueva petición HTTP completa** - la URL en el navegador cambia
 - Se **pierden** todos los atributos del request anterior
-- **Usado en PRG**: después de procesar un POST, redirigir a un GET
+- **Usado en PRG**: después de procesar un POST, redirigir a un GET (ver [Patrón PRG](Anexo-Patron-PRG))
 
 **Cuándo usar:**
 - Después de operaciones POST (crear, actualizar, eliminar)
