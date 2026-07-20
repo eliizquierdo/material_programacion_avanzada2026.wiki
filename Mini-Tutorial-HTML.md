@@ -182,11 +182,11 @@ Los formularios en HTML se usan para **recopilar información del usuario**. Son
     * **`for`**: Debe tener el mismo valor que el atributo **`id`** del campo `<input>` al que se asocia. Esto mejora la accesibilidad.
 
 
-**4. `<Área de Texto>`**
+**4. `<textarea>` (Área de Texto)**
 
 * **Definición:** Es una etiqueta independiente que se usa para crear un campo donde el usuario puede escribir varias líneas de texto. Es ideal para comentarios, mensajes largos o descripciones.
 
-**5. `<Lista Desplegable (Select)>`**
+**5. `<select>` (Lista Desplegable)**
 
 * **Definición:** Se crean usando una combinación de etiquetas:
 
@@ -286,10 +286,6 @@ Con este HTML básico ya estás listo para entender:
 ## 📋 Palabras clave
 
 `HTML` · `etiquetas` · `formulario` · `input` · `method` · `action` · `GET` · `POST` · `atributo name` · `estructura HTML` · `head` · `body` · `tabla` · `lista`
-
----
-
-🧠 **[Autoevaluación — Introducción a la Web](auto-intro-web)**
 
 ---
 
