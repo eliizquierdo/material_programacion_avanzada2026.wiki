@@ -146,7 +146,7 @@ public boolean agregarAlumno(AlumnoVO alumno) throws SQLException {
 
 ## 🔑 Extra: Transacción con código autoincremental
 
-Este curso usa código manual (el usuario lo escribe en el formulario), así que las transacciones se hacen con ambos códigos ya conocidos de antemano. Pero si en algún momento trabajás con una tabla donde el código es autoincremental (lo genera la base de datos), la transacción necesita un paso extra: recuperar la clave que se acaba de generar antes de usarla en la segunda inserción.
+Este curso usa código manual (el usuario lo escribe en el formulario), así que las transacciones se hacen con ambos códigos ya conocidos de antemano. Pero si en algún momento trabajas con una tabla donde el código es autoincremental (lo genera la base de datos), la transacción necesita un paso extra: recuperar la clave que se acaba de generar antes de usarla en la segunda inserción.
 
 ```java
 public boolean agregarAlumno(AlumnoVO alumno) {
