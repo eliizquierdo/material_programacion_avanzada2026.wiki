@@ -1,3 +1,7 @@
+> 📦 **Proyecto:** `mini-crud2` — [⬇️ Descargar ZIP](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip) · [☁️ Abrir en Codespace](https://github.com/codespaces/new?repo=eliizquierdo/material_programacion_avanzada2026&devcontainer_path=.devcontainer/mini-crud2/devcontainer.json)
+
+---
+
 ## Control de Unicidad del Código (Clave Primaria en Memoria)
 
 Antes de integrar una Base de Datos (BD) real, donde el motor impondrá la restricción de Clave Primaria (PK), debemos implementar la validación de unicidad en nuestra capa de control (Servlet). Esto asegura una mejor experiencia de usuario, evitando que los errores de la BD se muestren directamente.
