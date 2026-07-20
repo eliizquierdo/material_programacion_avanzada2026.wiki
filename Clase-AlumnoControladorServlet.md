@@ -134,35 +134,59 @@ private void listar(HttpServletRequest request, HttpServletResponse response)
 
 ### 4.2. agregar(request, response) (POST)
 
-**Función:** Procesa los datos de alta de un nuevo alumno.
+**Función:** Procesa los datos de alta de un nuevo alumno, validando que el código no esté duplicado (igual que hicimos en [Validación de unicidad de código](Validación-de-unicidad-de-código)).
 
 **Flujo:**
 
-- Recupera `nombre` y `telefono` de los parámetros.
-- Crea un `AlumnoVO` sin el código (ya que es autoincremental en la BBDD).
-- Llama a `dao.agregarAlumno()` (que maneja la transacción en las tablas `persona` y `alumno`).
+- Recupera `codigo`, `nombre` y `telefono` de los parámetros.
+- Verifica con `dao.obtenerAlumnoPorCodigo(codigo)` si ya existe un alumno con ese código.
+- Si existe, guarda el mensaje de error y los datos ingresados, y reenvía al formulario (sin insertar nada).
+- Si es único, crea el `AlumnoVO` completo y llama a `dao.agregarAlumno()` (que maneja la transacción en las tablas `personas` y `alumnos`).
 - Si hay éxito, aplica el **Patrón PRG** (`response.sendRedirect(...)`).
-- Si hay error (ej: fallo de conexión), se reenvía la vista de formulario con un mensaje de error.
+- Si el código no es un número válido, o si ocurre otro error (ej: fallo de conexión), se reenvía la vista de formulario con un mensaje de error.
 
 ```java
- private void agregar(HttpServletRequest request, HttpServletResponse response)
-            throws IOException, ServletException {
-        try {
-            String nombre = request.getParameter("nombre");
-            String telefono = request.getParameter("telefono");
+private void agregar(HttpServletRequest request, HttpServletResponse response)
+        throws IOException, ServletException {
+    try {
+        // 1. Recuperar TODOS los parámetros, incluyendo el código
+        int codigo = Integer.parseInt(request.getParameter("codigo"));
+        String nombre = request.getParameter("nombre");
+        String telefono = request.getParameter("telefono");
 
-            AlumnoVO alumno = new AlumnoVO(nombre, telefono);
-            dao.agregarAlumno(alumno);
+        // 2. VERIFICACIÓN DE UNICIDAD USANDO EL MÉTODO EXISTENTE
+        AlumnoVO alumnoExistente = dao.obtenerAlumnoPorCodigo(codigo);
 
-            response.sendRedirect(request.getContextPath() + "/alumno"); // PRG
-        } catch (Exception e) {
-            System.err.println("ERROR al agregar alumno: " + e.getMessage());
-            e.printStackTrace();
-            request.setAttribute("error", "No se pudo guardar el alumno: " + e.getMessage());
+        if (alumnoExistente != null) {
+            // Si el código existe, preparar mensaje de error y volver al formulario
+            request.setAttribute("error", "Error: El código de alumno " + codigo + " ya existe.");
+
+            // Para mantener los datos ingresados
+            request.setAttribute("alumno", new AlumnoVO(codigo, nombre, telefono));
+
             request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+            return; // Detener la ejecución, no se inserta
         }
-    }
 
+        // 3. Si es único (alumnoExistente == null), proceder con la inserción
+        AlumnoVO nuevoAlumno = new AlumnoVO(codigo, nombre, telefono);
+        dao.agregarAlumno(nuevoAlumno);
+
+        response.sendRedirect(request.getContextPath() + "/alumno"); // PRG
+
+    } catch (NumberFormatException e) {
+        // Manejar error si el código no es un número válido
+        request.setAttribute("error", "El código debe ser un número válido.");
+        request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+
+    } catch (Exception e) {
+        // Manejar otros errores (DAO, conexión, etc.)
+        System.err.println("ERROR al agregar alumno: " + e.getMessage());
+        e.printStackTrace();
+        request.setAttribute("error", "No se pudo guardar el alumno: " + e.getMessage());
+        request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+    }
+}
 ```
 
 ### 4.3. mostrarEditar(request, response) (GET)
