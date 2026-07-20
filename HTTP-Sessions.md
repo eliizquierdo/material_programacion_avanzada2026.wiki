@@ -265,4 +265,4 @@ sesion.setMaxInactiveInterval(900); // 900 segundos = 15 minutos
 
 ---
 
-← [Mi primer formulario](Primer-formulario-con-Servlet) · [🏠 Inicio](Home) · [Patrón PRG →](Patron-PRG)
+← [Mi primer formulario](Primer-formulario-con-Servlet) · [🏠 Inicio](Home) · [¿Qué es el MVC? →](Que-es-el-MVC)
