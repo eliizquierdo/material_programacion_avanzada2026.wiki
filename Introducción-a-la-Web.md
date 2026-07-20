@@ -75,4 +75,4 @@ Un proyecto Java Web es una aplicación que:
 
 ---
 
-← [Preparando el entorno](Arrancando-con-vsCode) · [🏠 Inicio](Home) · [Mini Tutorial de HTML →](Mini-Tutorial-HTML)
+← [☁️ Cómo usar Codespace](Como-usar-Codespace) · [🏠 Inicio](Home) · [Mini Tutorial de HTML →](Mini-Tutorial-HTML)
