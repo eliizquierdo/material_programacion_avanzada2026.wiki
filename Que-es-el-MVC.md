@@ -94,4 +94,4 @@ Por lo que la estructura general será como la imagen.
 
 ---
 
-← [HTTP Sessions](HTTP-Sessions) · [🏠 Inicio](Home) · [Patrón PRG →](Patron-PRG)
+← [HTTP Sessions](HTTP-Sessions) · [🏠 Inicio](Home) · [MINI-CRUD: Ejemplo completo →](Ejemplo-de-proyecto-basico-con-MVC)
