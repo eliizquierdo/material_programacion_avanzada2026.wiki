@@ -389,4 +389,4 @@ request.getRequestDispatcher("/vista/persona-lista.jsp")
 
 ---
 
-← [Instalación en Ubuntu](Anexo-Instalacion-Ubuntu) · [🏠 Inicio](Home) · [Patrón PRG (Anexo) →](Anexo-Patron-PRG)
+← [Instalación en Ubuntu](Anexo-Instalacion-Ubuntu) · [🏠 Inicio](Home) · [Patrón PRG →](Anexo-Patron-PRG)
