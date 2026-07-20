@@ -7,7 +7,7 @@ En este capítulo, hemos migrado el almacenamiento de datos a una base de datos 
 | Concepto | Descripción | Aplicación |
 |----------|-------------|------------|
 | **Herencia de Tabla Dividida** | El modelo de datos se dividió en dos tablas: `Persona` (datos comunes) y `Alumno` (datos específicos), unidas por una clave foránea, garantizando que el `Alumno` sea también una `Persona`. | Se realizó un `JOIN` para listar datos y se utilizó una transacción para las operaciones de escritura. |
-| **Transacciones (ACID)** | Se adoptó el manejo transaccional explícito en el `AlumnoDAO` para las operaciones que modifican la BD (`agregar`, `actualizar`, `eliminar`). | Esto asegura que la inserción de datos en `Persona` y `Alumno` sea Atómica: si falla en una tabla, se ejecuta `ROLLBACK` en ambas. |
+| **Transacciones (ACID)** | Se adoptó el manejo transaccional explícito en el `AlumnoDAO` para las operaciones que escriben en ambas tablas (`agregar`, `actualizar`). `eliminar` no necesita transacción propia: al borrar de `personas`, el `ON DELETE CASCADE` se encarga de `alumnos` automáticamente. | Esto asegura que la inserción de datos en `Persona` y `Alumno` sea Atómica: si falla en una tabla, se ejecuta `ROLLBACK` en ambas. |
 | **Control Transaccional JDBC** | Se utilizó `connection.setAutoCommit(false)` para iniciar la transacción lógica, y `connection.commit()` o `connection.rollback()` para confirmarla o deshacerla. | El patrón `try-catch-finally` dentro del DAO asegura que el `rollback` se ejecute ante cualquier fallo. |
 
 ## 🎯 Separación de Responsabilidades (MVC)
