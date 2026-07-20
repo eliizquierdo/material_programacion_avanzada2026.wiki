@@ -1,4 +1,4 @@
-## Anexo: ¿Qué problema resuelve PRG?
+## Patrón PRG: ¿qué problema resuelve?
 
 Cuando enviamos un formulario con **POST** y el servidor **responde mostrando directamente una vista** (por ejemplo, con forward), si luego **actualizamos (F5)** o volvemos con el navegador, el navegador intentará **reenviar el POST**. Eso provoca **duplicados** (dos inserciones, dos compras, etc.) y una mala experiencia.
 
