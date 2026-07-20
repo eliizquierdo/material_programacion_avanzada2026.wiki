@@ -26,7 +26,30 @@ Formulario (POST) ──► Servlet doPost ──► [agrega en DAO]
 - **Mejor UX**: la URL final es "navegable" y **marcable** (bookmark)
 - **Claridad**: el **POST** queda solo para "cambiar estado", el **GET** solo para "mostrar"
 - **Arquitectura limpia**: separamos "proceso" de "presentación final"
-Trabajaremos con clases simples que encapsulan datos y comportamientos mínimos asociados. Al usar VO, vamos a transportar información entre capas sin pasar muchos parámetros sueltos, y vamos a estabilizar la interfaz aunque más adelante agreguemos atributos.
+
+### forward vs sendRedirect
+
+| | `forward()` | `sendRedirect()` |
+|---|---|---|
+| ¿Quién genera la respuesta? | Otro recurso interno (JSP) | El navegador hace un nuevo GET |
+| ¿La URL cambia en el navegador? | No | Sí |
+| ¿Se conservan los atributos? | Sí (`setAttribute`) | No (nueva request) |
+| ¿Cuándo usarlo? | Para mostrar vistas (lista, formulario) | Después de un POST (PRG) |
+
+```java
+// Usar forward para mostrar una vista:
+request.getRequestDispatcher("/vista/persona-lista.jsp").forward(request, response);
+
+// Usar sendRedirect después de insertar/actualizar/eliminar:
+response.sendRedirect(request.getContextPath() + "/persona");
+```
+
+### Resumen visual
+
+```
+¿Estoy MOSTRANDO datos?   →  usa forward()       → el JSP genera el HTML
+¿Estoy MODIFICANDO datos? →  usa sendRedirect()   → PRG, evita doble envío
+```
 
 ---
 
