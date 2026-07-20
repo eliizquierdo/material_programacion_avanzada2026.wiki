@@ -6,7 +6,7 @@
 -[La clase `AlumnoDAO`](#la-clase-alumnodao)
 
   1. [Operaciones de Lectura: listarAlumnos() y obtenerAlumnoPorCodigo()](#operaciones-de-lectura-listaralumnos-y-obteneralumnoporcodigo)
-  2. [Operaciones de inserción: agregarAlumnos()](#operaciones-de-insercion-agregaralumnos)
+  2. [Operaciones de inserción: agregarAlumno()](#operaciones-de-insercion-agregaralumnos)
   3. [Actualizar Alumno](#actualizar-alumno)
   4. [Eliminar Alumno](#eliminar-alumno)
   
@@ -20,12 +20,15 @@ package modelo.vo;
 
 public class AlumnoVO extends PersonaVO {
     private String telefono;
-// ... otros constructores (completos y vacíos)
 
-    // Constructor sin código (para INSERT - código autoincremental)
-    public AlumnoVO(String nombre, String telefono) {
+    // Constructor vacío
+    public AlumnoVO() {
         super();
-        this.setNombre(nombre); // Heredado de PersonaVO
+    }
+
+    // Constructor completo (código, nombre y teléfono)
+    public AlumnoVO(int codigo, String nombre, String telefono) {
+        super(codigo, nombre);
         this.telefono = telefono;
     }
 
@@ -135,34 +138,16 @@ public class AlumnoDAO {
 ```
 
 ---
-## 2.Operaciones de inserción: agregarAlumnos() 💾<h2 id="operaciones-de-insercion-agregaralumnos"></h2>
+## 2.Operaciones de inserción: agregarAlumno() 💾<h2 id="operaciones-de-insercion-agregaralumnos"></h2>
 
-### Versión 1: Inserción Directa con Código Manual
+Esta operación necesita insertar en las tablas `personas` y `alumnos`, usando el mismo código para ambas.
 
-Esta es la forma más directa de agregar un alumno, que requiere insertar información en las tablas `personas` y `alumnos`. Asumimos que el código identificador del alumno se proporciona antes de llamar a este método.
+###  El problema: dos inserciones, un solo registro
 
-###  Explicación: Doble Inserción Secuencial
-
-El método sigue una secuencia de pasos para asegurar que ambas tablas (`personas` y `alumnos`) reciban el registro usando el mismo código.
-
-| FASE                         | Descripción y Notas Clave                                                                                                               |
-| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Preparación**              | Se obtienen la `Connection` y se define el código (`alumno.getCodigo()`) que será usado para ambas inserciones.                         |
-| **SQL**                      | Se definen las sentencias `INSERT`: una para `personas` (requiere código y nombre) y otra para `alumnos` (requiere código y teléfono).    |
-| **Paso 1: Insertar Persona** | Se prepara y ejecuta la sentencia `INSERT` para la tabla `personas`, usando el código y el nombre del objeto `alumno`.                   |
-| **Paso 2: Insertar Alumno**  | Se prepara y ejecuta la sentencia `INSERT` para la tabla `alumnos`, usando el mismo código que se usó en el paso anterior y el teléfono. |
-| **Verificación**             | El método verifica que ambas ejecuciones hayan insertado exitosamente al menos una fila.                                                |
-
-###  Código Java (Versión 1 - La Básica)
+Una primera versión, sin ningún cuidado especial, sería así:
 
 ```java
-// ============== 1. AGREGAR ALUMNO (VERSIÓN BÁSICA CON CÓDIGO MANUAL) ==============
-/**
- * Agrega un Alumno insertando en las tablas 'personas' y 'alumnos' secuencialmente.
- * El código (ID) debe venir provisto en el AlumnoVO.
- */
 public boolean agregarAlumno(AlumnoVO alumno) {
-
     boolean exito = false;
     int codigo = alumno.getCodigo();
 
@@ -173,23 +158,15 @@ public boolean agregarAlumno(AlumnoVO alumno) {
          PreparedStatement ps1 = con.prepareStatement(sql1);
          PreparedStatement ps2 = con.prepareStatement(sql2)) {
 
-        // FASE 1: Insertar en personas
         ps1.setInt(1, codigo);
         ps1.setString(2, alumno.getNombre());
         int filasPersona = ps1.executeUpdate();
 
-        // FASE 2: Insertar en alumnos, usando el mismo código
         ps2.setInt(1, codigo);
         ps2.setString(2, alumno.getTelefono());
         int filasAlumno = ps2.executeUpdate();
 
-        // Verificación
-        if (filasPersona > 0 && filasAlumno > 0) {
-            exito = true;
-            System.out.println("Alumno agregado exitosamente con código: " + codigo);
-        } else {
-            System.out.println("Error: Alguna de las inserciones falló.");
-        }
+        exito = filasPersona > 0 && filasAlumno > 0;
     } catch (SQLException e) {
         System.err.println("Error al agregar alumno: " + e.getMessage());
         e.printStackTrace();
@@ -198,15 +175,11 @@ public boolean agregarAlumno(AlumnoVO alumno) {
 }
 ```
 
-###  Versión 2: Con Transacción y Código Manual
+**¿Cuál es el problema?** Si la inserción en `personas` tiene éxito pero la de `alumnos` falla (por ejemplo, se corta la conexión justo ahí), quedamos con una fila en `personas` que nunca llegó a ser un alumno — datos inconsistentes.
 
-###  Concepto Clave: Transacciones en JDBC
+###  La solución: transacción con `setAutoCommit`
 
-Una **transacción** es un conjunto de operaciones SQL que se ejecutan como una unidad atómica: **todas se completan exitosamente o ninguna se aplica**. Esto es fundamental cuando debemos insertar/actualizar datos en múltiples tablas relacionadas.
-
-**¿Por qué usar transacciones?**
-
-En nuestro caso, al agregar un alumno insertamos en dos tablas (`personas` y `alumnos`). Sin transacción, si la primera inserción tiene éxito pero la segunda falla, quedamos con datos inconsistentes: una persona sin ser alumno.
+Para evitar ese escenario, agrupamos ambas inserciones en **una sola transacción**: o se aplican las dos, o no se aplica ninguna.
 
 **Componentes clave de una transacción:**
 
@@ -215,25 +188,18 @@ En nuestro caso, al agregar un alumno insertamos en dos tablas (`personas` y `al
 | `con.setAutoCommit(false)`   | Desactiva el guardado automático. Los cambios quedan pendientes hasta llamar a `commit()`.   |
 | `con.commit()`               | **Confirma** todos los cambios pendientes. Los hace permanentes en la base de datos.         |
 | `con.rollback()`             | **Revierte** todos los cambios pendientes. Deshace las operaciones como si nunca ocurrieran. |
-| `con.setAutoCommit(true)`    | Restaura el modo automático (importante hacerlo siempre en el `finally`).                    |
 
-**Flujo de una transacción:**
-1. Desactivar autocommit
-2. Ejecutar todas las operaciones SQL
-3. Si todo es exitoso → `commit()` (guardar cambios)
-4. Si algo falla → `rollback()` (deshacer todo)
-5. Restaurar autocommit en el `finally`
+IMPORTANTE: Para profundizar en el concepto de transacciones, revisar el [Anexo de Transacciones](Anexo-Transacciones) (incluye, al final, cómo se haría esto mismo con código autoincremental).
 
-IMPORTANTE: Para profundizar, revisar el [anexo4](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Anexo-Transacciones)
+###  Código final: agregarAlumno() con transacción
 
 ```java
-// ============== 2. AGREGAR ALUMNO (CON TRANSACCIÓN, CÓDIGO MANUAL) ==============
+// ============== AGREGAR ALUMNO (CON TRANSACCIÓN) ==============
 /**
  * Agrega un Alumno en dos tablas utilizando una transacción para garantizar
  * que ambas inserciones se completen o ninguna lo haga (Atomicidad).
  */
 public boolean agregarAlumno(AlumnoVO alumno) {
-
     boolean exito = false;
     int codigo = alumno.getCodigo();
 
@@ -247,25 +213,23 @@ public boolean agregarAlumno(AlumnoVO alumno) {
         // 1. INICIO DE LA TRANSACCIÓN: Desactivar el guardado automático
         con.setAutoCommit(false);
 
-        // FASE 1: Insertar en personas
         ps1.setInt(1, codigo);
         ps1.setString(2, alumno.getNombre());
         int filasPersona = ps1.executeUpdate();
 
-        // FASE 2: Insertar en alumnos
         ps2.setInt(1, codigo);
         ps2.setString(2, alumno.getTelefono());
         int filasAlumno = ps2.executeUpdate();
 
-        // 3. CONFIRMACIÓN: Si ambas fueron exitosas, guardamos los cambios
+        // 2. CONFIRMACIÓN: si ambas fueron exitosas, guardamos los cambios
         if (filasPersona > 0 && filasAlumno > 0) {
             con.commit();
             exito = true;
-            System.out.println("Alumno agregado exitosamente con código: " + codigo);
+            System.out.println("Alumno agregado: " + alumno);
         } else {
             // Si falla alguna, deshacemos lo que se haya hecho
             con.rollback();
-            System.out.println("Error: No se pudo agregar el alumno. ¡Transacción revertida!");
+            System.out.println("Error: no se pudo agregar el alumno. Transacción revertida.");
         }
         // Si hay excepción antes del commit, la conexión se cierra sin commit → rollback automático
     } catch (SQLException e) {
@@ -277,204 +241,60 @@ public boolean agregarAlumno(AlumnoVO alumno) {
 ```
 
 ---
-
-## Versión 3: Transacción y Código Autoincremental (Recomendada)
-
-Esta es la versión más recomendada y la que generalmente se utiliza en aplicaciones reales. Utiliza la funcionalidad de código autoincremental de la tabla `personas` para delegar la generación del ID único a la base de datos y, al mismo tiempo, emplea una transacción para garantizar la integridad de los datos.
-
-###  Explicación: Uso de Código Autoincremental
-
-Cuando la columna codigo de la tabla `personas` está configurada como autoincremental:
-
-- **Inserción sin ID:** El primer INSERT en `personas` no necesita el valor del código, ya que la base de datos lo genera automáticamente.
-- **Recuperación de la Clave:** Es crucial que, inmediatamente después de insertar en `personas`, se solicite a la base de datos que devuelva el código que acaba de generar. Esto se hace mediante `Statement.RETURN_GENERATED_KEYS` y luego leyendo el resultado con `ps1.getGeneratedKeys()`.
-- **Doble Uso del ID:** El código recién recuperado (`codigoGenerado`) se utiliza para la inserción posterior en la tabla `alumnos`, manteniendo la relación entre las dos tablas.
-
-La Transacción asegura que si la segunda inserción (en alumnos) falla, la inserción en personas (que ya tiene su código asignado) sea deshecha.
-
-###  Código Java (Versión 3 - Completa)
-
-```java
-// ============== 3. AGREGAR ALUMNO (CON TRANSACCIÓN Y CÓDIGO AUTOINCREMENTAL) ==============
-/**
- * Agrega un Alumno insertando primero en 'personas' (generando código autoincremental),
- * recupera el código y luego lo usa para insertar en 'alumnos', todo dentro de una transacción.
- */
-public boolean agregarAlumno(AlumnoVO alumno) {
-
-    boolean exito = false;
-
-    // sql1 NO incluye el código, ya que es autoincremental
-    String sql1 = "INSERT INTO personas(nombre) VALUES (?)";
-    // sql2 SÍ requiere el código generado
-    String sql2 = "INSERT INTO alumnos(codigo, telefono) VALUES (?, ?)";
-
-    try (Connection con = Conexion.obtener();
-         // Importante: Statement.RETURN_GENERATED_KEYS pide la clave autogenerada
-         PreparedStatement ps1 = con.prepareStatement(sql1, Statement.RETURN_GENERATED_KEYS)) {
-
-        // 1. INICIO DE LA TRANSACCIÓN
-        con.setAutoCommit(false);
-
-        // FASE 3 & 4: Insertar en personas y solicitar la clave
-        ps1.setString(1, alumno.getNombre());
-        int filasPersona = ps1.executeUpdate();
-
-        // OBTENER CLAVE GENERADA
-        int codigoGenerado = 0;
-        if (filasPersona > 0) {
-            try (ResultSet rs = ps1.getGeneratedKeys()) {
-                if (rs.next()) {
-                    codigoGenerado = rs.getInt(1);
-                    System.out.println("Código generado para persona: " + codigoGenerado);
-                } else {
-                    // Si no se pudo obtener la clave, se lanza una excepción para forzar el rollback
-                    throw new SQLException("Error: No se pudo obtener el código autogenerado.");
-                }
-            }
-        }
-
-        // FASE 5: Insertar en alumnos usando el código generado
-        try (PreparedStatement ps2 = con.prepareStatement(sql2)) {
-            ps2.setInt(1, codigoGenerado);
-            ps2.setString(2, alumno.getTelefono());
-            int filasAlumno = ps2.executeUpdate();
-
-            // 3. CONFIRMACIÓN
-            if (filasPersona > 0 && filasAlumno > 0) {
-                con.commit();
-                exito = true;
-                System.out.println("Alumno agregado exitosamente (Transacción Aprobada).");
-            } else {
-                con.rollback();
-                System.out.println("Error: No se pudo completar la inserción. Transacción revertida.");
-            }
-        }
-        // Si hay excepción antes del commit, la conexión se cierra sin commit → rollback automático
-    } catch (SQLException e) {
-        System.err.println("Error al agregar alumno: " + e.getMessage());
-        e.printStackTrace();
-    }
-    return exito;
-}
-```
-
----
-
 ## 3.Actualizar Alumno 🔄<h2 id="actualizar-alumno"></h2>
 
-La actualización también requiere una transacción, ya que actualiza datos distribuidos en ambas tablas, haremos primero sin transacción.
+La actualización también modifica datos en las dos tablas, así que aplicamos la misma solución: transacción.
 
-### Explicación: Actualización 
+###  Explicación: Actualización con transacción
 
 | FASE                      | Descripción y Notas Clave                                                                                                                                                           |
-| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|                                                                                   |
-| **FASE 2: SQL**           | Se definen dos UPDATE: `sql1` para actualizar el nombre en `personas`, y `sql2` para actualizar el teléfono en `alumnos`. Ambos usan el `codigo` como condición (WHERE).            |
-| **FASE 3 & 4: Ejecución** | Se preparan y ejecutan ambos PreparedStatement (ps1 y ps2).                                                                                                                         |
-| **Confirmación**          | Si `filasPersona > 0` y `filasPersona > 0`  (lo que indica que se encontró el registro). Si el alumno existe, ambos updates deberían ser exitosos |
-|                                                                               |
-| **Finalización**          | Los recursos se cierran                                                                                                                 |
-
-###  Código: Actualizar Alumno
-
-```java
- // ============== ACTUALIZAR ALUMNO ==============
-    public boolean actualizarAlumno(AlumnoVO alumno) {
-
-        boolean exito = false;
-
-        // FASE 2: Definir las sentencias SQL
-        String sql1 = "UPDATE personas SET nombre = ? WHERE codigo = ?";
-        String sql2 = "UPDATE alumnos SET telefono = ? WHERE codigo = ?";
-
-        try (Connection con = Conexion.obtener();
-             PreparedStatement ps1 = con.prepareStatement(sql1);
-             PreparedStatement ps2 = con.prepareStatement(sql2)) {
-
-            // FASE 3: Asignar parámetros
-            ps1.setString(1, alumno.getNombre());
-            ps1.setInt(2, alumno.getCodigo());
-
-            ps2.setString(1, alumno.getTelefono());
-            ps2.setInt(2, alumno.getCodigo());
-
-            // FASE 4: Ejecutar las sentencias SQL
-            int filasPersona = ps1.executeUpdate();
-            int filasAlumno = ps2.executeUpdate();
-
-            if ((filasPersona > 0) && (filasAlumno > 0)) {
-                exito = true;
-                System.out.println("Alumno actualizado: " + alumno.toString());
-            } else {
-                System.out.println("No se encontró alumno con código " + alumno.getCodigo());
-            }
-        } catch (SQLException e) {
-            System.err.println("Error al actualizar alumno: " + e.getMessage());
-            e.printStackTrace();
-        }
-        return exito;
-    }
-
-```
-Este método debe hacerce con transacción, en dicho método habría que hacer:
-
-FASE                      | Descripción y Notas Clave                                                                                                                                                           |
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Transacción**           | Se usa `con.setAutoCommit(false)` para garantizar que ambos UPDATE se ejecuten correctamente o ninguno.                                                                             |
 | **FASE 2: SQL**           | Se definen dos UPDATE: `sql1` para actualizar el nombre en `personas`, y `sql2` para actualizar el teléfono en `alumnos`. Ambos usan el `codigo` como condición (WHERE).            |
 | **FASE 3 & 4: Ejecución** | Se preparan y ejecutan ambos PreparedStatement (ps1 y ps2).                                                                                                                         |
-| **Confirmación**          | Si `filasPersona > 0`  y `filasAlumno > 0` (lo que indica que se encontró el registro), se llama a `con.commit()`. Si el alumno existe, ambos updates deberían ser exitosos, garantizando la atomicidad. |
-| **Error/Reversión**       | Si no se encuentra la persona (`filasPersona == 0`) o si ocurre una excepción, se llama a `con.rollback()`.                                                                         |
-| **Finalización**          | Los recursos se cierran y se restablece `con.setAutoCommit(true)`.                                                                                                                  |
-
+| **Confirmación**          | Si `filasPersona > 0` y `filasAlumno > 0` (lo que indica que se encontró el registro), se llama a `con.commit()`.                                                                    |
+| **Error/Reversión**       | Si no se encuentra la persona o si ocurre una excepción, se llama a `con.rollback()`.                                                                                               |
+| **Finalización**          | Los recursos se cierran automáticamente (try-with-resources).                                                                                                                       |
 
 ###  Código: Actualizar Alumno con transacción
 
 ```java
- // ============== ACTUALIZAR ALUMNO con transacción ==============
-    public boolean actualizarAlumno(AlumnoVO alumno) {
+// ============== ACTUALIZAR ALUMNO (CON TRANSACCIÓN) ==============
+public boolean actualizarAlumno(AlumnoVO alumno) {
+    boolean exito = false;
 
-        boolean exito = false;
+    String sql1 = "UPDATE personas SET nombre = ? WHERE codigo = ?";
+    String sql2 = "UPDATE alumnos SET telefono = ? WHERE codigo = ?";
 
-        // FASE 2: Definir las sentencias SQL
-        String sql1 = "UPDATE personas SET nombre = ? WHERE codigo = ?";
-        String sql2 = "UPDATE alumnos SET telefono = ? WHERE codigo = ?";
+    try (Connection con = Conexion.obtener();
+         PreparedStatement ps1 = con.prepareStatement(sql1);
+         PreparedStatement ps2 = con.prepareStatement(sql2)) {
 
-        try (Connection con = Conexion.obtener();
-             PreparedStatement ps1 = con.prepareStatement(sql1);
-             PreparedStatement ps2 = con.prepareStatement(sql2)) {
+        con.setAutoCommit(false);
 
-            // Desactivar autocommit para manejar transacción
-            con.setAutoCommit(false);
+        ps1.setString(1, alumno.getNombre());
+        ps1.setInt(2, alumno.getCodigo());
 
-            // FASE 3: Asignar parámetros
-            ps1.setString(1, alumno.getNombre());
-            ps1.setInt(2, alumno.getCodigo());
+        ps2.setString(1, alumno.getTelefono());
+        ps2.setInt(2, alumno.getCodigo());
 
-            ps2.setString(1, alumno.getTelefono());
-            ps2.setInt(2, alumno.getCodigo());
+        int filasPersona = ps1.executeUpdate();
+        int filasAlumno = ps2.executeUpdate();
 
-            // FASE 4: Ejecutar las sentencias SQL
-            int filasPersona = ps1.executeUpdate();
-            int filasAlumno = ps2.executeUpdate();
-
-            // Confirmar transacción si ambas filas fueron afectadas
-            if (filasPersona > 0 && filasAlumno > 0) {
-                con.commit();
-                exito = true;
-                System.out.println("Alumno actualizado: " + alumno.toString());
-            } else {
-                con.rollback();
-                System.out.println("No se encontró alumno con código " + alumno.getCodigo());
-            }
-            // Si hay excepción antes del commit, la conexión se cierra sin commit → rollback automático
-        } catch (SQLException e) {
-            System.err.println("Error al actualizar alumno: " + e.getMessage());
-            e.printStackTrace();
+        if (filasPersona > 0 && filasAlumno > 0) {
+            con.commit();
+            exito = true;
+            System.out.println("Alumno actualizado: " + alumno);
+        } else {
+            con.rollback();
+            System.out.println("No se encontró alumno con código " + alumno.getCodigo());
         }
-        return exito;
+    } catch (SQLException e) {
+        System.err.println("Error al actualizar alumno: " + e.getMessage());
+        e.printStackTrace();
     }
+    return exito;
+}
 ```
 ---
 ## 4.Eliminar Alumno 🗑️<h2 id="eliminar-alumno"></h2>
