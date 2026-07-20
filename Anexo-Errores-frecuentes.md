@@ -106,7 +106,7 @@ req.setCharacterEncoding("UTF-8");
 Al presionar F5 después de guardar, el navegador pregunta si reenviar el formulario.
 
 ### Causa
-Falta el patrón PRG. Ver: [Patrón PRG](Patrón-PRG)
+Falta el patrón PRG. Ver: [Patrón PRG](Anexo-Patron-PRG)
 
 ```java
 // ❌ Responde con forward después de insertar → el POST queda en el historial
