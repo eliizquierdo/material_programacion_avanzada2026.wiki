@@ -34,15 +34,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 - Ejecutarlo e instalar normalmente (dejar tildada la opción de agregar al PATH si la ofrece el instalador).
 ---
  
-## 📁 Paso 3: Descargar el proyecto demo
- 
-- Descargar el archivo **`demo17.zip`** desde el repositorio:  
-  👉 [demo17.zip](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/demo/demo17.zip)
-- Descomprimirlo en la carpeta que se prefiera (por ejemplo, en **Documentos**).
-- Abrir la carpeta descomprimida con **VS Code** (`Archivo > Abrir carpeta...`).
----
- 
-## 🧹 Paso 4: Configurar variables de entorno de Java y Maven
+## 🧹 Paso 3: Configurar variables de entorno de Java y Maven
  
 1. Ir a **Inicio > Variables de entorno** o clic derecho sobre **Mi Equipo > Propiedades**.  
 <p align="center">
@@ -87,6 +79,14 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 </p>
 > 💡Reiniciar la maquina si no se reconocen las versiones de java y maven
  
+---
+ 
+## 📁 Paso 4: Descargar el proyecto demo
+ 
+- Descargar el archivo **`demo17.zip`** desde el repositorio:  
+  👉 [demo17.zip](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/demo/demo17.zip)
+- Descomprimirlo en la carpeta que se prefiera (por ejemplo, en **Documentos**).
+- Abrir la carpeta descomprimida con **VS Code** (`Archivo > Abrir carpeta...`).
 ---
  
 ## 🧹 Paso 5: Probamos ejecutar el proyecto DEMO
