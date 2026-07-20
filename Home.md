@@ -23,7 +23,6 @@
   - [HTTP Sessions](HTTP-Sessions)
  
 **Tema 2: Modelo Vista Controlador (MVC)**
- - [Patrón PRG (Post/Redirect/Get)](Patron-PRG)
  - [¿Qué es el MVC?](Que-es-el-MVC)
  - [Ejemplo de proyecto básico con MVC (MINI-CRUD)](Ejemplo-de-proyecto-basico-con-MVC)
 
