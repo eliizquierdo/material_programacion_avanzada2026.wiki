@@ -49,6 +49,6 @@
 
 - [Instalación en UBUNTU](Anexo-Instalacion-Ubuntu)
 - [Resumen completo de Servlet](Anexo-Resumen-completo-Servlets)
-- [Patrón PRG (Anexo)](Anexo-Patron-PRG)
+- [Patrón PRG](Anexo-Patron-PRG)
 - [Transacciones](Anexo-Transacciones)
 - [Errores frecuentes](Anexo-Errores-frecuentes)
