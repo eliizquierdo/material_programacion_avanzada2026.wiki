@@ -125,4 +125,4 @@ Continuamos por la página de inicio [VISTA-index](Vista-index)
 
 ---
 
-← [Patrón PRG](Patron-PRG) · [🏠 Inicio](Home) · [VISTA: index →](Vista-index)
+← [¿Qué es el MVC?](Que-es-el-MVC) · [🏠 Inicio](Home) · [VISTA: index →](Vista-index)
