@@ -37,22 +37,22 @@ El primer paso es modelar la herencia en la base de datos con una relación uno 
 
 ```sql
 /********************************/
-DROP DATABASE alumnos; -- Opcional, para empezar de cero
-CREATE DATABASE alumnos;
+DROP DATABASE institutoWeb; -- Opcional, para empezar de cero
+CREATE DATABASE institutoWeb;
 
-USE alumnos;
+USE institutoWeb;
 
 /********************************/
 -- Crear tabla personas
 CREATE TABLE personas (
-    codigo INT AUTO_INCREMENT PRIMARY KEY,
-    nombre VARCHAR(50) NOT NULL
+    codigo INT PRIMARY KEY,
+    nombre VARCHAR(30) NOT NULL
 );
 
 -- Crear tabla alumnos con FK a persona
 CREATE TABLE alumnos (
     codigo INT PRIMARY KEY, -- Es la PK y también la FK
-    telefono VARCHAR(20),
+    telefono VARCHAR(10),
     FOREIGN KEY (codigo) REFERENCES personas (codigo) ON DELETE CASCADE
 );
 ```
