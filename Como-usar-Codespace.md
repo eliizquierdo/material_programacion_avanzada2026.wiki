@@ -90,7 +90,7 @@ run
 
 Editar código en el Codespace **no** actualiza automáticamente la página de GitHub, ni al revés. Son dos copias separadas hasta que las sincronices a mano:
 
-- **Codespace → GitHub:** si modificás algo en el Codespace y querés que quede guardado en el repositorio, hay que hacer en la terminal:
+- **Codespace → GitHub:** si modificas algo en el Codespace y quieres que quede guardado en el repositorio, hay que hacer en la terminal:
 ```bash
   git add .
   git commit -m "describe brevemente el cambio"
@@ -102,7 +102,7 @@ Editar código en el Codespace **no** actualiza automáticamente la página de G
 ```
 **Sobre quién puede modificar tus archivos:**
 
-Cualquiera puede abrir un Codespace desde el link de la wiki y probar el proyecto. Pero si esa persona no es colaboradora de tu repositorio, sus cambios nunca llegan al tuyo: GitHub los redirige automáticamente a una copia (fork) propia de esa persona. Tu código queda protegido, a menos que vos la agregues explícitamente como colaboradora en Settings → Collaborators.
+Cualquiera puede abrir un Codespace desde el link de la wiki y probar el proyecto. Pero si esa persona no es colaboradora de tu repositorio, sus cambios nunca llegan al tuyo: GitHub los redirige automáticamente a una copia (fork) propia de esa persona. Tu código queda protegido, a menos que la agregues explícitamente como colaboradora en Settings → Collaborators.
 
 ---
 
@@ -111,7 +111,7 @@ Cualquiera puede abrir un Codespace desde el link de la wiki y probar el proyect
 Los Codespaces se guardan automáticamente. Si cerraste el navegador y quieres volver:
 
 1. Ve a [github.com/codespaces](https://github.com/codespaces)
-2. Hacé clic en el Codespace que creaste antes
+2. Haz clic en el Codespace que creaste antes
 
 Al abrirse, solo necesitas correr:
 
