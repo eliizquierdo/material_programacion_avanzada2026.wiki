@@ -70,7 +70,7 @@ El JSP combina HTML estático con datos dinámicos de Java.
 |---|---|---|
 | ¿Para qué? | Pedir datos (listar, buscar) | Enviar datos (crear, editar) |
 | ¿Los datos van en? | La URL (`?nombre=Ana`) | El cuerpo del request (no se ve) |
-| ¿Se puede repetir? | Sí, sin problema | Con cuidado (ver Patrón PRG) |
+| ¿Se puede repetir? | Sí, sin problema | Con cuidado (ver [Patrón PRG](Anexo-Patron-PRG)) |
 | Método en el Servlet | `doGet()` | `doPost()` |
 
 ---
