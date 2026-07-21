@@ -172,7 +172,22 @@ mvn cargo:run
 Si aparece esta ventana es porque todo salió ok.
 🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 10.
 
+---
+🐬 Paso 6: Instalamos MySQL Server
 
+Antes de instalar, verificamos si ya lo tenemos desde la terminal:
+mysql --version
+
+Si no reconoce el comando, no está instalado. Para instalarlo:
+
+Vamos al sitio oficial: https://dev.mysql.com/downloads/mysql/
+Elegimos la versión 8.4 LTS (evitar las de "Innovation" 9.x)
+Seleccionamos el instalador MSI para Windows (64-bit)
+Si pide iniciar sesión en Oracle, hacemos clic en "No thanks, just start my download"
+Ejecutamos el instalador, elegimos Server only (o Custom si también queremos Workbench)
+Configuramos el puerto (3306 por defecto) y anotamos la contraseña de root
+
+⚠️ Si al conectar desde MySQL Workbench aparece una advertencia de "Connection Warning" mencionando una versión 9.x, no es un error — solo indica que la versión instalada no es la LTS recomendada. Se puede continuar igual, o reinstalar la 8.4 LTS para evitar el aviso.
 
 
 ---
