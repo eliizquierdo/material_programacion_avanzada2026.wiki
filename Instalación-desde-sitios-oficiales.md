@@ -173,7 +173,8 @@ Si aparece esta ventana es porque todo salió ok.
 🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 10.
 
 ---
-🐬 Paso 6: Instalamos MySQL Server
+
+## 🐬 Paso 6: Instalamos MySQL Server
 
 Antes de instalar, verificamos si ya lo tenemos desde la terminal:
 mysql --version
