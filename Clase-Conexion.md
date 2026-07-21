@@ -8,7 +8,7 @@ Sin una clase `Conexion`, cada vez que un DAO necesita acceder a la base de dato
 
 ```java
 // ❌ Código repetitivo en CADA método del DAO
-String url = "jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC";
+String url = "jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
 Connection con = DriverManager.getConnection(url, "root", "admin123");
 // ... usar la conexión
 con.close();
@@ -52,7 +52,7 @@ Ubicación: `src/main/resources/db.properties`
 
 ```properties
 # Configuración de la base de datos
-db.url=jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
+db.url=jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
 db.username=java_dev
 db.password=java2026
 ```
@@ -60,10 +60,12 @@ db.password=java2026
 ### Anatomía de la URL JDBC
 
 ```
-jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
-└────┬───┘   └──────┬─────┘ └─────┬────┘ └──────────────┬──────────────┘
- Protocolo      Servidor    Base de datos     Parámetros opcionales
-                y puerto                                                                                
+jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+└────┬───┘   └──────┬─────┘ └─────┬────┘ └─────────────────────────────┬────────────────────────────┘
+     Protocolo
+                    Servidor y puerto
+                                  Base de datos
+                                                                       Parámetros opcionales
 ```
 
 
@@ -73,6 +75,7 @@ jdbc:mysql://localhost:3306/institutoWeb?useSSL=false&serverTimezone=UTC
 | `localhost:3306` | Servidor local, puerto 3306 (el de MySQL por defecto) |
 | `/institutoWeb` | Nombre de la base de datos |
 | `useSSL=false` | Desactiva SSL en entornos de desarrollo |
+| `allowPublicKeyRetrieval=true` | Necesario en MySQL 8.x: sin esto, la conexión falla con "Public Key Retrieval is not allowed" al usar el método de autenticación por defecto |
 | `serverTimezone=UTC` | Necesario en MySQL 8.x para evitar errores de zona horaria |
 
 ---
