@@ -12,7 +12,7 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
  
 ---
  
-> 💡 **VS Code y el Extension Pack for Java** deben estar instalados antes de seguir. Si todavía no los tienes, y no sabes como instalarlos, revisa [Primeros pasos en VS Code](Arrancando-con-vsCode).
+> 💡 **VS Code y el Extension Pack for Java** deben estar instalados antes de seguir. Si todavía no los tienes y/o no sabes como instalarlos, revisa [Primeros pasos en VS Code](Arrancando-con-vsCode).
  
 ---
  
