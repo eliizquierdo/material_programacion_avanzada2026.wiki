@@ -5,7 +5,7 @@
 <blockquote>
 <p>⚠️ Válido únicamente para <strong>Windows 10 y 11</strong>. Requiere ejecutarse como Administrador.</p>
 </blockquote>
-<p>📄 <strong>Script:</strong> <a href="https://claude.ai/blob/main/recursos-instalacion/instalar-entorno-java-web.ps1"><code>instalar-entorno-java-web.ps1</code></a></p>
+<p>📄 <strong>Script:</strong> <a href="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/recursos-instalacion/instalar-entorno-java-web.ps1"><code>instalar-entorno-java-web.ps1</code></a></p>
 <p>📦 <strong>Carpeta de recursos (pesada, no está en el repo):</strong> <a href="https://drive.google.com/drive/folders/1WFZ1Qs6bAy9l4hPyyYQ0quy2gCn8w92L?usp=sharing">Descargar desde Google Drive</a></p>
 <hr>
 <h2>1. Preparar la carpeta <code>recursos-instalacion</code></h2>
