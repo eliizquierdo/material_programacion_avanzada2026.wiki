@@ -73,7 +73,7 @@ demo17 | Ya está en este repo: proyectos-teoricos/demo/demo17.zip
 
 <p>Los archivos descargados a veces llegan sin extensión o como <code>.gz</code> — hay que renombrarlos a <code>.vsix</code> antes de ponerlos en la carpeta <code>extensions/</code>.</p>
 <hr>
-<p>← <a href="https://claude.ai/chat/Preparaci%C3%B3n-del-entorno-Java-Web">Preparación del entorno Java Web</a> · <a href="https://claude.ai/chat/Home">🏠 Inicio</a></p></body></html><!--EndFragment-->
-← [Preparación del entorno](Preparaci%C3%B3n-del-entorno-Java-Web) · [🏠 Inicio](Home) · 
+
+← [Preparación del entorno](Preparación-del-entorno-Java-Web) · [🏠 Inicio](Home) · 
 </body>
 </html>
