@@ -76,4 +76,3 @@ demo17 | Ya está en este repo: proyectos-teoricos/demo/demo17.zip
 <p>← <a href="https://claude.ai/chat/Preparaci%C3%B3n-del-entorno-Java-Web">Preparación del entorno Java Web</a> · <a href="https://claude.ai/chat/Home">🏠 Inicio</a></p></body></html><!--EndFragment-->
 </body>
 </html>
----
