@@ -3,6 +3,7 @@
 - [Introducción a VS Code](Introducción-a-VSCode)
 - [Primeros pasos en VS Code](Arrancando-con-vsCode)
 - [Preparación del entorno Java Web](Preparación-del-entorno-Java-Web)
+- [Instalación Automática con Script](Instalacion-Automatica-Script)
 - [☁️ Cómo usar GitHub Codespace](Como-usar-Codespace)
 
 ### PARTE 2 · Java Web
