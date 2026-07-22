@@ -75,16 +75,7 @@ demo17 | Ya está en este repo: proyectos-teoricos/demo/demo17.zip
 <hr>
 <p>← <a href="https://claude.ai/chat/Preparaci%C3%B3n-del-entorno-Java-Web">Preparación del entorno Java Web</a> · <a href="https://claude.ai/chat/Home">🏠 Inicio</a></p></body></html><!--EndFragment-->
 </body>
-</html># Instalación Automática con Script
-
-Guía paso a paso para dejar el entorno Java Web (JDK 17 + Maven + Tomcat + VS Code) listo en una máquina Windows 10/11 usando el script `instalar-entorno-java-web.ps1`, en vez de seguir los pasos manuales de [[Preparación del entorno Java Web](https://claude.ai/chat/Preparaci%C3%B3n-del-entorno-Java-Web)](Preparaci%C3%B3n-del-entorno-Java-Web).
-
-> ⚠️ Válido únicamente para **Windows 10 y 11**. Requiere ejecutarse como Administrador.
-
-📄 **Script:** [`[instalar-entorno-java-web.ps1](https://claude.ai/blob/main/recursos-instalacion/instalar-entorno-java-web.ps1)`](../blob/main/recursos-instalacion/instalar-entorno-java-web.ps1)
-
-📦 **Carpeta de recursos (pesada, no está en el repo):** [[Descargar desde Google Drive](https://claude.ai/chat/PONER_LINK_DE_DRIVE_ACA)](PONER_LINK_DE_DRIVE_ACA)
-
+</html>
 ---
 
 ← [[Preparación del entorno Java Web](https://claude.ai/chat/Preparaci%C3%B3n-del-entorno-Java-Web)](Preparaci%C3%B3n-del-entorno-Java-Web) · [[🏠 Inicio](https://claude.ai/chat/Home)](Home)
