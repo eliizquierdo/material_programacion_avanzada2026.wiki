@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Instalación Automática con Script</h1>
-<p>Guía paso a paso para dejar el entorno Java Web (JDK 17 + Maven + Tomcat + VS Code) listo en una máquina Windows 10/11 usando el script <code>instalar-entorno-java-web.ps1</code>, en vez de seguir los pasos manuales de <a href="https://claude.ai/chat/Preparaci%C3%B3n-del-entorno-Java-Web">Preparación del entorno Java Web</a>.</p>
+<p>Guía paso a paso para dejar el entorno Java Web (JDK 17 + Maven + Tomcat + VS Code) listo en una máquina Windows 10/11 usando el script <code>instalar-entorno-java-web.ps1</code>, en vez de seguir los pasos manuales de <a href="https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Preparaci%C3%B3n-del-entorno-Java-Web">Preparación del entorno Java Web</a>.</p>
 <blockquote>
 <p>⚠️ Válido únicamente para <strong>Windows 10 y 11</strong>. Requiere ejecutarse como Administrador.</p>
 </blockquote>
