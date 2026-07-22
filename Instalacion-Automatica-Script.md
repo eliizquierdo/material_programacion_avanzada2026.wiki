@@ -9,7 +9,7 @@
 <p>📦 <strong>Carpeta de recursos (pesada, no está en el repo):</strong> <a href="https://drive.google.com/drive/folders/1WFZ1Qs6bAy9l4hPyyYQ0quy2gCn8w92L?usp=sharing">Descargar desde Google Drive</a></p>
 <hr>
 <h2>1. Preparar la carpeta <code>recursos-instalacion</code></h2>
-<p>Copiar al <strong>Escritorio</strong> la carpeta <code>apache-maven-3.9.10\</code> y verificar que dentro de esa carpeta (USB o red) estén:</p>
+<p>Copiar al <strong>Escritorio</strong> la carpeta <code>recursos-instalacion</code> y verificar que dentro de esa carpeta (USB o red) estén:</p>
 <ul>
 <li><code>apache-maven-3.9.10\</code></li>
 <li><code>apache-tomcat-10.1.x\</code></li>
