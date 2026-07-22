@@ -8,8 +8,7 @@ En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las h
 En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aquí:  
 👉 [Anexo](Instalación-desde-sitios-oficiales)
  
-📂 **Carpeta recursos-instalacion disponible en GitHub:**  
-👉 [Acceder a recursos-instalacion](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/recursos-instalacion)
+<p>📦 <strong>Carpeta de recursos (pesada, no está en el repo):</strong> <a href="https://drive.google.com/drive/folders/1WFZ1Qs6bAy9l4hPyyYQ0quy2gCn8w92L?usp=sharing">Descargar desde Google Drive</a></p>
  
 ---
  
