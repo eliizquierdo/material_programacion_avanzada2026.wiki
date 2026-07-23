@@ -142,4 +142,4 @@ Si aparece esta ventana es porque todo salió ok.
  
 ---
  
-← [Primeros pasos en VS Code](Arrancando-con-vsCode) · [🏠 Inicio](Home) · [☁️ Cómo usar Codespace →](Como-usar-Codespace)
+← [Primeros pasos en VS Code](Arrancando-con-vsCode) · [🏠 Inicio](Home) · [Instalacion-Automatica-Script →](Instalacion Automatica Script)
