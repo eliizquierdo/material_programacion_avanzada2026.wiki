@@ -12,7 +12,14 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
  
 ---
  
-> 💡 **VS Code y el Extension Pack for Java** deben estar instalados antes de seguir. Si todavía no los tienes y/o no sabes como instalarlos, revisa [Primeros pasos en VS Code](Arrancando-con-vsCode).
+> 💡 **VS Code** debe estar instalado antes de seguir, con estas extensiones:
+> - `Language Support for Java` (de Red Hat)
+> - `Debugger for Java`
+> - `JSP Language Support`
+> - `Database Client JDBC`
+> - `MySQL`
+>
+> Si todavía no tenés VS Code, revisa [Primeros pasos en VS Code](Arrancando-con-vsCode).
  
 ---
  
