@@ -3,7 +3,7 @@
 Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 10.
 
 > 🤖 **¿Preferís automatizarlo?** Hay un script que hace todos estos pasos por vos.
-> 👉 [Instalación Automática con Script](Instalacion-Automatica-Script) 
+> 👉 [Instalación Automática en Ubuntu con Script](Instalacion-Automatica-Ubuntu-Script) 
 
 ---
 
