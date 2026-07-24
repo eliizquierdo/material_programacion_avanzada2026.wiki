@@ -2,9 +2,9 @@
 
 Guía paso a paso para dejar el entorno Java Web (JDK 17 + Maven + Tomcat + VS Code) listo en una máquina **Ubuntu** usando el script `instalar-entorno-java-web-ubuntu.sh`, en vez de instalar todo a mano. Es el equivalente para Ubuntu de [Instalación Automática con Script](Instalacion-Automatica-Script) (Windows).
 
-📄 **Script:** [`instalar-entorno-java-web-ubuntu.sh`](../blob/main/recursos-instalacion-ubuntu/instalar-entorno-java-web-ubuntu.sh)
+📄 **Script:** [`instalar-entorno-java-web-ubuntu.sh`](https://drive.google.com/file/d/1gPr2A8I3pKrr7YgEuULYHj3YGxPaJztf/view?usp=drive_link)
 
-📦 **Carpeta de recursos (pesada, no está en el repo):** [Descargar desde Google Drive](PONER_LINK_DE_DRIVE_ACA)
+📦 **Carpeta de recursos (pesada, no está en el repo):** [Descargar desde Google Drive](https://drive.google.com/drive/folders/1_KowRoQBbpR0bPqQt3l7EtpsBgWSM30o?usp=drive_link)
 
 ---
 
@@ -17,7 +17,7 @@ Armar esa carpeta (en el USB o la red) con todo junto, incluyendo el script:
 - El `.tar.gz` del JDK 17 (Eclipse Temurin, Linux x64)
 - `code_*.deb` (instalador oficial de VS Code para Debian/Ubuntu)
 - La carpeta `extensions/` con los `.vsix` (los mismos que en Windows)
-- La carpeta `demo17/` ya descomprimida (no un `.zip`)
+- La carpeta `demo17/` ya descomprimida
 - `instalar-entorno-java-web-ubuntu.sh` (el script va **dentro** de esta misma carpeta)
 
 Fuentes oficiales y links de extensiones para actualizar esta carpeta: ver la sección **Fuentes oficiales** más abajo.
