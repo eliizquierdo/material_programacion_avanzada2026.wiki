@@ -193,4 +193,4 @@ Por eso la comunidad Java adoptó **Expression Language (EL)** y **JSTL**, que l
  
 ---
  
-← [Ciclo de una petición web](Ciclo-de-una-peticion-web) · [🏠 Inicio](Home) · [¿Qué es un archivo JSP? (EL/JSTL) →](Archivos-JSP)
+← [Ciclo de una petición web](Ciclo-de-una-peticion-web) · [🏠 Inicio](Home) · [JSP con Scriptlets →](JSP-con-Scriptlets)
