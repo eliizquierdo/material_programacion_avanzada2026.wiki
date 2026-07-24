@@ -76,29 +76,28 @@ Una vez instalada, volvemos al **Explorador** (`Ctrl + Shift + E`) y veremos que
  
 ![Selección del tipo de proyecto Java](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/6.png?raw=true)
  
----
-
 > 💡 **¿Poco espacio en disco?** En realidad no es imprescindible instalar el pack completo — lo único que se usa de verdad en este curso es **Language Support for Java** (de Red Hat) y **Debugger for Java**. Si te falta espacio o la conexión es lenta, podés buscar e instalar solo esas dos extensiones sueltas en vez del Java Extension Pack, con el mismo resultado.
-
-> 💡 **Si la conexión es muy lenta y no descarga, se puede instalar manualmente siguiendo estos pasos:**
- Instalar una extensión de VS Code desde un archivo .vsix
- Opción A — Desde la interfaz de VS Code
- 1. Abrir la pestaña Extensiones: `Ctrl+Shift+X`
- 2. Hacer clic en los `...` (menú de tres puntos, arriba a la derecha del panel)
- 3. Elegir Install from VSIX...
- 4. Seleccionar el archivo `.vsix` que se descargó (de aquí: Language Support for Java `https://marketplace.visualstudio.com/_apis/public/gallery/publishers/redhat/vsextensions/java/1.55.2026060409/vspackage?targetPlatform=win32-x64` y   
- Debugger for Java `https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-debug/latest/vspackage`)
  
-Opción B — Desde línea de comandos
+> 💡 Si la conexión es muy lenta y no descarga, se puede instalar manualmente siguiendo estos pasos:
  
-   ```
-   code --install-extension ruta/al/archivo.vsix
-   ```
+# Instalar una extensión de VS Code desde un archivo .vsix
  
-   Reemplaza `ruta/al/archivo.vsix` por la ubicación real del archivo descargado (los mismos dos links de arriba: Language Support for Java y Debugger for Java).
+## Opción A — Desde la interfaz de VS Code
+ 
+1. Abrir la pestaña Extensiones: `Ctrl+Shift+X`
+2. Hacer clic en los `...` (menú de tres puntos, arriba a la derecha del panel)
+3. Elegir Install from VSIX...
+4. Seleccionar el archivo `.vsix` que se descargó (de aquí: Language Support for Java `https://marketplace.visualstudio.com/_apis/public/gallery/publishers/redhat/vsextensions/java/1.55.2026060409/vspackage?targetPlatform=win32-x64` y Debugger for Java `https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-debug/latest/vspackage`)
+## Opción B — Desde línea de comandos
+ 
+```
+code --install-extension ruta/al/archivo.vsix
+```
+ 
+Reemplaza `ruta/al/archivo.vsix` por la ubicación real del archivo descargado (los mismos dos links de arriba: Language Support for Java y Debugger for Java).
  
 > Nota: si tu máquina es Ubuntu/Linux en vez de Windows, el link de Language Support for Java cambia el final a `?targetPlatform=linux-x64` en vez de `win32-x64`.
- 
+
 ### Paso 6 — Crear un nuevo proyecto Java
  
 Al presionar el botón **"Create Java Project"** aparecerá una ventana donde podremos escoger el tipo de proyecto a crear. Seleccionamos **"No build tools"** para crear un proyecto básico sin gestor de construcción y luego `Enter`.
