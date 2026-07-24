@@ -19,6 +19,7 @@
   - [Ciclo de una petición web](Ciclo-de-una-peticion-web)
   - [JSP con Scriptlets](JSP-con-Scriptlets)
   - [¿Qué es un archivo JSP?](Archivos-JSP)
+ - [Comparativa JSP Scriptlets vs EL JSTL](Comparativa-JSP-Scriptlets-vs-EL-JSTL)
   - [¿Qué es un Servlet?](Servlet)
   - [Mi primer formulario con Servlet](Primer-formulario-con-Servlet)
   - [HTTP Sessions](HTTP-Sessions)
