@@ -1,4 +1,4 @@
-mparativa jsp scriptlets vs el jstl · MD
+ scriptlets vs el jstl · MD
 ## Comparativa: Scriptlets vs Expression Language + JSTL
  
 Esta página compara las dos formas de escribir JSP: la forma **tradicional con scriptlets** y la forma **moderna con EL y JSTL**. El objetivo es entender qué cambia, y por qué el enfoque actual es preferido.
@@ -24,9 +24,8 @@ Esta página compara las dos formas de escribir JSP: la forma **tradicional con 
  
 | | Scriptlet | EL |
 | :--- | :--- | :--- |
-| **Código** | `<%= persona.getNombre() %>` | `${persona.nombre}` |
-| **Qué hace** | Llama al getter explícitamente | Usa convención JavaBeans automáticamente |
-| **Si el objeto es null** | `NullPointerException` | No muestra nada (sin error) |
+| **Código** | `<%= request.getAttribute("nombre") %>` | `${nombre}` |
+| **Si el atributo es null** | `NullPointerException` (o muestra `null`) | No muestra nada (sin error) |
  
 ---
  
@@ -44,52 +43,36 @@ Esta página compara las dos formas de escribir JSP: la forma **tradicional con 
 **Con scriptlets:**
 ```jsp
 <%
-List<PersonaVO> lista = (List<PersonaVO>) request.getAttribute("personas");
+List<String> lista = (List<String>) request.getAttribute("nombres");
 if (lista != null && !lista.isEmpty()) {
-    for (PersonaVO p : lista) {
+    for (String nombre : lista) {
 %>
     <tr>
-        <td><%= p.getCodigo() %></td>
-        <td><%= p.getNombre() %></td>
+        <td><%= nombre %></td>
     </tr>
 <%
     }
 } else {
 %>
-    <tr><td colspan="2">No hay datos</td></tr>
+    <tr><td>No hay datos</td></tr>
 <% } %>
 ```
  
 **Con EL + JSTL:**
 ```jsp
-<c:if test="${not empty requestScope.personas}">
-    <c:forEach var="p" items="${requestScope.personas}">
+<c:if test="${not empty nombres}">
+    <c:forEach var="nombre" items="${nombres}">
         <tr>
-            <td>${p.codigo}</td>
-            <td>${p.nombre}</td>
+            <td>${nombre}</td>
         </tr>
     </c:forEach>
 </c:if>
-<c:if test="${empty requestScope.personas}">
-    <tr><td colspan="2">No hay datos</td></tr>
+<c:if test="${empty nombres}">
+    <tr><td>No hay datos</td></tr>
 </c:if>
 ```
  
-**Diferencia clave:** en la versión con EL/JSTL no hay ni una línea de Java. La lógica de iteración y condición está en etiquetas que el diseñador de la vista puede leer sin conocer Java.
- 
----
- 
-### Formulario con campo precargado
- 
-**Con scriptlets:**
-```jsp
-<input type="text" name="nombre" value="<%= persona.getNombre() %>" />
-```
- 
-**Con EL:**
-```jsp
-<input type="text" name="nombre" value="${persona.nombre}" />
-```
+**Diferencia clave:** en la versión con EL/JSTL no hay ni una línea de Java. La lógica de iteración y condición está en etiquetas que se pueden leer sin conocer Java.
  
 ---
  
@@ -97,16 +80,30 @@ if (lista != null && !lista.isEmpty()) {
  
 **Con scriptlets:**
 ```jsp
-<% if (persona != null) { %>
-    <p>Nombre: <%= persona.getNombre() %></p>
+<% if (request.getAttribute("mensaje") != null) { %>
+    <p><%= request.getAttribute("mensaje") %></p>
 <% } %>
 ```
  
 **Con JSTL:**
 ```jsp
-<c:if test="${not empty persona}">
-    <p>Nombre: ${persona.nombre}</p>
+<c:if test="${not empty mensaje}">
+    <p>${mensaje}</p>
 </c:if>
+```
+ 
+---
+ 
+### Campo de formulario precargado
+ 
+**Con scriptlets:**
+```jsp
+<input type="text" name="nombre" value="<%= request.getAttribute("nombre") %>" />
+```
+ 
+**Con EL:**
+```jsp
+<input type="text" name="nombre" value="${nombre}" />
 ```
  
 ---
@@ -124,6 +121,8 @@ Los dos enfoques **producen el mismo HTML final** en el navegador. La diferencia
 ## ¿Qué encontrar en código existente?
  
 En proyectos antiguos, en tutoriales de internet y en ejemplos de libros anteriores al año 2010 es habitual encontrar scriptlets. También aparecen en documentación no actualizada de algunos frameworks. Si se trabaja con ese código, lo recomendable es **reescribirlo con EL/JSTL** antes que mantenerlo con scriptlets.
+ 
+> 💡 Cuando lleguen al proyecto del curso, van a ver estos mismos patrones aplicados con los objetos del modelo (VO y DAO). La lógica es idéntica — solo cambia el nombre de los atributos y los tipos de datos.
  
 ---
  
