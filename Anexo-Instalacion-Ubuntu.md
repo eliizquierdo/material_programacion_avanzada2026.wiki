@@ -2,7 +2,8 @@
 
 Esta guía te ayudará a configurar un entorno de desarrollo completo para Java Web en Ubuntu, usando Visual Studio Code, Maven y Apache Tomcat 10.
 
-> ⚠️ **Nota:** Esta guía fue actualizada a JDK 17 y Tomcat 10, pero no pudo verificarse paso a paso en un entorno Ubuntu real. Si encuentras algún error o comando que no funcione, avisa para corregirlo.
+> 🤖 **¿Preferís automatizarlo?** Hay un script que hace todos estos pasos por vos.
+> 👉 [Instalación Automática con Script](Instalacion-Automatica-Script) 
 
 ---
 
@@ -36,7 +37,6 @@ Desde la barra lateral izquierda de VSCode, hacemos clic en el ícono de **Exten
 Buscamos e instalamos:
 * `Extension Pack for Java`
 * `JSP Language Support` *(opcional, mejora el resaltado de sintaxis y autocompletado en los .jsp)*
-* `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
 * `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
 
 > 💡 Para instalar una extensión, se busca en el marketplace y una vez encontrada se presiona Install.
