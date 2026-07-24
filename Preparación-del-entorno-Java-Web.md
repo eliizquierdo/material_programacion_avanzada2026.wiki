@@ -4,7 +4,7 @@ En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las h
 > 👉 [Instalación Automática con Script](Instalacion-Automatica-Script) 
 
 # 🚀 Pasos para instalar desde Recursos
-> ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows 11**.  
+> ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows10 y  11**.  
 En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aquí:  
 👉 [Anexo](Instalación-desde-sitios-oficiales)
  
