@@ -31,16 +31,18 @@ sudo apt install code
 ```
 
 ### 1.2 Instalamos extensiones necesarias
-
+ 
 Desde la barra lateral izquierda de VSCode, hacemos clic en el ícono de **Extensiones**.
-
-Buscamos e instalamos:
-* `Extension Pack for Java`
-* `JSP Language Support` *(opcional, mejora el resaltado de sintaxis y autocompletado en los .jsp)*
-* `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
-
+ 
+Buscamos e instalamos, una por una:
+ 
+- `Language Support for Java` (de Red Hat) — motor de Java: autocompletado, detección de errores, etc.
+- `Debugger for Java` — para poder correr/debuggear las clases Java
+- `JSP Language Support` — sintaxis y autocompletado en los `.jsp`
+- `Database Client JDBC` — para trabajar con bases de datos
+- `MySQL` — para trabajar con bases de datos
 > 💡 Para instalar una extensión, se busca en el marketplace y una vez encontrada se presiona Install.
-
+ 
 ---
 
 ## ✅ Paso 2: Instalamos el JDK 17
