@@ -28,7 +28,6 @@ Esto permitía escribir cualquier instrucción Java dentro del HTML de la vista.
 ```jsp
 <%@ page contentType="text/html; charset=UTF-8" %>
 <%@ page import="java.util.List" %>
-<%@ page import="modelo.vo.PersonaVO" %>
 ```
  
 **¿Para qué sirven?**
@@ -44,7 +43,7 @@ Esto permitía escribir cualquier instrucción Java dentro del HTML de la vista.
 ```jsp
 <%
 String baseURL = request.getContextPath();
-List<PersonaVO> listaPersonas = (List<PersonaVO>) request.getAttribute("personas");
+String mensaje = (String) request.getAttribute("mensaje");
 %>
 ```
  
@@ -59,8 +58,7 @@ Las expresiones evalúan Java y escriben el resultado directamente en el HTML.
 **Ejemplos:**
 ```jsp
 <%= baseURL %>
-<%= p.getCodigo() %>
-<%= p.getNombre() %>
+<%= mensaje %>
 ```
  
 ---
@@ -79,7 +77,7 @@ Los archivos JSP tienen acceso a ciertos objetos sin necesidad de declararlos:
 **Ejemplo con `request`:**
 ```jsp
 <%= request.getContextPath() %>          <!-- Obtiene la ruta base de la app -->
-<%= request.getAttribute("personas") %>  <!-- Obtiene atributo del request -->
+<%= request.getAttribute("mensaje") %>   <!-- Obtiene atributo del request -->
 ```
  
 ---
@@ -91,7 +89,6 @@ Los archivos JSP tienen acceso a ciertos objetos sin necesidad de declararlos:
 ```jsp
 <%@ page contentType="text/html; charset=UTF-8" %>
 <%@ page import="java.util.List" %>
-<%@ page import="modelo.vo.PersonaVO" %>
 <%
 String baseURL = request.getContextPath();
 %>
@@ -101,40 +98,44 @@ String baseURL = request.getContextPath();
  
 ```jsp
 <link rel="stylesheet" href="<%= baseURL %>/css/styles.css" />
-<a href="<%= baseURL %>/persona?action=agregar">Agregar</a>
-<form action="<%= baseURL %>/persona" method="post">
+<a href="<%= baseURL %>/productos?action=listar">Ver lista</a>
+<form action="<%= baseURL %>/productos" method="post">
 ```
  
 ### 3. Mostrar una lista de datos
  
 ```jsp
 <%
-List<PersonaVO> listaPersonas = (List<PersonaVO>) request.getAttribute("personas");
-if (listaPersonas != null && !listaPersonas.isEmpty()) {
-    for (PersonaVO p : listaPersonas) {
+List<String> lista = (List<String>) request.getAttribute("nombres");
+if (lista != null && !lista.isEmpty()) {
+    for (String nombre : lista) {
 %>
     <tr>
-        <td><%= p.getCodigo() %></td>
-        <td><%= p.getNombre() %></td>
+        <td><%= nombre %></td>
     </tr>
 <%
     }
 } else {
 %>
-    <tr><td colspan="3">No hay datos</td></tr>
+    <tr><td>No hay datos</td></tr>
 <%
 }
 %>
 ```
  
-### 4. Campos de formulario precargados
+### 4. Mostrar un valor recuperado del request
  
 ```jsp
-<!-- Campo con valor desde el servidor -->
-<input type="text" name="nombre" value="<%= persona.getNombre() %>" required />
+<%
+String nombre = (String) request.getAttribute("nombre");
+%>
+<p>Nombre: <%= nombre %></p>
+```
  
-<!-- Campo readonly -->
-<input type="number" name="codigo" value="<%= persona.getCodigo() %>" readonly required />
+### 5. Campo de formulario precargado
+ 
+```jsp
+<input type="text" name="nombre" value="<%= request.getAttribute("nombre") %>" required />
 ```
  
 ---
@@ -143,33 +144,33 @@ if (listaPersonas != null && !listaPersonas.isEmpty()) {
  
 ❌ **Olvidar el casting al recuperar atributos:**
 ```jsp
-PersonaVO persona = request.getAttribute("persona"); // Error de compilación
+List lista = request.getAttribute("nombres"); // Error de compilación
 ```
  
 ✅ **Casting correcto:**
 ```jsp
-PersonaVO persona = (PersonaVO) request.getAttribute("persona");
+List<String> lista = (List<String>) request.getAttribute("nombres");
 ```
  
 ❌ **URLs hardcodeadas:**
 ```jsp
-<form action="/persona" method="post"> <!-- Puede romperse según el contexto de la app -->
+<form action="/productos" method="post"> <!-- Puede romperse según el contexto de la app -->
 ```
  
 ✅ **URLs con baseURL:**
 ```jsp
-<form action="<%= baseURL %>/persona" method="post">
+<form action="<%= baseURL %>/productos" method="post">
 ```
  
 ❌ **No validar nulos antes de usar el objeto:**
 ```jsp
-<%= persona.getNombre() %> <!-- NullPointerException si persona es null -->
+<%= request.getAttribute("nombre").toString() %> <!-- NullPointerException si es null -->
 ```
  
 ✅ **Validar antes de usar:**
 ```jsp
-<% if (persona != null) { %>
-    <%= persona.getNombre() %>
+<% if (request.getAttribute("nombre") != null) { %>
+    <%= request.getAttribute("nombre") %>
 <% } %>
 ```
  
@@ -185,6 +186,8 @@ El principal problema de los scriptlets es que **mezclan Java con HTML** en el m
 - Cualquier error en el código Java rompe la presentación completa
 Por eso la comunidad Java adoptó **Expression Language (EL)** y **JSTL**, que logran lo mismo sin escribir una sola línea de Java en el JSP. Para ver esa forma, continuar con la siguiente página.
  
+> 💡 Cuando lleguen al proyecto del curso, van a reconocer estos patrones aplicados con las clases del modelo (VO y DAO). La lógica es exactamente la misma, solo cambia el tipo de dato que se recupera del request.
+ 
 ---
  
 ## 📋 Palabras clave
@@ -193,4 +196,5 @@ Por eso la comunidad Java adoptó **Expression Language (EL)** y **JSTL**, que l
  
 ---
  
-← [Ciclo de una petición web](Ciclo-de-una-peticion-web) · [🏠 Inicio](Home) · [JSP con Scriptlets →](JSP-con-Scriptlets)
+← [Ciclo de una petición web](Ciclo-de-una-peticion-web) · [🏠 Inicio](Home) · [¿Qué es un archivo JSP? (EL/JSTL) →](Archivos-JSP)
+ 
