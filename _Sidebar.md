@@ -13,7 +13,9 @@
 **Tema 1: Manejo básico de Java Web**
 - [Introducción a Maven](Introducción-a-Maven)
 - [Ciclo de una petición web](Ciclo-de-una-peticion-web)
+- [JSP con Scriptlets](JSP-con-Scriptlets)
 - [¿Qué es un archivo JSP?](Archivos-JSP)
+- [Comparativa JSP Scriptlets vs ELJSTL](Comparativa-JSP-Scriptlets-vs-EL-JSTL)
 - [¿Qué es un Servlet?](Servlet)
 - [Mi primer formulario con Servlet](Primer-formulario-con-Servlet)
 - [HTTP Sessions](HTTP-Sessions)
