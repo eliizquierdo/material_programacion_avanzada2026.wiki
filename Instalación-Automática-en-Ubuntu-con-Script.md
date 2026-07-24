@@ -70,6 +70,6 @@ demo17 | Ya está en este repo: proyectos-teoricos/demo/demo17.zip
 </blockquote>
 <p>Los archivos descargados a veces llegan sin extensión o como <code>.gz</code> — hay que renombrarlos a <code>.vsix</code> antes de ponerlos en la carpeta <code>extensions/</code>.</p>
 <hr>
-<p><a href="Home">🏠 Inicio</a></p></body></html><!--EndFragment-->
+<a href="Anexo-Instalacion-Ubuntu">Anexo-Instalacion-Ubuntu. <p><a href="Home">🏠 Inicio</a></p></body></html><!--EndFragment-->
 </body>
 </html>
