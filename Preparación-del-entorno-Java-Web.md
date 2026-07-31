@@ -1,7 +1,7 @@
 
 En este recorrido, vamos a preparar nuestro entorno de trabajo, configurar las herramientas necesarias y desplegar nuestra primera aplicación web en Java. A medida que avancemos, iremos comprendiendo el propósito de cada paso y cómo se integra en el desarrollo profesional de software.
 > 🤖 **¿Preferís automatizarlo?** Hay un script que hace todos estos pasos por vos.
-> 👉 [Instalación Automática con Script](</strong> <a href="https://drive.google.com/file/d/1jzc_eF0yxNubhvjcGJsRM4NK_DJ46MiD/view?usp=drive_link">) 
+> 👉<strong> Instalación Automática con Script</strong></strong> <a href="https://drive.google.com/file/d/1jzc_eF0yxNubhvjcGJsRM4NK_DJ46MiD/view?usp=drive_link">Instalación Automática con Script</a></p>
 
 # 🚀 Pasos para instalar desde Recursos
 > ⚠️ **Advertencia:** Esta guía es válida únicamente para **Windows10 y  11**.  
