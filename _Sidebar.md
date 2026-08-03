@@ -20,6 +20,7 @@
 - [Mi primer formulario con Servlet](Primer-formulario-con-Servlet)
 - [HTTP Sessions](HTTP-Sessions)
 
+
 **Tema 2: Modelo Vista Controlador (MVC)**
 - [¿Qué es el MVC?](Que-es-el-MVC)
 - [Ejemplo básico MVC (MINI-CRUD)](Ejemplo-de-proyecto-basico-con-MVC)
@@ -33,6 +34,7 @@
   - [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
   - [Validación de unicidad de código](Validación-de-unicidad-de-código)
   - [Comparativa persona-form.jsp](Comparativa-persona-form)
+  - [Comparativa JSP puro vs MVC](Comparativa-JSP-puro-vs-MVC-Persona)
 
 **Tema 3: Conexión a Base de Datos**
 - [Introducción](Introduccion-Conexion-BD)
