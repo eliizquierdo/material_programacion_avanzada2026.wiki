@@ -36,9 +36,9 @@
    - [MODELO- DAO/VO](Modelo-PersonaDAO-VO)
    
    **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud1/mini-crud1.zip)
-   - [CONTROLADOR- PersonaControladorServlet2](Controlador-PersonaControladorServlet2)
-   - [VISTA- Editar Persona](Vista-Editar-Persona)
-   - [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
+   * [CONTROLADOR- PersonaControladorServlet2](Controlador-PersonaControladorServlet2)
+   * [VISTA- Editar Persona](Vista-Editar-Persona)
+   * [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
 
     **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip)
 
