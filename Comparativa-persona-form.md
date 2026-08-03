@@ -46,4 +46,4 @@ Este enfoque garantiza que el control de la aplicación esté siempre en manos d
 
 ---
 
-← [Validación de unicidad de código](Validación-de-unicidad-de-código) · [🏠 Inicio](Home) · [Introducción: BD + Web →](Introduccion-Conexion-BD)
+← [JSTL: unicidad de código](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Validaci%C3%B3n-de-unicidad-de-c%C3%B3digo) · [🏠 Inicio](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Home) · [Comparativa JSP puro vs MVC →](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Comparativa-JSP-puro-vs-MVC-Persona)
