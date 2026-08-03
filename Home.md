@@ -38,13 +38,13 @@
    **Fase 2** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud1/mini-crud1.zip)
    - [CONTROLADOR- PersonaControladorServlet2](Controlador-PersonaControladorServlet2)
    - [VISTA- Editar Persona](Vista-Editar-Persona)
-   - [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
+- [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
 
-   **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip)
+    **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip)
 
-   - [Validación de unicidad de código](Validación-de-unicidad-de-código)
-   - [Comparativa persona-form.jsp](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Comparativa-persona-form)
-   - [Comparativa JSP puro vs MVC](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Comparativa-JSP-puro-vs-MVC-Persona)
+  * [Validación de unicidad de código](Validación-de-unicidad-de-código)
+  * [Comparativa persona-form.jsp](Comparativa-persona-form)
+  * [Comparativa JSP puro vs MVC](Comparativa-JSP-puro-vs-MVC-Persona)
 
 **Tema 3: Conexión a Base de Datos** 
   - 👉**Proyecto mini-crud-sql (persona)**  [**Descargar:AQUÍ📦**](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/proyectos-teoricos/mini-crud-sql)
