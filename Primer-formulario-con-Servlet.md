@@ -111,6 +111,7 @@ public class HolaMundoServlet extends HttpServlet {
 
 > 📌 `${nombre}` lee el atributo que el Servlet guardó con `setAttribute`.  
 > 📌 Esto es **Expression Language (EL)** — una forma simple de mostrar datos en JSP sin escribir código Java.
+
 > 📌 La línea `<%@ taglib prefix="fn" uri="jakarta.tags.functions" %>` habilita las funciones JSTL como `fn:length(...)` — sin ella, esa expresión no funciona.
 
 ---
