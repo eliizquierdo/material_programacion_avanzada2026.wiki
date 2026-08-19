@@ -42,8 +42,7 @@ La estructura básica de un proyecto Maven creada con **maven-archetype-webapp**
 
 Para convertirlo en un proyecto con patrón **MVC** se agrega:
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/tema2-mvc/3.2.4.png
-?raw=true" alt="Estructura inicial MVC" width="500">            
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/tema2-mvc/3.2.4.png?raw=true" alt="Estructura inicial MVC" width="500">            
 </p>
 
 #### Estructura de carpetas a agregar:
