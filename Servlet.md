@@ -101,7 +101,7 @@ El `RequestDispatcher` permite transferir el control a otro recurso **dentro de 
 
 #### Forward a JSP
 ```java
-request.getRequestDispatcher("/vista/persona-lista.jsp")
+request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
         .forward(request, response);
 ```
 

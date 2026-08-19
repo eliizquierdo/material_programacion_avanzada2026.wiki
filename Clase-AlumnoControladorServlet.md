@@ -13,10 +13,10 @@ El método `doGet()` gestiona las peticiones que no modifican datos, sino que so
 
 | Action Recibida (GET) | Propósito                                              | Método Llamado    | Vista Final                |
 | --------------------- | ------------------------------------------------------ | ----------------- | -------------------------- |
-| `action=agregar`      | Mostrar formulario de alta                             | (Directo)         | `/vista/alumno-form.jsp`   |
-| `action=editar`       | Cargar datos y mostrar formulario de edición           | `mostrarEditar()` | `/vista/alumno-editar.jsp` |
+| `action=agregar`      | Mostrar formulario de alta                             | (Directo)         | `/WEB-INF/vista/alumno-form.jsp`   |
+| `action=editar`       | Cargar datos y mostrar formulario de edición           | `mostrarEditar()` | `/WEB-INF/vista/alumno-editar.jsp` |
 | `action=eliminar`     | Procesar la eliminación (Diferencia clave con Persona) | `eliminar()`      | Redirige al listado (PRG)  |
-| Ninguna/Otra          | Listar todos los alumnos                               | `listar()`        | `/vista/alumno-lista.jsp`  |
+| Ninguna/Otra          | Listar todos los alumnos                               | `listar()`        | `/WEB-INF/vista/alumno-lista.jsp`  |
 
 💡 **Nota Diferencial en doGet():** A diferencia del controlador Persona, la acción `eliminar` en el **AlumnoControladorServlet** se procesa directamente en el `doGet()`. Aunque no es la mejor práctica (las eliminaciones suelen ser POST para evitar borrados accidentales al compartir enlaces), este controlador lo acepta para simplificar.
 
@@ -61,7 +61,7 @@ public class AlumnoControladorServlet extends HttpServlet {
 
         switch (action) {
             case "agregar": // mostrar formulario de alta (GET)
-                request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+                request.getRequestDispatcher("/WEB-INF/vista/alumno-form.jsp").forward(request, response);
                 break;
 
             case "editar": // cargar datos y mostrar formulario de edición (GET)
@@ -117,7 +117,7 @@ public class AlumnoControladorServlet extends HttpServlet {
 
 - Llama a `dao.listarAlumnos()`.
 - Guarda la lista en el atributo de solicitud (`request.setAttribute("alumnos", ...)`).
-- Hace forward a `/vista/alumno-lista.jsp` para renderizar la tabla.
+- Hace forward a `/WEB-INF/vista/alumno-lista.jsp` para renderizar la tabla.
 
 ```java
 private void listar(HttpServletRequest request, HttpServletResponse response)
@@ -128,7 +128,7 @@ private void listar(HttpServletRequest request, HttpServletResponse response)
             request.setAttribute("error", "Error al listar alumnos: " + e.getMessage());
             e.printStackTrace();
         }
-        request.getRequestDispatcher("/vista/alumno-lista.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/vista/alumno-lista.jsp").forward(request, response);
     }
 ```
 
@@ -164,7 +164,7 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
             // Para mantener los datos ingresados
             request.setAttribute("alumno", new AlumnoVO(codigo, nombre, telefono));
 
-            request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+            request.getRequestDispatcher("/WEB-INF/vista/alumno-form.jsp").forward(request, response);
             return; // Detener la ejecución, no se inserta
         }
 
@@ -177,14 +177,14 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
     } catch (NumberFormatException e) {
         // Manejar error si el código no es un número válido
         request.setAttribute("error", "El código debe ser un número válido.");
-        request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/vista/alumno-form.jsp").forward(request, response);
 
     } catch (Exception e) {
         // Manejar otros errores (DAO, conexión, etc.)
         System.err.println("ERROR al agregar alumno: " + e.getMessage());
         e.printStackTrace();
         request.setAttribute("error", "No se pudo guardar el alumno: " + e.getMessage());
-        request.getRequestDispatcher("/vista/alumno-form.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/vista/alumno-form.jsp").forward(request, response);
     }
 }
 ```
@@ -198,7 +198,7 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
 - Lee el `codigo` (esperando el parámetro `id`) desde la URL.
 - Llama a `dao.obtenerAlumnoPorCodigo(codigo)`.
 - Guarda el `AlumnoVO` encontrado en la solicitud (`request.setAttribute("alumno", ...)`).
-- Hace forward a `/vista/alumno-editar.jsp`.
+- Hace forward a `/WEB-INF/vista/alumno-editar.jsp`.
 
 ```java
   private void mostrarEditar(HttpServletRequest request, HttpServletResponse response)
@@ -207,7 +207,7 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
             int codigo = Integer.parseInt(request.getParameter("id"));
             AlumnoVO alumno = dao.obtenerAlumnoPorCodigo(codigo);
             request.setAttribute("alumno", alumno);
-            request.getRequestDispatcher("/vista/alumno-editar.jsp").forward(request, response);
+            request.getRequestDispatcher("/WEB-INF/vista/alumno-editar.jsp").forward(request, response);
         } catch (Exception e) {
             System.err.println("ERROR al mostrar editar: " + e.getMessage());
             e.printStackTrace();

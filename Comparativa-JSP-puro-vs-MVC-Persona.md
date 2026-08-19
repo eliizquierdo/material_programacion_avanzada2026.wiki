@@ -70,7 +70,7 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
         request.setAttribute("persona", personaParaFormulario); // Mantener datos
  
         // Usar FORWARD para volver al formulario y mostrar el error/datos
-        request.getRequestDispatcher("/vista/persona-form.jsp").forward(request, response);
+        request.getRequestDispatcher("/WEB-INF/vista/persona-form.jsp").forward(request, response);
         return; // Detener la ejecución
     }
  

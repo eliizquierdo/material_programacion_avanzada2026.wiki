@@ -12,8 +12,8 @@ Vamos a analizar cómo este servlet actúa como controlador dentro de una aplica
 - **Implementa el patrón Post-Redirect-Get (PRG)**
 
 ### Solicitudes GET:
-- `action=agregar` → abre `/vista/persona-form.jsp` (formulario)
-- `action=listar` → ejecuta `listar()` → abre `/vista/persona-lista.jsp`
+- `action=agregar` → abre `/WEB-INF/vista/persona-form.jsp` (formulario)
+- `action=listar` → ejecuta `listar()` → abre `/WEB-INF/vista/persona-lista.jsp`
 - Sin action o action desconocida → ejecuta `listar()` por defecto
 
 ### Solicitudes POST:
@@ -49,7 +49,7 @@ public class PersonaControladorServlet extends HttpServlet {
 
         switch (action) {
             case "agregar": // mostrar formulario de alta (GET)
-                request.getRequestDispatcher("/vista/persona-form.jsp")
+                request.getRequestDispatcher("/WEB-INF/vista/persona-form.jsp")
                         .forward(request, response);
             break;
 
@@ -96,7 +96,7 @@ public class PersonaControladorServlet extends HttpServlet {
     private void listar(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
         request.setAttribute("personas", dao.getLista());
-        request.getRequestDispatcher("/vista/persona-lista.jsp")
+        request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
                 .forward(request, response);
     }
 }
@@ -133,7 +133,7 @@ if (action == null)
     action = "";
 switch (action) {
     case "agregar": // mostrar formulario de alta
-        request.getRequestDispatcher("/vista/persona-form.jsp")
+        request.getRequestDispatcher("/WEB-INF/vista/persona-form.jsp")
                 .forward(request, response);
         break;
     case "listar": // listar explícito
@@ -148,10 +148,10 @@ switch (action) {
 **¿Qué pasa aquí?**
 
 **action=agregar → formulario de alta**
-Envía al usuario a `/vista/persona-form.jsp`, un formulario vacío para crear una persona nueva.
+Envía al usuario a `/WEB-INF/vista/persona-form.jsp`, un formulario vacío para crear una persona nueva.
 
 **action=listar o (default)**
-Si action = listar o es distinta, se llama a `listar(...)` para mostrar todas las personas en `/vista/persona-lista.jsp`.
+Si action = listar o es distinta, se llama a `listar(...)` para mostrar todas las personas en `/WEB-INF/vista/persona-lista.jsp`.
 
 ### 2.1) Método auxiliar: listar
 
@@ -159,7 +159,7 @@ Si action = listar o es distinta, se llama a `listar(...)` para mostrar todas la
 private void listar(HttpServletRequest request, HttpServletResponse response)
         throws ServletException, IOException {
     request.setAttribute("personas", dao.getLista());
-    request.getRequestDispatcher("/vista/persona-lista.jsp")
+    request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
             .forward(request, response);
 }
 ```

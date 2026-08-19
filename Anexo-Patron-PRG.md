@@ -38,7 +38,7 @@ Formulario (POST) ──► Servlet doPost ──► [agrega en DAO]
 
 ```java
 // Usar forward para mostrar una vista:
-request.getRequestDispatcher("/vista/persona-lista.jsp").forward(request, response);
+request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp").forward(request, response);
 
 // Usar sendRedirect después de insertar/actualizar/eliminar:
 response.sendRedirect(request.getContextPath() + "/persona");

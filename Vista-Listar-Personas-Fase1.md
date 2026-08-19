@@ -21,7 +21,7 @@ Ese enlace invoca al Servlet `PersonaControladorServlet`, que:
    ```java
    request.setAttribute("personas", dao.getLista());
    ```
-3. Hace forward a `/vista/persona-lista.jsp` para mostrar la tabla.
+3. Hace forward a `/WEB-INF/vista/persona-lista.jsp` para mostrar la tabla.
 
 #### Analicemos el código:
 

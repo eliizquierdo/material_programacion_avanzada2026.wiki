@@ -44,7 +44,7 @@ response.sendRedirect(request.getContextPath() + "/persona");
 
 ### RequestDispatcher (forward)
 ```java
-request.getRequestDispatcher("/vista/persona-lista.jsp")
+request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
         .forward(request, response);
 ```
 
@@ -101,7 +101,7 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
 private void listar(HttpServletRequest request, HttpServletResponse response)
         throws ServletException, IOException {
     request.setAttribute("personas", dao.getLista());
-    request.getRequestDispatcher("/vista/persona-lista.jsp")
+    request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
             .forward(request, response);
 }
 
@@ -113,7 +113,7 @@ private void cargarEditar(HttpServletRequest request, HttpServletResponse respon
 
     if (persona != null) {
         request.setAttribute("persona", persona);
-        request.getRequestDispatcher("/vista/persona-editar.jsp")
+        request.getRequestDispatcher("/WEB-INF/vista/persona-editar.jsp")
                 .forward(request, response);
     } else {
         response.sendRedirect(request.getContextPath() + "/persona");
@@ -188,7 +188,7 @@ switch (action) {
 **Paso 3: Servlet → JSP → HTML Response → Navegador**
 ```java
 request.setAttribute("personas", personas);
-request.getRequestDispatcher("/vista/persona-lista.jsp")
+request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
         .forward(request, response);
 ```
 

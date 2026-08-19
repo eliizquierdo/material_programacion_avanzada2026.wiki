@@ -852,7 +852,7 @@ protected void doGet(HttpServletRequest request, HttpServletResponse response) {
     List<PersonaVO> personas = dao.listarPersonas();
 
     request.setAttribute("personas", personas);
-    RequestDispatcher rd = request.getRequestDispatcher("vista/persona-lista.jsp");
+    RequestDispatcher rd = request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp");
     rd.forward(request, response);
 }
 ```

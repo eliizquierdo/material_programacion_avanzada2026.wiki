@@ -6,8 +6,8 @@ Vamos a analizar ahora qué cambios debemos hacer para agregar las funciones de 
 
 ## ¿Qué hace este código actualizado?
 
-- **GET action=agregar** → abre `/vista/persona-form.jsp`
-- **GET action=cargarEditar&codigo=...** → abre `/vista/persona-editar.jsp` con datos
+- **GET action=agregar** → abre `/WEB-INF/vista/persona-form.jsp`
+- **GET action=cargarEditar&codigo=...** → abre `/WEB-INF/vista/persona-editar.jsp` con datos
 - **POST action=agregar|editar|eliminar** → procesa y aplica PRG
 
 ## Código completo del Servlet actualizado:
@@ -38,7 +38,7 @@ public class PersonaControladorServlet extends HttpServlet {
 
         switch (action) {
             case "agregar": // mostrar formulario de alta (GET)
-                request.getRequestDispatcher("/vista/persona-form.jsp")
+                request.getRequestDispatcher("/WEB-INF/vista/persona-form.jsp")
                         .forward(request, response);
                 break;
 
@@ -118,7 +118,7 @@ public class PersonaControladorServlet extends HttpServlet {
 
         if (persona != null) {
             request.setAttribute("persona", persona);
-            request.getRequestDispatcher("/vista/persona-editar.jsp")
+            request.getRequestDispatcher("/WEB-INF/vista/persona-editar.jsp")
                     .forward(request, response);
         } else {
             response.sendRedirect(request.getContextPath() + "/persona");
@@ -128,7 +128,7 @@ public class PersonaControladorServlet extends HttpServlet {
     private void listar(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
         request.setAttribute("personas", dao.getLista());
-        request.getRequestDispatcher("/vista/persona-lista.jsp")
+        request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
                 .forward(request, response);
     }
 }
@@ -148,7 +148,7 @@ case "cargarEditar": // mostrar formulario de edición
 
 **¿Qué hace?**
 - `action=cargarEditar&codigo=...` → formulario de edición
-- Llama al método privado `cargarEditar(...)`, que busca por código y, si existe, precarga los datos en `/vista/persona-editar.jsp`
+- Llama al método privado `cargarEditar(...)`, que busca por código y, si existe, precarga los datos en `/WEB-INF/vista/persona-editar.jsp`
 
 #### Método auxiliar: cargar datos para editar
 
@@ -160,7 +160,7 @@ private void cargarEditar(HttpServletRequest request, HttpServletResponse respon
 
     if (persona != null) {
         request.setAttribute("persona", persona);
-        request.getRequestDispatcher("/vista/persona-editar.jsp")
+        request.getRequestDispatcher("/WEB-INF/vista/persona-editar.jsp")
                 .forward(request, response);
     } else {
         response.sendRedirect(request.getContextPath() + "/persona");
