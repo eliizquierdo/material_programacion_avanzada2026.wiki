@@ -15,15 +15,15 @@ Vamos a utilizar **PersonaVO** y **PersonaDAO** para representar datos y operaci
 ### Vista (V)
 Vamos a diseñar tres JSP dentro de `webapp/`:
 - `index.jsp` (inicio y navegación)
-- `vista/persona-form.jsp` (formulario de alta)
-- `vista/persona-lista.jsp` (listado)
+- `WEB-INF/vista/persona-form.jsp` (formulario de alta)
+- `WEB-INF/vista/persona-lista.jsp` (listado)
 
 Usaremos `baseURL` para construir rutas robustas y vamos a limitar la lógica en las vistas a impresión de datos y enlaces.
 
 ### Controlador (C)
 Vamos a centralizar la navegación en el **Servlet** `PersonaControladorServlet`, anotado con `@WebServlet("/persona")`. Este controlador recibirá el parámetro `action` y decidirá el flujo:
-- `action=form` → forward a `vista/persona-form.jsp`
-- `action=listar` o sin action → obtiene datos del DAO y hace forward a `vista/persona-lista.jsp`
+- `action=form` → forward a `WEB-INF/vista/persona-form.jsp`
+- `action=listar` o sin action → obtiene datos del DAO y hace forward a `WEB-INF/vista/persona-lista.jsp`
 - `action=agregar` (POST) → crea PersonaVO, llama a `PersonaDAO.agregar(...)` y aplicará **PRG** con `sendRedirect` hacia `/persona` para mostrar el listado actualizado
 
 ## Creación de la Estructura del Proyecto
@@ -54,7 +54,7 @@ Para convertirlo en un proyecto con patrón **MVC** se agrega:
    - `controlador`
 3. **En la carpeta `webapp`** agregar las carpetas:
    - `css` (opcional si agrega estilos)
-   - `vista`
+   - `WEB-INF/vista`
 
 > 💡 **Nota:** Algunas de estas carpetas serán luego **packages**, pero eso se hace desde el código declarándose como tal.
 > 
