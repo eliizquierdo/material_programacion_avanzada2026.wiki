@@ -107,10 +107,10 @@ proyecto-mvc/
         │       └── PersonaControladorServlet.java
         └── webapp/
             ├── index.jsp
-            ├── vista/
-            │   ├── persona-editar.jsp
-            │   ├── persona-form.jsp
-            │   └── persona-lista.jsp
+            ├── WEB-INF/vista/
+            │            ├── persona-editar.jsp
+            │            ├── persona-form.jsp
+            │            └── persona-lista.jsp
             └── css/
                 └── styles.css
 ```
