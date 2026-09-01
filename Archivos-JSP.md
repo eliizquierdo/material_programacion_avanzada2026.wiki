@@ -9,6 +9,42 @@
 - Son parte de la **Vista** en el patrón MVC
 ---
  
+## Dependencia JSTL en `pom.xml`
+
+> ⚠️ **Antes de usar JSTL** (`<c:forEach>`, `<c:if>`, etc.) necesitás agregar la dependencia en el `pom.xml`. Sin esto, el servidor lanza un **error 500** al encontrar las etiquetas JSTL.
+
+**Para Tomcat 10+ (Jakarta EE — versión del curso):**
+
+```xml
+<!-- JSTL API -->
+<dependency>
+    <groupId>jakarta.servlet.jsp.jstl</groupId>
+    <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+    <version>3.0.0</version>
+</dependency>
+
+<!-- Implementación de JSTL -->
+<dependency>
+    <groupId>org.glassfish.web</groupId>
+    <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+    <version>3.0.1</version>
+</dependency>
+```
+
+**Para Tomcat 9 (Java EE / javax):**
+
+```xml
+<dependency>
+    <groupId>javax.servlet</groupId>
+    <artifactId>jstl</artifactId>
+    <version>1.2</version>
+</dependency>
+```
+
+> 💡 Usá la versión que corresponda a tu Tomcat. Mezclar `jakarta.*` con `javax.*` causa errores de carga de clases.
+
+---
+
 ## Sintaxis básica de JSP
  
 ### 1. Directivas JSP
