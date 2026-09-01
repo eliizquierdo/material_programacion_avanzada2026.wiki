@@ -11,7 +11,7 @@
  
 ## Dependencia JSTL en `pom.xml`
 
-> ⚠️ **Antes de usar JSTL** (`<c:forEach>`, `<c:if>`, etc.) necesitás agregar la dependencia en el `pom.xml`. Sin esto, el servidor lanza un **error 500** al encontrar las etiquetas JSTL.
+> ⚠️ **Antes de usar JSTL** (`<c:forEach>`, `<c:if>`, etc.) es necesario agregar la dependencia en el `pom.xml`. Sin esto, el servidor lanza un **error 500** al encontrar las etiquetas JSTL.
 
 **Para Tomcat 10+ (Jakarta EE — versión del curso):**
 
@@ -41,7 +41,7 @@
 </dependency>
 ```
 
-> 💡 Usá la versión que corresponda a tu Tomcat. Mezclar `jakarta.*` con `javax.*` causa errores de carga de clases.
+> 💡 Usar la versión que corresponda al Tomcat que se esté utilizando. Mezclar `jakarta.*` con `javax.*` causa errores de carga de clases.
 
 ---
 
