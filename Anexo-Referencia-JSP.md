@@ -171,6 +171,30 @@ onsubmit="return confirm('¿Eliminar a ${p.nombre}?');"
 <form action="${pageContext.request.contextPath}/persona" method="post">
 ```
  
+❌ **Olvidar agregar la dependencia JSTL en `pom.xml`:**
+```xml
+<!-- sin esto, usar <c:forEach> o cualquier etiqueta JSTL genera error 500 -->
+<dependency>
+    <groupId>jakarta.servlet.jsp.jstl</groupId>
+    <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+    <version>3.0.0</version>
+</dependency>
+```
+ 
+✅ **Agregar las dependencias JSTL en `pom.xml` antes de usar etiquetas `<c:...>`:**
+```xml
+<dependency>
+    <groupId>jakarta.servlet.jsp.jstl</groupId>
+    <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+    <version>3.0.0</version>
+</dependency>
+<dependency>
+    <groupId>org.glassfish.web</groupId>
+    <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+    <version>3.0.1</version>
+</dependency>
+```
+ 
 > 💡 Con EL no es necesario validar objetos nulos a mano: `${persona.nombre}` no rompe la página si `persona` es `null`, simplemente no muestra nada.
  
 ---
