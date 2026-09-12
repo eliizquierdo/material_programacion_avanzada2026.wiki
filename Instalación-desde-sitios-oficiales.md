@@ -9,7 +9,7 @@
 ### 1.2 Instalamos extensiones necesarias
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/1.png?raw=true" alt="Instalación de extensiones en VSCode" width="150">            
+  <img src="./imagenes/preparacion-entorno/1.png" alt="Instalación de extensiones en VSCode" width="150">            
 </p>
 
 Desde la barra lateral izquierda de VSCode, hacemos clic en el ícono de **Extensiones**.
@@ -20,12 +20,12 @@ Buscamos e instalamos:
 * `JSP Language Support` *(opcional, mejora el resaltado de sintaxis y autocompletado en los .jsp)*
 * `MySQL` *(opcional, si vamos a trabajar con bases de datos)*
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/2.png?raw=true" alt="Extensiones de VSCode" >
+  <img src="./imagenes/preparacion-entorno/2.png" alt="Extensiones de VSCode" >
 </p>
 
 > 💡 Para instalar una extensión, se busca en el marketplace (1) y una vez encontrada se presiona Install (2).
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/3.png?raw=true" alt="Instalar extensiones de VSCode" width="500" >
+  <img src="./imagenes/preparacion-entorno/3.png" alt="Instalar extensiones de VSCode" width="500" >
 </p>
 
 ---
@@ -51,13 +51,13 @@ Buscamos e instalamos:
 1. Vamos a **Inicio > Variables de entorno** o clic derecho sobre **Mi Equipo > Propiedades**
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/7.png?raw=true" alt="Variables de entorno" width="400">            
+  <img src="./imagenes/preparacion-entorno/7.png" alt="Variables de entorno" width="400">            
 </p>
 
 2. Creamos una variable del sistema para JAVA:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/8.png?raw=true" alt="JAVA_HOME" width="500">            
+  <img src="./imagenes/preparacion-entorno/8.png" alt="JAVA_HOME" width="500">            
 </p>
 
 3. Verificamos desde la terminal (Tecla windows + R, abrimos la terminal escribiendo **cmd**):
@@ -69,13 +69,13 @@ Buscamos e instalamos:
 4. creamos una variable del sistema para MAVEN:
 
   <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/9.png?raw=true" alt="MAVEN_HOME" width="500">            
+  <img src="./imagenes/preparacion-entorno/9.png" alt="MAVEN_HOME" width="500">            
 </p>
 
 5. Editamos la variable `Path`:
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/11.png?raw=true" alt="PATH " width="500">            
+  <img src="./imagenes/preparacion-entorno/11.png" alt="PATH " width="500">            
 </p>
 
 Agregamos: 
@@ -84,7 +84,7 @@ Agregamos:
 ```
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_1.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  <img src="./imagenes/preparacion-entorno/12_1.png" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 
 Agregamos: 
@@ -93,7 +93,7 @@ Agregamos:
 ```
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  <img src="./imagenes/preparacion-entorno/12_2.png" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 
 6. Verificamos  desde la terminal:
@@ -104,7 +104,7 @@ Agregamos:
 ```
 
   <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png?raw=true" alt="java-version" width="500">            
+  <img src="./imagenes/preparacion-entorno/java-version.png" alt="java-version" width="500">            
 </p>
 
 > 💡Reiniciar la maquina si no se reconocen las versiones de java y maven
@@ -140,7 +140,7 @@ http://localhost:8080
 ### 🚀 Paso 1: Abrimos la carpeta del proyecto demo
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/13.png?raw=true" alt="Abrir Carpeta"width="200" >
+  <img src="./imagenes/preparacion-entorno/13.png" alt="Abrir Carpeta"width="200" >
 </p>
 
 
@@ -157,7 +157,7 @@ mvn cargo:run
 ```
 
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/14.png?raw=true" alt="Terminal integrada en VS Code" >
+  <img src="./imagenes/preparacion-entorno/14.png" alt="Terminal integrada en VS Code" >
 </p>
 
 ### 🌐Paso 3:Verificamos en el navegador
@@ -166,7 +166,7 @@ mvn cargo:run
  http://localhost:8080/demo
 ```
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/6.png?raw=true" alt="Despliegue en el navegador" >
+  <img src="./imagenes/preparacion-entorno/6.png" alt="Despliegue en el navegador" >
 </p>
 
 Si aparece esta ventana es porque todo salió ok.
