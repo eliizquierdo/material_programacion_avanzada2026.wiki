@@ -46,15 +46,15 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 1. Ir a **Inicio > Variables de entorno** o clic derecho sobre **Mi Equipo > Propiedades**.  
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/7.png" alt="Variables de entorno" width="400">            
+  ![Variables de entorno](./imagenes/preparacion-entorno/7.png)            
 </p>
 2. Crear una variable del sistema para **JAVA_HOME**, apuntando a la carpeta del JDK 17 (por ejemplo `C:\Program Files\Eclipse Adoptium\jdk-17...`).  
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/8.png" alt="JAVA_HOME" width="500">
+  ![JAVA_HOME](./imagenes/preparacion-entorno/8.png)
 </p>
 3. Crear una variable del sistema para **MAVEN_HOME**.  
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/9.png" alt="MAVEN_HOME" width="500">
+  ![MAVEN_HOME](./imagenes/preparacion-entorno/9.png)
 </p>
  
 4. Editar la variable **Path** y agregar:  
@@ -66,13 +66,13 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 5. Editamos la variable `Path`:
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/11.png" alt="PATH " width="500">            
+  ![PATH ](./imagenes/preparacion-entorno/11.png)            
 </p>
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/12_1.png" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  ![PATH DE JAVA_HOME Y MAVEN](./imagenes/preparacion-entorno/12_1.png)            
 </p>
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/12_2.png" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  ![PATH DE JAVA_HOME Y MAVEN](./imagenes/preparacion-entorno/12_2.png)            
 </p>
 6. Verificamos:
 
@@ -83,7 +83,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ```
  
   <p align="center">
-  <img src="./imagenes/preparacion-entorno/java-version.png" alt="java-version" width="500">            
+  ![java-version](./imagenes/preparacion-entorno/java-version.png)            
 </p>
 > 💡Reiniciar la maquina si no se reconocen las versiones de java y maven
  
@@ -102,7 +102,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ###  1: Abrimos la carpeta del proyecto demo
  
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/13.png" alt="Abrir Carpeta"width="200" >
+  ![Abrir Carpeta](./imagenes/preparacion-entorno/13.png)
 </p>
 ### 2: Desplegamos el proyecto a Tomcat
  
@@ -114,7 +114,7 @@ mvn cargo:run
 ```
  
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/14.png" alt="Terminal integrada en VS Code" >
+  ![Terminal integrada en VS Code](./imagenes/preparacion-entorno/14.png)
 </p>
 ### 3:Verificamos en el navegador
  
@@ -122,7 +122,7 @@ mvn cargo:run
  http://localhost:8080/demo
 ```
 <p align="center">
-  <img src="./imagenes/preparacion-entorno/6.png" alt="Despliegue en el navegador" >
+  ![Despliegue en el navegador](./imagenes/preparacion-entorno/6.png)
 </p>
 Si aparece esta ventana es porque todo salió ok.
 🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 10.1.
