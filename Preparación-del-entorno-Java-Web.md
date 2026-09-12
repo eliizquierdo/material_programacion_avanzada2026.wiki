@@ -46,15 +46,15 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 1. Ir a **Inicio > Variables de entorno** o clic derecho sobre **Mi Equipo > Propiedades**.  
 <p align="center">
-  ![Variables de entorno](./imagenes/preparacion-entorno/7.png)            
+  ![Variables de entorno](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/7.png)            
 </p>
 2. Crear una variable del sistema para **JAVA_HOME**, apuntando a la carpeta del JDK 17 (por ejemplo `C:\Program Files\Eclipse Adoptium\jdk-17...`).  
 <p align="center">
-  ![JAVA_HOME](./imagenes/preparacion-entorno/8.png)
+  ![JAVA_HOME](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/8.png)
 </p>
 3. Crear una variable del sistema para **MAVEN_HOME**.  
 <p align="center">
-  ![MAVEN_HOME](./imagenes/preparacion-entorno/9.png)
+  ![MAVEN_HOME](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/9.png)
 </p>
  
 4. Editar la variable **Path** y agregar:  
@@ -66,13 +66,13 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 5. Editamos la variable `Path`:
 <p align="center">
-  ![PATH ](./imagenes/preparacion-entorno/11.png)            
+  ![PATH ](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/11.png)            
 </p>
 <p align="center">
-  ![PATH DE JAVA_HOME Y MAVEN](./imagenes/preparacion-entorno/12_1.png)            
+  ![PATH DE JAVA_HOME Y MAVEN](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_1.png)            
 </p>
 <p align="center">
-  ![PATH DE JAVA_HOME Y MAVEN](./imagenes/preparacion-entorno/12_2.png)            
+  ![PATH DE JAVA_HOME Y MAVEN](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png)            
 </p>
 6. Verificamos:
 
@@ -83,7 +83,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ```
  
   <p align="center">
-  ![java-version](./imagenes/preparacion-entorno/java-version.png)            
+  ![java-version](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png)            
 </p>
 > 💡Reiniciar la maquina si no se reconocen las versiones de java y maven
  
@@ -102,7 +102,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ###  1: Abrimos la carpeta del proyecto demo
  
 <p align="center">
-  ![Abrir Carpeta](./imagenes/preparacion-entorno/13.png)
+  ![Abrir Carpeta](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/13.png)
 </p>
 ### 2: Desplegamos el proyecto a Tomcat
  
@@ -114,7 +114,7 @@ mvn cargo:run
 ```
  
 <p align="center">
-  ![Terminal integrada en VS Code](./imagenes/preparacion-entorno/14.png)
+  ![Terminal integrada en VS Code](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/14.png)
 </p>
 ### 3:Verificamos en el navegador
  
@@ -122,7 +122,7 @@ mvn cargo:run
  http://localhost:8080/demo
 ```
 <p align="center">
-  ![Despliegue en el navegador](./imagenes/preparacion-entorno/6.png)
+  ![Despliegue en el navegador](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/6.png)
 </p>
 Si aparece esta ventana es porque todo salió ok.
 🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 10.1.

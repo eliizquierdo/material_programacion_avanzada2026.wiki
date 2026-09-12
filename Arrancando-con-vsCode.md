@@ -10,12 +10,12 @@ A diferencia de IDEs como NetBeans o Eclipse, VS Code funciona mediante extensio
  
 ---
  
-![Opciones de instalación de VSCode for Java](./imagenes/1.png)
+![Opciones de instalación de VSCode for Java](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/1.png)
  
 Para trabajar con el lenguaje de programación Java en Visual Studio Code, tenemos dos opciones de instalación:
  
 1. **Descarga de la versión de Visual Studio Code for Java**, la cual contiene los elementos necesarios y recomendados para trabajar con este lenguaje. Dicho instalador está disponible para Windows y para MacOS.
-![Página de descarga de VSCode for Java](./imagenes/2.png)
+![Página de descarga de VSCode for Java](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/2.png)
  
 2. **Si ya tiene instalado el Visual Studio Code anteriormente**, puede instalar el **Java Extension Pack** que contiene las extensiones recomendadas para el trabajo con Java.
 ---
@@ -57,10 +57,10 @@ Para el correcto funcionamiento de la extensión de Java, es necesario tener ins
 ### Paso 1 — Abrir el Visual Studio Code
  
 ### Paso 2 — Ir al menú Extensiones
-![Menú de extensiones en VSCode](./imagenes/3.png)
+![Menú de extensiones en VSCode](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/3.png)
  
 ### Paso 3 — Filtrar por Language Packs
-![Java Extension Pack en la lista de extensiones](./imagenes/4.png)
+![Java Extension Pack en la lista de extensiones](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/4.png)
 Ir a **Filtrar de extensiones > Categoría > Language Packs**.
  
 ---
@@ -68,13 +68,13 @@ Ir a **Filtrar de extensiones > Categoría > Language Packs**.
 ### Paso 4 — Instalar Java Extension Pack
  
 En la lista de extensiones existentes, instalar la **Java Extension Pack**.
-![Explorador con opción de crear proyecto Java](./imagenes/5.png)
+![Explorador con opción de crear proyecto Java](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/5.png)
  
 ### Paso 5 — Verificar la instalación
  
 Una vez instalada, volvemos al **Explorador** (`Ctrl + Shift + E`) y veremos que al lado izquierdo aparece la opción de crear un proyecto Java.
  
-![Selección del tipo de proyecto Java](./imagenes/6.png)
+![Selección del tipo de proyecto Java](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/6.png)
  
 > 💡 **¿Poco espacio en disco?** En realidad no es imprescindible instalar el pack completo — lo único que se usa de verdad en este curso es **Language Support for Java** (de Red Hat) y **Debugger for Java**. Si te falta espacio o la conexión es lenta, podés buscar e instalar solo esas dos extensiones sueltas en vez del Java Extension Pack, con el mismo resultado.
  
@@ -102,7 +102,7 @@ Reemplaza `ruta/al/archivo.vsix` por la ubicación real del archivo descargado (
  
 Al presionar el botón **"Create Java Project"** aparecerá una ventana donde podremos escoger el tipo de proyecto a crear. Seleccionamos **"No build tools"** para crear un proyecto básico sin gestor de construcción y luego `Enter`.
  
-![Opciones de tipo de proyecto](./imagenes/7.png)
+![Opciones de tipo de proyecto](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/7.png)
  
 > **Nota:** Si no aparece el botón "Create Java Project" en el Explorador, podemos abrir la paleta de comandos (`Ctrl + Shift + P`), escribir **"Java: Create Java Project"** y seleccionarlo de la lista; ahí aparecerán las mismas opciones (Maven, Gradle, No build tools, etc.) y continuamos con el Paso 7 con normalidad. Si tampoco aparece ese comando, corremos **"Java: Clean Java Language Server Workspace"** y reiniciamos Visual Studio Code.
  
@@ -112,7 +112,7 @@ Al presionar el botón **"Create Java Project"** aparecerá una ventana donde po
  
 Aparecerá una ventana que nos pide la ruta dentro del disco donde crearemos el proyecto. Al llegar a la ubicación seleccionada, dar click en **"Select the project location"**.
  
-![Selección de la ubicación del proyecto](./imagenes/8.png)
+![Selección de la ubicación del proyecto](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/8.png)
  
 ---
  
@@ -120,7 +120,7 @@ Aparecerá una ventana que nos pide la ruta dentro del disco donde crearemos el 
  
 Se pedirá el nombre del proyecto que queremos crear. Como ejemplo podemos dar el nombre **"Ciclo2-clase01"** y damos `Enter`.
  
-![Nombre del proyecto Java](./imagenes/9.png)
+![Nombre del proyecto Java](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/9.png)
  
 ---
  
@@ -128,20 +128,20 @@ Se pedirá el nombre del proyecto que queremos crear. Como ejemplo podemos dar e
  
 Visual Studio Code creará el proyecto y lo abrirá en el Explorador. Este proyecto de ejemplo solo incluye un archivo llamado `App.java` en la carpeta `src` que imprime en pantalla `"Hello, World!"`.
  
-![Estructura del proyecto en el Explorador](./imagenes/10.png)
+![Estructura del proyecto en el Explorador](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/10.png)
  
 ---
  
 ### Paso 10 — Ejecutar el programa Java
  
 Para ejecutar el programa Java, se puede hacer clic en el botón de la parte superior derecha de la ventana y elegir la opción **Run Java**, o en el enlace **Run** que se encuentra en la parte superior del método `main()`.
-![Ejecución del proyecto Java en la terminal](./imagenes/11.png)
+![Ejecución del proyecto Java en la terminal](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/11.png)
  
 ### Paso 11 — Ver el resultado en la terminal
  
 Visual Studio Code iniciará el proceso de compilación y ejecución de la clase. Cuando termine ese proceso, en la terminal aparecerá el mensaje **"Hello, World!"**.
  
-![Ejecución del proyecto Java en la terminal](./imagenes/12.png)
+![Ejecución del proyecto Java en la terminal](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/12.png)
  
 ---
  
