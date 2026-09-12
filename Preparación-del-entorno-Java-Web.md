@@ -46,15 +46,15 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 1. Ir a **Inicio > Variables de entorno** o clic derecho sobre **Mi Equipo > Propiedades**.  
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/7.png?raw=true" alt="Variables de entorno" width="400">            
+  <img src="./imagenes/preparacion-entorno/7.png" alt="Variables de entorno" width="400">            
 </p>
 2. Crear una variable del sistema para **JAVA_HOME**, apuntando a la carpeta del JDK 17 (por ejemplo `C:\Program Files\Eclipse Adoptium\jdk-17...`).  
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/8.png?raw=true" alt="JAVA_HOME" width="500">
+  <img src="./imagenes/preparacion-entorno/8.png" alt="JAVA_HOME" width="500">
 </p>
 3. Crear una variable del sistema para **MAVEN_HOME**.  
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/9.png?raw=true" alt="MAVEN_HOME" width="500">
+  <img src="./imagenes/preparacion-entorno/9.png" alt="MAVEN_HOME" width="500">
 </p>
  
 4. Editar la variable **Path** y agregar:  
@@ -66,13 +66,13 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
  
 5. Editamos la variable `Path`:
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/11.png?raw=true" alt="PATH " width="500">            
+  <img src="./imagenes/preparacion-entorno/11.png" alt="PATH " width="500">            
 </p>
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_1.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  <img src="./imagenes/preparacion-entorno/12_1.png" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/12_2.png?raw=true" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
+  <img src="./imagenes/preparacion-entorno/12_2.png" alt="PATH DE JAVA_HOME Y MAVEN" width="500">            
 </p>
 6. Verificamos:
 
@@ -83,7 +83,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ```
  
   <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/java-version.png?raw=true" alt="java-version" width="500">            
+  <img src="./imagenes/preparacion-entorno/java-version.png" alt="java-version" width="500">            
 </p>
 > 💡Reiniciar la maquina si no se reconocen las versiones de java y maven
  
@@ -102,7 +102,7 @@ El instalador de JDK 17 pesa bastante, así que en vez de bajarlo desde `recurso
 ###  1: Abrimos la carpeta del proyecto demo
  
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/13.png?raw=true" alt="Abrir Carpeta"width="200" >
+  <img src="./imagenes/preparacion-entorno/13.png" alt="Abrir Carpeta"width="200" >
 </p>
 ### 2: Desplegamos el proyecto a Tomcat
  
@@ -114,7 +114,7 @@ mvn cargo:run
 ```
  
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/14.png?raw=true" alt="Terminal integrada en VS Code" >
+  <img src="./imagenes/preparacion-entorno/14.png" alt="Terminal integrada en VS Code" >
 </p>
 ### 3:Verificamos en el navegador
  
@@ -122,7 +122,7 @@ mvn cargo:run
  http://localhost:8080/demo
 ```
 <p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte1-introduccion/preparacion-entorno-java-web/6.png?raw=true" alt="Despliegue en el navegador" >
+  <img src="./imagenes/preparacion-entorno/6.png" alt="Despliegue en el navegador" >
 </p>
 Si aparece esta ventana es porque todo salió ok.
 🎉 ¡Listo! Ahora contamos con un entorno de desarrollo Java Web completo, integrado con VSCode, Maven y Tomcat 10.1.
