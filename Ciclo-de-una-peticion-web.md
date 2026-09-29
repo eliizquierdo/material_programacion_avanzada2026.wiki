@@ -75,6 +75,8 @@ El JSP combina HTML estático con datos dinámicos de Java.
 
 ---
 
+> 📌 **Nota:** En la teoría MVC pura, la lógica de negocio vive en el **Modelo**. En nuestra implementación sin capa de servicios, la ponemos en el **Controlador** por simplicidad.
+
 > 💡 **Para recordar:** El Servlet maneja la *lógica*, el JSP genera la *vista* y el DAO accede a los *datos*. Esa separación de las tres capas es el corazón del patrón **MVC**.
 
 ---
