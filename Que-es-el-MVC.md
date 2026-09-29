@@ -19,6 +19,8 @@ Para profundizar mirar el siguiente [video](https://www.youtube.com/watch?v=BR49
 (1)[Extraído de AQUÍ](https://ed.team/blog/que-es-el-modelo-vista-controlador-162d57d8-c75f-4ff8-a10b-82da4980f1a6)
 
 
+> 📌 **Nota:** La definición anterior (extraída de ed.team) asigna la lógica de negocio al Controlador. En la teoría MVC clásica, esa lógica vive en el **Modelo**. En nuestra implementación sin capa de servicios separada, la ponemos en el **Controlador** por simplicidad — es una decisión didáctica, no la definición canónica del patrón.
+
 ## Estructura general de un proyecto MVC
 
 En este tutorial, las clases y páginas se organizan siguiendo el patrón **MVC (Modelo-Vista-Controlador)**, separando:
