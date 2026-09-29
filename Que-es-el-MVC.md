@@ -1,25 +1,20 @@
-## ¿Qué es el Patrón Modelo-Vista-Controlador?(1)
+## ¿Qué es el Patrón Modelo-Vista-Controlador?
 
 <p align="center">
   <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/tema2-mvc/3.2.1.png?raw=true" alt="Modelo Vista Controlador" width="600">            
 </p>
-MVC es un patrón de arquitectura de software, es decir, cómo se organizan los componentes de un sistema, es uno de los más usados en la historia del desarrollo de software.
-Este patrón se encarga de dividir una aplicación en 3 partes: el modelo, el controlador y la vista.
 
+MVC es un patrón de arquitectura de software que organiza una aplicación dividiéndola en tres capas con responsabilidades bien definidas:
 
-## ¿Qué significa Modelo-Vista-Controlador? 
+- **Modelo:** representa los datos y la lógica de negocio. En nuestra implementación incluye las clases VO (datos) y DAO (acceso a la base de datos).
+- **Vista:** es lo que el usuario ve. Presenta los datos del modelo en formato visual. En Java Web, son los archivos JSP.
+- **Controlador:** recibe las acciones del usuario, coordina la comunicación entre la Vista y el Modelo, y decide qué respuesta enviar. En Java Web, son los Servlets.
 
-Comencemos por la más sencilla, la vista. En pocas palabras, es lo que el usuario ve, los datos de salida. Es lo que se ve en la pantalla.
-El modelo, por su parte, es la información que se procesa para mostrarse en la pantalla mientras que el controlador es la lógica de negocios que manipula los datos, los transforma y los muestra en la pantalla.
-Ejemplo 1: pensemos en una página web. El usuario ve la vista (la página web) e interactúa con la vista, por ejemplo, completa un login escribiendo usuario y contraseña. El controlador es quien procesa esa lógica y se comunica con el modelo, que tiene los datos para saber si el usuario y contraseña son correctos o no. De ser correcto, manda la información de regreso a la vista y esta se actualiza diciéndole al usuario: bienvenido.
+> 📌 **Nota:** En la teoría MVC pura, la lógica de negocio vive en el **Modelo**. En nuestra implementación sin capa de servicios separada, la ponemos en el **Controlador** por simplicidad — es una decisión didáctica, no la definición canónica del patrón.
 
+**Ejemplo:** el usuario completa un login (Vista). El Servlet (Controlador) recibe los datos y le pide al DAO (Modelo) que verifique si el usuario existe. Si es correcto, el Controlador manda la respuesta de vuelta a la Vista: "bienvenido".
 
-Para profundizar mirar el siguiente [video](https://www.youtube.com/watch?v=BR49RZ2sE4E)
-
-(1)[Extraído de AQUÍ](https://ed.team/blog/que-es-el-modelo-vista-controlador-162d57d8-c75f-4ff8-a10b-82da4980f1a6)
-
-
-> 📌 **Nota:** La definición anterior (extraída de ed.team) asigna la lógica de negocio al Controlador. En la teoría MVC clásica, esa lógica vive en el **Modelo**. En nuestra implementación sin capa de servicios separada, la ponemos en el **Controlador** por simplicidad — es una decisión didáctica, no la definición canónica del patrón.
+Para profundizar: [video introductorio sobre MVC](https://www.youtube.com/watch?v=BR49RZ2sE4E)
 
 ## Estructura general de un proyecto MVC
 
