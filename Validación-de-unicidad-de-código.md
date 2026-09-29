@@ -4,7 +4,7 @@
 
 ## Control de Unicidad del Código (Clave Primaria en Memoria)
 
-Antes de integrar una Base de Datos (BD) real, donde el motor impondrá la restricción de Clave Primaria (PK), debemos implementar la validación de unicidad en nuestra capa de control (Servlet). Esto asegura una mejor experiencia de usuario, evitando que los errores de la BD se muestren directamente.
+Antes de integrar una Base de Datos (BD) real, donde el motor impondrá la restricción de Clave Primaria (PK), debemos implementar la validación de unicidad en la capa de **Modelo (DAO)**. El DAO expone el método `obtenerXCodigo()` que el Servlet consulta: si el código ya existe, el Servlet reenvía al formulario con un mensaje de error; si es único, procede con la inserción y aplica el patrón PRG. Esto respeta la separación de responsabilidades MVC y evita que los errores de la BD se muestren directamente al usuario.
 
 Luego de los cambios que haremos, cuando se inserte un codigo que ya existe el error se mostrará de la siguiente manera:
 
