@@ -25,7 +25,7 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
  
 ## 📂 Paso 1: Copiar carpetas necesarias
  
-Desde la carpeta [recursos-instalacion](https://github.com/eliizquierdo/material_programacion_avanzada2026/tree/main/recursos-instalacion):
+Desde la carpeta [recursos-instalacion](https://drive.google.com/drive/folders/1WFZ1Qs6bAy9l4hPyyYQ0quy2gCn8w92L?usp=sharing):
  
 - Copiar **`apache-maven-3.9.10`** y **`apache-tomcat-10.1.x`** en `C:\`.
 > 💡 Al descomprimir Tomcat, verificar que dentro de `C:\apache-tomcat-10.1.x` estén directamente las carpetas `bin`, `conf`, `webapps`, etc. Si en cambio aparece una subcarpeta con el mismo nombre repetida adentro, mover todo un nivel hacia arriba.
