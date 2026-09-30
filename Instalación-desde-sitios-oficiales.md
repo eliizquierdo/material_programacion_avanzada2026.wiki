@@ -138,6 +138,8 @@ http://localhost:8080
 # PROBAMOS EJECUTAR EL PROYECTO DEMO
 
 ### 🚀 Paso 1: Abrimos la carpeta del proyecto demo
+📦 Proyecto de ejemplo:
+[Descargar Demo](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/demo/demo17.zip) 
 
 <p align="center">
   <img src="./imagenes/preparacion-entorno/13.png" alt="Abrir Carpeta"width="200" >
