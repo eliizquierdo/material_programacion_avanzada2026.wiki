@@ -123,8 +123,10 @@ Vamos a añadir:
 
 La estructura final quedará así:
 
+```
 proyecto-mvc/
-├── pom.xml **(con dependencia MySQL añadida)**
+├── pom.xml ``` **(con dependencia MySQL añadida)**
+```
 └── src/
     └── main/
         ├── java/
@@ -145,7 +147,7 @@ proyecto-mvc/
             │            └── persona-lista.jsp
             └── css/
                 └── styles.css
-
+```
 
 ## Cómo configurar la dependencia MySQL en nuestro proyecto Maven
 
