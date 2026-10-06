@@ -8,14 +8,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Por qué HTTP se dice que es un protocolo "sin estado" (stateless)?
 
 - A) Porque no tiene cabeceras en los mensajes
-- B) Porque cada petición es independiente; el servidor no recuerda nada de peticiones anteriores
-- C) Porque solo funciona con el método GET
+- B) Porque solo funciona con el método GET
+- C) Porque cada petición es independiente; el servidor no recuerda nada de peticiones anteriores
 - D) Porque no puede transmitir datos de formularios
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Porque cada petición es independiente; el servidor no recuerda nada de peticiones anteriores**
+✅ **C) Porque cada petición es independiente; el servidor no recuerda nada de peticiones anteriores**
 
 💡 HTTP trata cada request como si fuera el primero. Sin mecanismos adicionales como sesiones o cookies, el servidor no puede saber si dos peticiones vienen del mismo usuario.
 </details>
@@ -27,13 +27,13 @@ Responde cada pregunta antes de ver la respuesta.
 
 - A) Crea una nueva sesión, descartando la anterior
 - B) Lanza una excepción `SessionAlreadyExistsException`
-- C) Devuelve la sesión existente del usuario
-- D) Devuelve `null`
+- C) Devuelve `null`
+- D) Devuelve la sesión existente del usuario
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **C) Devuelve la sesión existente del usuario**
+✅ **D) Devuelve la sesión existente del usuario**
 
 💡 `getSession()` es "obtener o crear": si ya existe sesión para ese usuario, la devuelve. Si no existe, la crea y la devuelve. Solo usa `getSession(false)` cuando quieres solo obtener sin crear.
 </details>
@@ -44,14 +44,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Cómo se guarda un dato en la sesión HTTP?
 
 - A) `session.save("usuario", "Ana")`
-- B) `session.setAttribute("usuario", "Ana")`
+- B) `session.store("usuario", "Ana")`
 - C) `session.put("usuario", "Ana")`
-- D) `session.store("usuario", "Ana")`
+- D) `session.setAttribute("usuario", "Ana")`
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) `session.setAttribute("usuario", "Ana")`**
+✅ **D) `session.setAttribute("usuario", "Ana")`**
 
 💡 `setAttribute(nombre, valor)` guarda cualquier objeto en la sesión bajo una clave. Se recupera con `getAttribute("usuario")`, que devuelve `Object` y requiere casting.
 </details>
@@ -61,15 +61,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 4
 ¿Qué diferencia hay entre `request.getSession()` y `request.getSession(false)`?
 
-- A) `getSession()` solo funciona en HTTPS; `getSession(false)` funciona en HTTP
-- B) `getSession()` crea una nueva sesión si no existe; `getSession(false)` devuelve `null` si no existe
+- A) `getSession()` crea una nueva sesión si no existe; `getSession(false)` devuelve `null` si no existe
+- B) `getSession()` solo funciona en HTTPS; `getSession(false)` funciona en HTTP
 - C) `getSession(false)` es más lento que `getSession()`
 - D) `getSession()` almacena datos; `getSession(false)` solo los lee
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) `getSession()` crea una nueva sesión si no existe; `getSession(false)` devuelve `null` si no existe**
+✅ **A) `getSession()` crea una nueva sesión si no existe; `getSession(false)` devuelve `null` si no existe**
 
 💡 Para verificar si el usuario está logueado, usa `getSession(false)` y comprueba si devuelve `null`. Si usaras `getSession()`, crearías una sesión vacía para cualquier visitante anónimo.
 </details>
@@ -80,14 +80,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué hace `session.invalidate()`?
 
 - A) Pausa la sesión temporalmente hasta que el usuario vuelva a autenticarse
-- B) Elimina solo el atributo "usuario" de la sesión
-- C) Destruye la sesión y todos sus datos (logout)
+- B) Destruye la sesión y todos sus datos (logout)
+- C) Elimina solo el atributo "usuario" de la sesión
 - D) Cambia el ID de sesión por seguridad
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **C) Destruye la sesión y todos sus datos (logout)**
+✅ **B) Destruye la sesión y todos sus datos (logout)**
 
 💡 `invalidate()` es la forma correcta de implementar el logout: destruye la sesión completa y todos los atributos guardados en ella. Después, el servidor creará una sesión nueva si el usuario vuelve a navegar.
 </details>
@@ -97,15 +97,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 6
 ¿Qué es JSESSIONID?
 
-- A) El nombre de la clase principal de sesiones en Java
-- B) Una cookie que el servidor usa para identificar la sesión de cada usuario
+- A) Una cookie que el servidor usa para identificar la sesión de cada usuario
+- B) El nombre de la clase principal de sesiones en Java
 - C) Un parámetro de URL que contiene el nombre del usuario
 - D) El ID del Servlet que maneja las sesiones
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Una cookie que el servidor usa para identificar la sesión de cada usuario**
+✅ **A) Una cookie que el servidor usa para identificar la sesión de cada usuario**
 
 💡 Cuando el servidor crea una sesión, envía al navegador la cookie `JSESSIONID` con un valor único. En cada petición siguiente, el navegador envía esa cookie y el servidor identifica al usuario.
 </details>
