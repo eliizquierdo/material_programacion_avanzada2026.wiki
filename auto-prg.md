@@ -8,14 +8,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Cuál es el problema que resuelve el patrón PRG?
 
 - A) El problema de que los formularios no pueden enviar datos a la base de datos
-- B) El doble envío accidental de un formulario POST cuando el usuario recarga la página
-- C) La falta de seguridad en las peticiones HTTP
+- B) La falta de seguridad en las peticiones HTTP
+- C) El doble envío accidental de un formulario POST cuando el usuario recarga la página
 - D) Los errores de compilación en los Servlets
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) El doble envío accidental de un formulario POST cuando el usuario recarga la página**
+✅ **C) El doble envío accidental de un formulario POST cuando el usuario recarga la página**
 
 💡 Si el servidor responde al POST con HTML directamente, el navegador guarda ese POST en su historial. Al presionar F5, el navegador repite el POST y los datos se guardan dos veces en la BD.
 </details>
@@ -62,14 +62,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué ocurre en el navegador cuando el servidor hace un `sendRedirect`?
 
 - A) La página se recarga sin cambiar la URL
-- B) El navegador recibe el código 302 y automáticamente hace una nueva petición GET a la nueva URL
+- B) El servidor envía directamente el HTML al navegador
 - C) El navegador bloquea la petición por seguridad
-- D) El servidor envía directamente el HTML al navegador
+- D) El navegador recibe el código 302 y automáticamente hace una nueva petición GET a la nueva URL
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) El navegador recibe el código 302 y automáticamente hace una nueva petición GET a la nueva URL**
+✅ **D) El navegador recibe el código 302 y automáticamente hace una nueva petición GET a la nueva URL**
 
 💡 Con `sendRedirect` hay 2 peticiones HTTP. La URL que queda en el historial del navegador es la del GET final, no la del POST. Si el usuario presiona F5, solo repite el GET (listar), no el POST (insertar).
 </details>
@@ -79,15 +79,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 5
 ¿Cuándo debería usarse `forward()` en lugar de `sendRedirect()`?
 
-- A) Siempre, porque `forward` es más rápido
+- A) Para mostrar vistas (listar, formulario vacío) sin modificar datos
 - B) Después de insertar, actualizar o eliminar datos
-- C) Para mostrar vistas (listar, formulario vacío) sin modificar datos
+- C) Siempre, porque `forward` es más rápido
 - D) Solo cuando hay un error en el servidor
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **C) Para mostrar vistas (listar, formulario vacío) sin modificar datos**
+✅ **A) Para mostrar vistas (listar, formulario vacío) sin modificar datos**
 
 💡 La regla: si estás MOSTRANDO datos → `forward`. Si estás MODIFICANDO datos (insertar/actualizar/eliminar) → `sendRedirect`. El `forward` conserva atributos del request y es ideal para pasar datos al JSP.
 </details>
@@ -97,15 +97,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 6
 En el patrón PRG aplicado al CRUD, ¿cuál es la secuencia correcta al agregar una persona?
 
-- A) GET /personas → doPost inserta → forward a lista.jsp
-- B) POST /personas → doPost inserta en BD → sendRedirect a GET /personas → doGet lista
+- A) POST /personas → doPost inserta en BD → sendRedirect a GET /personas → doGet lista
+- B) GET /personas → doPost inserta → forward a lista.jsp
 - C) POST /personas → doPost inserta en BD → forward a lista.jsp
 - D) GET /personas → doGet inserta → sendRedirect a POST /personas
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) POST /personas → doPost inserta en BD → sendRedirect a GET /personas → doGet lista**
+✅ **A) POST /personas → doPost inserta en BD → sendRedirect a GET /personas → doGet lista**
 
 💡 Este es el flujo PRG completo: el POST procesa la inserción, el sendRedirect provoca un GET, y el GET muestra la lista actualizada. Si el usuario recarga, solo repite el GET (inofensivo).
 </details>
@@ -116,14 +116,14 @@ En el patrón PRG aplicado al CRUD, ¿cuál es la secuencia correcta al agregar 
 ¿Cuál es el efecto del patrón PRG en el historial del navegador?
 
 - A) El POST queda guardado en el historial para poder reenviar fácilmente
-- B) El historial guarda la URL del GET final, no el POST, por lo que F5 repite el GET (inofensivo)
-- C) El navegador borra todo el historial después de un PRG
+- B) El navegador borra todo el historial después de un PRG
+- C) El historial guarda la URL del GET final, no el POST, por lo que F5 repite el GET (inofensivo)
 - D) El historial no se ve afectado; F5 siempre repite el último POST
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) El historial guarda la URL del GET final, no el POST, por lo que F5 repite el GET (inofensivo)**
+✅ **C) El historial guarda la URL del GET final, no el POST, por lo que F5 repite el GET (inofensivo)**
 
 💡 Este es el beneficio clave del PRG: la URL que queda en la barra del navegador es la del GET. Al presionar F5, el navegador repite el GET (mostrar lista), no el POST (insertar datos).
 </details>
