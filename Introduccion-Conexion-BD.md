@@ -140,10 +140,10 @@ proyecto-mvc/
         │       └── PersonaControladorServlet.java
         └── webapp/
             ├── index.jsp
-            ├── vista/
-            │   ├── persona-editar.jsp
-            │   ├── persona-form.jsp
-            │   └── persona-lista.jsp
+            ├── WEB-INF/vista/
+            │            ├── persona-editar.jsp
+            │            ├── persona-form.jsp
+            │            └── persona-lista.jsp
             └── css/
                 └── styles.css
 ```
@@ -168,7 +168,7 @@ Una vez que guardemos el archivo `pom.xml`, Maven descargará automáticamente e
 <dependency>
     <groupId>com.mysql</groupId>
     <artifactId>mysql-connector-j</artifactId>
-    <version>8.1.0</version>
+    <version>8.4.0</version>
 </dependency>
 ```
 
