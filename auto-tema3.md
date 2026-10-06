@@ -8,14 +8,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué componentes forman la arquitectura completa de un CRUD con base de datos en Java Web?
 
 - A) Solo el Servlet y la base de datos
-- B) Conexion + PersonaDAO + PersonaControladorServlet + JSPs integrados
+- B) Solo el JSP y MySQL
 - C) Solo Maven y Tomcat
-- D) Solo el JSP y MySQL
+- D) Conexion + PersonaDAO + PersonaControladorServlet + JSPs integrados
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Conexion + PersonaDAO + PersonaControladorServlet + JSPs integrados**
+✅ **D) Conexion + PersonaDAO + PersonaControladorServlet + JSPs integrados**
 
 💡 La arquitectura completa integra: `Conexion` (gestiona la conexión JDBC), `PersonaDAO` (operaciones CRUD en BD), `PersonaControladorServlet` (controlador MVC) y los JSPs (vistas). Todas las capas trabajan juntas.
 </details>
@@ -43,15 +43,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 3
 ¿Cómo se agrega la dependencia del conector MySQL en el proyecto Maven?
 
-- A) Copiando el archivo `.jar` en la carpeta `/lib` del proyecto
-- B) Declarando la dependencia `mysql-connector-java` en el `pom.xml`
+- A) Declarando la dependencia `mysql-connector-java` en el `pom.xml`
+- B) Copiando el archivo `.jar` en la carpeta `/lib` del proyecto
 - C) Instalando MySQL Workbench en el servidor
 - D) Configurando el archivo `web.xml` con el driver JDBC
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Declarando la dependencia `mysql-connector-java` en el `pom.xml`**
+✅ **A) Declarando la dependencia `mysql-connector-java` en el `pom.xml`**
 
 💡 Maven descarga automáticamente el conector al compilar. Sin esta dependencia, el driver JDBC de MySQL no está disponible y se lanzará `ClassNotFoundException: com.mysql.jdbc.Driver` al intentar conectarse.
 </details>
@@ -62,14 +62,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué pasa si MySQL no está corriendo cuando la aplicación intenta conectarse?
 
 - A) La aplicación espera indefinidamente hasta que MySQL se inicie
-- B) Se lanza una `SQLException` con un mensaje de "Communications link failure" o similar
-- C) Tomcat se reinicia automáticamente
+- B) Tomcat se reinicia automáticamente
+- C) Se lanza una `SQLException` con un mensaje de "Communications link failure" o similar
 - D) El Servlet devuelve un resultado vacío sin error
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Se lanza una `SQLException` con un mensaje de "Communications link failure" o similar**
+✅ **C) Se lanza una `SQLException` con un mensaje de "Communications link failure" o similar**
 
 💡 Es uno de los errores más comunes. La solución es verificar que MySQL esté corriendo antes de intentar la conexión. El stack trace en el log de Tomcat mostrará el `SQLException` con la causa.
 </details>
@@ -98,14 +98,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Por qué el Servlet (PersonaControladorServlet) no necesita cambios cuando se migra de almacenamiento en memoria a base de datos?
 
 - A) Porque el Servlet siempre ignora dónde están los datos
-- B) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.listarPersonas()`, `dao.agregarPersona()`, etc.
+- B) Porque JSP maneja la migración de datos transparentemente
 - C) Porque Maven actualiza el Servlet automáticamente
-- D) Porque JSP maneja la migración de datos transparentemente
+- D) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.listarPersonas()`, `dao.agregarPersona()`, etc.
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.listarPersonas()`, `dao.agregarPersona()`, etc.**
+✅ **D) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.listarPersonas()`, `dao.agregarPersona()`, etc.**
 
 💡 Este es uno de los grandes beneficios de MVC: el Servlet no sabe si los datos vienen de un ArrayList en memoria o de MySQL. Solo llama a los métodos del DAO, que son la misma "interfaz" independientemente de la implementación.
 </details>
@@ -115,15 +115,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 7
 ¿Qué error ocurre si el nombre de la base de datos en la URL JDBC es incorrecto?
 
-- A) El Servlet compila correctamente pero no arranca Tomcat
-- B) Se lanza una `SQLException: Unknown database 'nombre_incorrecto'`
+- A) Se lanza una `SQLException: Unknown database 'nombre_incorrecto'`
+- B) El Servlet compila correctamente pero no arranca Tomcat
 - C) El DAO devuelve una lista vacía sin error
 - D) Maven descarga una versión diferente del conector
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Se lanza una `SQLException: Unknown database 'nombre_incorrecto'`**
+✅ **A) Se lanza una `SQLException: Unknown database 'nombre_incorrecto'`**
 
 💡 MySQL lanza este error cuando la BD especificada en la URL no existe. La solución es verificar que el nombre de la BD en `db.properties` coincida exactamente con el nombre creado en MySQL (incluyendo mayúsculas).
 </details>
