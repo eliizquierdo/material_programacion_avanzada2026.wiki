@@ -7,15 +7,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 1
 ¿Qué significa DAO y cuál es su propósito?
 
-- A) Data Application Object; ejecuta los Servlets
-- B) Data Access Object; centraliza todas las operaciones de acceso a la base de datos para una entidad
+- A) Data Access Object; centraliza todas las operaciones de acceso a la base de datos para una entidad
+- B) Data Application Object; ejecuta los Servlets
 - C) Dynamic API Object; gestiona las sesiones HTTP
 - D) Database Admin Operations; administra los usuarios de MySQL
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Data Access Object; centraliza todas las operaciones de acceso a la base de datos para una entidad**
+✅ **A) Data Access Object; centraliza todas las operaciones de acceso a la base de datos para una entidad**
 
 💡 El DAO tiene un único propósito: hablar con la BD. Todos los `INSERT`, `SELECT`, `UPDATE` y `DELETE` para una entidad van en su DAO. El Servlet no sabe nada de SQL; solo llama a los métodos del DAO.
 </details>
@@ -26,14 +26,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Cuáles son las 5 fases de JDBC para ejecutar una consulta?
 
 - A) Conectar → Validar → Ejecutar → Mostrar → Cerrar
-- B) Establecer conexión → Definir SQL → Crear PreparedStatement → Ejecutar → Leer ResultSet
+- B) Abrir BD → Escribir SQL → Compilar → Correr → Leer
 - C) Importar driver → Conectar → Consultar → Parsear → Desconectar
-- D) Abrir BD → Escribir SQL → Compilar → Correr → Leer
+- D) Establecer conexión → Definir SQL → Crear PreparedStatement → Ejecutar → Leer ResultSet
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Establecer conexión → Definir SQL → Crear PreparedStatement → Ejecutar → Leer ResultSet**
+✅ **D) Establecer conexión → Definir SQL → Crear PreparedStatement → Ejecutar → Leer ResultSet**
 
 💡 Las 5 fases: 1) `Conexion.obtener()`, 2) String SQL con `?` de placeholder, 3) `con.prepareStatement(sql)` y `ps.setXxx(1, valor)`, 4) `executeQuery()` o `executeUpdate()`, 5) `while(rs.next())` para SELECTs.
 </details>
@@ -44,14 +44,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Cuál es la diferencia entre `PreparedStatement` y `Statement`?
 
 - A) `Statement` es más seguro; `PreparedStatement` es más rápido pero peligroso
-- B) `PreparedStatement` usa parámetros (`?`) que previenen la inyección SQL y son más eficientes; `Statement` concatena strings directamente
-- C) `Statement` es para SELECTs; `PreparedStatement` es para INSERTs
+- B) `Statement` es para SELECTs; `PreparedStatement` es para INSERTs
+- C) `PreparedStatement` usa parámetros (`?`) que previenen la inyección SQL y son más eficientes; `Statement` concatena strings directamente
 - D) No hay diferencia funcional, son sinónimos modernos
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) `PreparedStatement` usa parámetros (`?`) que previenen la inyección SQL y son más eficientes; `Statement` concatena strings directamente**
+✅ **C) `PreparedStatement` usa parámetros (`?`) que previenen la inyección SQL y son más eficientes; `Statement` concatena strings directamente**
 
 💡 Con `Statement`: `"SELECT * FROM personas WHERE nombre='" + nombre + "'"` — si `nombre` es `"' OR 1=1 --"`, se hackea la BD. Con `PreparedStatement`, los parámetros se escapan automáticamente.
 </details>
@@ -79,15 +79,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 5
 ¿Qué hace `rs.next()` en el contexto de un ResultSet?
 
-- A) Ejecuta la siguiente consulta SQL en la cola
-- B) Avanza al siguiente registro del ResultSet y devuelve `true` si existe, `false` si no hay más filas
+- A) Avanza al siguiente registro del ResultSet y devuelve `true` si existe, `false` si no hay más filas
+- B) Ejecuta la siguiente consulta SQL en la cola
 - C) Cierra el ResultSet y libera la memoria
 - D) Devuelve el número total de filas en el ResultSet
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Avanza al siguiente registro del ResultSet y devuelve `true` si existe, `false` si no hay más filas**
+✅ **A) Avanza al siguiente registro del ResultSet y devuelve `true` si existe, `false` si no hay más filas**
 
 💡 El ResultSet comienza antes de la primera fila. `rs.next()` mueve el cursor a la siguiente fila. Se usa en `while(rs.next())` para iterar todas las filas, o en `if(rs.next())` para obtener un único registro.
 </details>
@@ -98,14 +98,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué es la inyección SQL y cómo la previene `PreparedStatement`?
 
 - A) Es un tipo de error de compilación; `PreparedStatement` lo corrige automáticamente
-- B) Es un ataque donde el usuario ingresa SQL malicioso en un campo de texto; `PreparedStatement` escapa los parámetros y los trata como datos, nunca como código SQL
-- C) Es un problema de rendimiento; `PreparedStatement` lo optimiza con caché
+- B) Es un problema de rendimiento; `PreparedStatement` lo optimiza con caché
+- C) Es un ataque donde el usuario ingresa SQL malicioso en un campo de texto; `PreparedStatement` escapa los parámetros y los trata como datos, nunca como código SQL
 - D) Es un error de conexión a la BD; `PreparedStatement` reintenta la conexión automáticamente
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Es un ataque donde el usuario ingresa SQL malicioso en un campo de texto; `PreparedStatement` escapa los parámetros y los trata como datos, nunca como código SQL**
+✅ **C) Es un ataque donde el usuario ingresa SQL malicioso en un campo de texto; `PreparedStatement` escapa los parámetros y los trata como datos, nunca como código SQL**
 
 💡 Si el nombre fuera `'; DROP TABLE personas; --`, con `Statement` borraría la tabla. Con `PreparedStatement`, ese texto se trata como un dato literal (el nombre de una persona), no como SQL ejecutable.
 </details>
@@ -116,14 +116,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Cuáles son las 5 operaciones CRUD y sus equivalentes SQL?
 
 - A) Crear=SELECT, Leer=INSERT, Actualizar=UPDATE, Eliminar=DELETE, Buscar=FIND
-- B) Create=INSERT, Read=SELECT, Update=UPDATE, Delete=DELETE, (5ta: buscar por ID=SELECT WHERE)
+- B) New=CREATE TABLE, Read=SELECT, Edit=UPDATE, Kill=DELETE, Scan=EXPLAIN
 - C) Add=INSERT, Get=SELECT, Modify=ALTER, Remove=DROP, List=SHOW
-- D) New=CREATE TABLE, Read=SELECT, Edit=UPDATE, Kill=DELETE, Scan=EXPLAIN
+- D) Create=INSERT, Read=SELECT, Update=UPDATE, Delete=DELETE, (5ta: buscar por ID=SELECT WHERE)
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Create=INSERT, Read=SELECT, Update=UPDATE, Delete=DELETE, (5ta: buscar por ID=SELECT WHERE)**
+✅ **D) Create=INSERT, Read=SELECT, Update=UPDATE, Delete=DELETE, (5ta: buscar por ID=SELECT WHERE)**
 
 💡 CRUD son las 4 operaciones básicas de persistencia. En el mini-CRUD tenemos: `agregarPersona()` (INSERT), `listarPersonas()` (SELECT), `actualizarPersona()` (UPDATE), `eliminarPersona()` (DELETE), `obtenerPersonaPorCodigo()` (SELECT WHERE).
 </details>
