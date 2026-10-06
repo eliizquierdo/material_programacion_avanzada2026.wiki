@@ -133,9 +133,9 @@ proyecto-mvc/
         │   │   ├── vo/
         │   │   │   └── PersonaVO.java
         │   │   ├── dao/
-        │   │   │   └── PersonaDAO.java **(modificado para JDBC)**
+        │   │   │   └── PersonaDAO.java  **(modificado para JDBC)**
         │   │   └──  conexion/
-        │   │       └── Conexion.java **(nuevo)**
+        │   │       └── Conexion.java  **(nuevo)**
         │   └── controlador/
         │       └── PersonaControladorServlet.java
         └── webapp/
