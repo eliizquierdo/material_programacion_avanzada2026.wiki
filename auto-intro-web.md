@@ -26,14 +26,14 @@ Responde cada pregunta antes de ver la respuesta.
 En la arquitectura cliente-servidor, ¿cuál es el rol del cliente?
 
 - A) Almacenar y procesar datos para otros equipos
-- B) Consumir servicios o información ofrecidos por el servidor
+- B) Compilar el código Java del servidor
 - C) Administrar las conexiones entre múltiples servidores
-- D) Compilar el código Java del servidor
+- D) Consumir servicios o información ofrecidos por el servidor
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Consumir servicios o información ofrecidos por el servidor**
+✅ **D) Consumir servicios o información ofrecidos por el servidor**
 
 💡 El cliente (por ejemplo, el navegador) envía peticiones y consume el servicio; el servidor responde con los datos o recursos solicitados.
 </details>
@@ -45,13 +45,13 @@ En la arquitectura cliente-servidor, ¿cuál es el rol del cliente?
 
 - A) GET es más seguro que POST
 - B) GET envía los datos en el cuerpo del mensaje; POST los envía en la URL
-- C) GET envía los datos en la URL; POST los envía en el cuerpo del mensaje
-- D) No hay diferencia, ambos son equivalentes
+- C) No hay diferencia, ambos son equivalentes
+- D) GET envía los datos en la URL; POST los envía en el cuerpo del mensaje
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **C) GET envía los datos en la URL; POST los envía en el cuerpo del mensaje**
+✅ **D) GET envía los datos en la URL; POST los envía en el cuerpo del mensaje**
 
 💡 Con GET los parámetros se ven en la barra de dirección (ej: `?nombre=Ana`). Con POST viajan en el cuerpo de la petición, invisibles en la URL.
 </details>
@@ -62,14 +62,14 @@ En la arquitectura cliente-servidor, ¿cuál es el rol del cliente?
 ¿Qué es una URL?
 
 - A) Un lenguaje de programación para servidores web
-- B) Una dirección única que identifica un recurso en internet
-- C) El nombre del archivo Java que responde a una petición
+- B) El nombre del archivo Java que responde a una petición
+- C) Una dirección única que identifica un recurso en internet
 - D) Un tipo de base de datos usada en aplicaciones web
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Una dirección única que identifica un recurso en internet**
+✅ **C) Una dirección única que identifica un recurso en internet**
 
 💡 URL significa Uniform Resource Locator. Es la dirección que usamos para acceder a páginas o recursos en la web, por ejemplo `http://localhost:8080/demo`.
 </details>
@@ -79,15 +79,15 @@ En la arquitectura cliente-servidor, ¿cuál es el rol del cliente?
 ### Pregunta 5
 ¿Para qué sirve el número de puerto en una URL?
 
-- A) Indica el nombre del servidor
+- A) Identifica el servicio o proceso específico dentro del servidor al que conectarse
 - B) Identifica el protocolo que se usará
-- C) Identifica el servicio o proceso específico dentro del servidor al que conectarse
+- C) Indica el nombre del servidor
 - D) Es el código de respuesta HTTP
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **C) Identifica el servicio o proceso específico dentro del servidor al que conectarse**
+✅ **A) Identifica el servicio o proceso específico dentro del servidor al que conectarse**
 
 💡 Un servidor puede tener múltiples servicios corriendo. El puerto (ej: 8080 para Tomcat, 3306 para MySQL) indica a cuál de ellos dirigir la petición.
 </details>
@@ -134,14 +134,14 @@ En la arquitectura cliente-servidor, ¿cuál es el rol del cliente?
 ¿Cuál de las siguientes es una característica de un proyecto Java Web?
 
 - A) Se ejecuta directamente en el navegador del usuario
-- B) No necesita un servidor para funcionar
-- C) Recibe solicitudes HTTP, las procesa con código Java y devuelve respuestas (generalmente HTML)
+- B) Recibe solicitudes HTTP, las procesa con código Java y devuelve respuestas (generalmente HTML)
+- C) No necesita un servidor para funcionar
 - D) Solo puede mostrar páginas estáticas sin datos dinámicos
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **C) Recibe solicitudes HTTP, las procesa con código Java y devuelve respuestas (generalmente HTML)**
+✅ **B) Recibe solicitudes HTTP, las procesa con código Java y devuelve respuestas (generalmente HTML)**
 
 💡 Un proyecto Java Web combina Servlets (lógica Java) y JSP (generación de HTML dinámico) para procesar peticiones del navegador y responder con contenido generado en el servidor.
 </details>
