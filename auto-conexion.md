@@ -8,14 +8,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Por qué se crea una clase `Conexion` separada en lugar de escribir el código de conexión dentro de cada método del DAO?
 
 - A) Porque Java no permite escribir código de conexión en los DAOs
-- B) Para centralizar los parámetros de conexión en un solo lugar y evitar repetición de código
-- C) Porque la clase `Conexion` es obligatoria para que JDBC funcione
+- B) Porque la clase `Conexion` es obligatoria para que JDBC funcione
+- C) Para centralizar los parámetros de conexión en un solo lugar y evitar repetición de código
 - D) Para que el Servlet pueda acceder directamente a la base de datos
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Para centralizar los parámetros de conexión en un solo lugar y evitar repetición de código**
+✅ **C) Para centralizar los parámetros de conexión en un solo lugar y evitar repetición de código**
 
 💡 Sin la clase `Conexion`, cada método del DAO repetiría la URL, usuario y contraseña. Si la contraseña cambia, habría que buscarla y cambiarla en 10 lugares. La clase `Conexion` lo centraliza.
 </details>
@@ -25,15 +25,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 2
 ¿Qué es el archivo `db.properties` y por qué se usa?
 
-- A) Un archivo de estilos CSS para las páginas de la aplicación
-- B) Un archivo de configuración que almacena las credenciales de la BD fuera del código Java
+- A) Un archivo de configuración que almacena las credenciales de la BD fuera del código Java
+- B) Un archivo de estilos CSS para las páginas de la aplicación
 - C) El archivo principal de configuración de Tomcat
 - D) Un archivo de Maven que define las dependencias del proyecto
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Un archivo de configuración que almacena las credenciales de la BD fuera del código Java**
+✅ **A) Un archivo de configuración que almacena las credenciales de la BD fuera del código Java**
 
 💡 Si las credenciales estuvieran en el `.java`, aparecerían en el repositorio de GitHub. En un `.properties` separado, se pueden excluir del repositorio. Además, para cambiar la contraseña no hay que recompilar.
 </details>
@@ -44,14 +44,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué es el patrón Static Factory Method y cómo lo aplica la clase `Conexion`?
 
 - A) Un patrón que crea automáticamente la base de datos
-- B) Un método `static` que crea y devuelve objetos sin usar `new` desde fuera de la clase
+- B) Un patrón de diseño exclusivo de Maven
 - C) Un método que crea múltiples instancias de `Conexion` en paralelo
-- D) Un patrón de diseño exclusivo de Maven
+- D) Un método `static` que crea y devuelve objetos sin usar `new` desde fuera de la clase
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Un método `static` que crea y devuelve objetos sin usar `new` desde fuera de la clase**
+✅ **D) Un método `static` que crea y devuelve objetos sin usar `new` desde fuera de la clase**
 
 💡 `Conexion.obtener()` es un método estático que devuelve un objeto `Connection`. El DAO lo llama sin crear una instancia de `Conexion`, simplificando el código: `Connection con = Conexion.obtener();`
 </details>
@@ -80,14 +80,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Qué ventaja tiene `try-with-resources` al usar la conexión en el DAO?
 
 - A) Hace las consultas SQL más rápidas
-- B) Cierra automáticamente la conexión, PreparedStatement y ResultSet al salir del bloque, incluso si hay un error
+- B) Convierte automáticamente los resultados de SQL a objetos Java
 - C) Permite hacer múltiples conexiones simultáneas
-- D) Convierte automáticamente los resultados de SQL a objetos Java
+- D) Cierra automáticamente la conexión, PreparedStatement y ResultSet al salir del bloque, incluso si hay un error
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Cierra automáticamente la conexión, PreparedStatement y ResultSet al salir del bloque, incluso si hay un error**
+✅ **D) Cierra automáticamente la conexión, PreparedStatement y ResultSet al salir del bloque, incluso si hay un error**
 
 💡 Sin `try-with-resources`, si ocurre una excepción, la conexión podría no cerrarse nunca (memory leak). Con `try-with-resources`, Java llama a `close()` automáticamente al salir del bloque `try`.
 </details>
@@ -97,15 +97,15 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 6
 ¿Por qué no se deben hardcodear las credenciales de la base de datos directamente en el código Java?
 
-- A) Porque Java no permite strings con caracteres especiales como `@` o `#`
-- B) Porque si el código se sube a GitHub u otro repositorio, las credenciales quedan expuestas públicamente
+- A) Porque si el código se sube a GitHub u otro repositorio, las credenciales quedan expuestas públicamente
+- B) Porque Java no permite strings con caracteres especiales como `@` o `#`
 - C) Porque Tomcat no puede leer strings hardcodeados
 - D) Porque el compilador de Java lo prohíbe
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Porque si el código se sube a GitHub u otro repositorio, las credenciales quedan expuestas públicamente**
+✅ **A) Porque si el código se sube a GitHub u otro repositorio, las credenciales quedan expuestas públicamente**
 
 💡 Las credenciales en el código son un problema de seguridad clásico. Usando `db.properties` y excluyendo ese archivo del repositorio (con `.gitignore`), las credenciales no se exponen al subir el código.
 </details>
@@ -116,14 +116,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Para qué sirve el parámetro `useSSL=false` en la URL JDBC?
 
 - A) Para deshabilitar la autenticación de usuarios en MySQL
-- B) Para desactivar SSL en entornos de desarrollo y evitar advertencias de certificado
-- C) Para permitir conexiones remotas a la base de datos
+- B) Para permitir conexiones remotas a la base de datos
+- C) Para desactivar SSL en entornos de desarrollo y evitar advertencias de certificado
 - D) Para usar la versión anterior de MySQL
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Para desactivar SSL en entornos de desarrollo y evitar advertencias de certificado**
+✅ **C) Para desactivar SSL en entornos de desarrollo y evitar advertencias de certificado**
 
 💡 En desarrollo local, no necesitamos cifrado SSL. Sin `useSSL=false`, el driver de MySQL muestra advertencias molestas o errores de certificado. En producción real, sí debería activarse SSL.
 </details>
