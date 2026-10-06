@@ -187,4 +187,24 @@ public List<PersonaVO> listarPersonas() {
 
 **Sin pool de conexiones**: cada llamada a `obtener()` abre una conexión nueva y la cierra. Para aplicaciones con muchos usuarios simultáneos, esto es lento (~100ms por conexión). La solución es usar **HikariCP** o **Apache DBCP**.
 
-**Credenciales en texto plano**: el `.properties` sigue siendo texto legible. En producción, se usan
+**Credenciales en texto plano**: el `.properties` sigue siendo texto legible. En producción, se usan variables de entorno o servicios de secretos.
+
+---
+
+Continuamos por la clase PersonaDAO → [MODELO-PersonaDAO](Clase-PersonaDAO-actualizada)
+
+---
+
+## 📋 Palabras clave
+
+`Conexion` · `db.properties` · `Static Factory Method` · `Conexion.obtener()` · `try-with-resources` · `URL JDBC` · `jdbc:mysql` · `DriverManager` · `credenciales` · `useSSL` · `serverTimezone` · `cargarPropiedades` · `no hardcodear`
+
+---
+
+🧠 **[Autoevaluación — Clase Conexion](auto-conexion)**
+
+
+
+---
+
+← [Introducción: BD + Web](Introduccion-Conexion-BD) · [🏠 Inicio](Home) · [Clase PersonaDAO actualizada →](Clase-PersonaDAO-actualizada)
