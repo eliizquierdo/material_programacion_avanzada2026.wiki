@@ -158,4 +158,4 @@ Veamos una comparativa [aquí:](Comparativa-persona-form)
 
 ---
 
-← [VISTA: Listar Personas (Fase 2)](Vista-Listar-Personas-Fase2) · [🏠 Inicio](Home) · [Comparativa persona-form.jsp →](Comparativa-persona-form)
+← [VISTA: Listar Personas (Fase 2)](Vista-Listar-Personas-Fase2) · [🏠 Inicio](Home) · [Validación de campos obligatorios →](Validación-de-campos-obligatorios)
