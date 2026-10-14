@@ -43,6 +43,7 @@
     **Fase 3** 👉 [**Descargar:AQUÍ**](https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/proyectos-teoricos/mini-crud2/mini-crud2.zip)
 
     * [Validación de unicidad de código](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Validaci%C3%B3n-de-unicidad-de-c%C3%B3digo)
+    * [Validación de campos obligatorios](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Validaci%C3%B3n-de-campos-obligatorios)
     * [Comparativa persona-form.jsp](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Comparativa-persona-form)
     * [Comparativa JSP puro vs MVC](https://github.com/eliizquierdo/material_programacion_avanzada2026/wiki/Comparativa-JSP-puro-vs-MVC-Persona)
 
