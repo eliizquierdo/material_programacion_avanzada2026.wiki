@@ -33,6 +33,7 @@
   - [VISTA- Editar Persona](Vista-Editar-Persona)
   - [VISTA- Listar Persona](Vista-Listar-Personas-Fase2)
   - [Validación de unicidad de código](Validación-de-unicidad-de-código)
+  - [Validación de campos obligatorios](Validación-de-campos-obligatorios)
   - [Comparativa persona-form.jsp](Comparativa-persona-form)
   - [Comparativa JSP puro vs MVC](Comparativa-JSP-puro-vs-MVC-Persona)
 
