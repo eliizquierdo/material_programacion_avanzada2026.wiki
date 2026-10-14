@@ -1,3 +1,6 @@
+### [🏠 Inicio](Home)
+
+---
 ### PARTE 1 · Introducción
 
 - [Introducción a VS Code](Introducción-a-VSCode)
