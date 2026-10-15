@@ -192,7 +192,7 @@ Cosas a buscar en el log:
 | `java.lang.NullPointerException` | Se usó un objeto que es `null` |
 | `java.sql.SQLException` | Error con la base de datos |
 | `java.lang.NumberFormatException` | Se intentó convertir texto a número y falló |
-| `ClassNotFoundException: com.mysql.jdbc.Driver` | El driver de MySQL no está en el `pom.xml` |
+| `ClassNotFoundException: com.mysql.cj.jdbc.Driver` | El driver de MySQL no está en el `pom.xml` |
 
 ---
 
