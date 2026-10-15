@@ -37,8 +37,6 @@ Antes de comenzar, tendremos que preparar nuestro entorno de desarrollo:
 </dependency>
 ```
 
-**Nota**: `com.mysql:mysql-connector-j` es el nombre actual del conector. En materiales anteriores puede aparecer como `mysql:mysql-connector-java`, que es el nombre viejo del mismo conector.
-
 ## La aplicación que vamos a desarrollar
 
 Partiremos del proyecto MVC básico que ya desarrollamos anteriormente, donde tenemos:
