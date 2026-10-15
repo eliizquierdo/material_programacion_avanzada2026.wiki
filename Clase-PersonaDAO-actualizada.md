@@ -751,8 +751,12 @@ try {
     con = ...;
     ps = ...;
 } finally {
-    if (ps != null) ps.close();
-    if (con != null) con.close();
+    if (ps != null) {
+        ps.close();
+    }
+    if (con != null) {
+        con.close();
+    }
 }
 ```
 
