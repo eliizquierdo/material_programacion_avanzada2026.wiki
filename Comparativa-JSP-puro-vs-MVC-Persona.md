@@ -1,12 +1,12 @@
 # Comparativa: JSP puro (sin Servlet) vs MVC (con Servlet) — usando Persona
  
-Esta página muestra, con el propio ejemplo de **Persona** que ya usás en el curso (`persona-form.jsp`, `PersonaControladorServlet`, `PersonaDAO`), qué cambia entre resolver el alta de una persona **solo con JSP** (sin ningún Servlet de por medio) y resolverla con la arquitectura MVC que ya tenés documentada en `Controlador-PersonaControladorServlet` y `Validación-de-unicidad-de-código`.
+Esta página muestra, con el propio ejemplo de **Persona** que ya se usa en el curso (`persona-form.jsp`, `PersonaControladorServlet`, `PersonaDAO`), qué cambia entre resolver el alta de una persona **solo con JSP** (sin ningún Servlet de por medio) y resolverla con la arquitectura MVC que ya está documentada en `Controlador-PersonaControladorServlet` y `Validación-de-unicidad-de-código`.
  
 La idea es usarla como puente: antes de llegar a MVC, se puede mostrar la versión "ingenua" (JSP puro) de este mismo formulario, y después, al llegar a la unidad de MVC, contrastarla con la versión real que ya tienen en el repo.
  
 ## Tabla Comparativa
  
-| Aspecto | Versión JSP puro (sin Servlet) | Versión MVC real (la que ya tenés en el repo) |
+| Aspecto | Versión JSP puro (sin Servlet) | Versión MVC real (la que ya está en el repo) |
 |---|---|---|
 | **¿Quién lee el formulario?** | El propio JSP, con `${param.codigo}` / `${param.nombre}` | El Servlet, con `request.getParameter("codigo")` / `request.getParameter("nombre")` |
 | **¿Dónde "vive" la lista de personas?** | En ningún lado — cada envío del formulario es independiente, no hay memoria entre pedidos | En el `PersonaDAO`, que mantiene una `ArrayList<PersonaVO>` mientras el servidor está corriendo |
@@ -44,9 +44,9 @@ Esta sería la versión "ingenua" — sirve para mostrar el límite de lo que se
  
 Con esto se puede mostrar que el formulario "funciona" — pero cada envío es una isla. Si dos estudiantes cargan el código `5` dos veces seguidas, no hay forma de que la página se dé cuenta ni de avisar. **Ese es exactamente el problema que dispara la necesidad de un Modelo (DAO) y, con él, un Controlador (Servlet) que lo consulte.**
  
-## La versión real, con Servlet (la que ya tenés en el repo)
+## La versión real, con Servlet (la que ya está en el repo)
  
-Este código no es un ejemplo nuevo — es literalmente el que ya está en `proyectos-teoricos/mini-crud2/src/main/java/controlador/PersonaControladorServlet.java`, documentado en tu página `Validación-de-unicidad-de-código`:
+Este código no es un ejemplo nuevo — es literalmente el que ya está en `proyectos-teoricos/mini-crud2/src/main/java/controlador/PersonaControladorServlet.java`, documentado en la página `Validación-de-unicidad-de-código`:
  
 ```java
 private void agregar(HttpServletRequest request, HttpServletResponse response)
