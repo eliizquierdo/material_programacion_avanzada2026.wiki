@@ -19,7 +19,7 @@ En caso de utilizar otro sistema operativo, consulta las páginas sugeridas aqu�
 > - `Database Client JDBC`
 > - `MySQL`
 >
-> Si todavía no tenés VS Code, revisa [Primeros pasos en VS Code](Arrancando-con-vsCode).
+> Si todavía no está instalado VS Code, revisar [Primeros pasos en VS Code](Arrancando-con-vsCode).
  
 ---
  
