@@ -31,21 +31,13 @@ Antes de comenzar, tendremos que preparar nuestro entorno de desarrollo:
 
 ```xml
 <dependency>
-    <groupId>mysql</groupId>
-    <artifactId>mysql-connector-java</artifactId>
-    <version>8.0.33</version>
-</dependency>
-```
-
-**Nota**: Si utilizamos una versión más reciente de MySQL Connector, podemos usar:
-
-```xml
-<dependency>
     <groupId>com.mysql</groupId>
     <artifactId>mysql-connector-j</artifactId>
     <version>8.4.0</version>
 </dependency>
 ```
+
+**Nota**: `com.mysql:mysql-connector-j` es el nombre actual del conector. En materiales anteriores puede aparecer como `mysql:mysql-connector-java`, que es el nombre viejo del mismo conector.
 
 ## La aplicación que vamos a desarrollar
 
@@ -154,23 +146,13 @@ Para añadir el conector MySQL a nuestro proyecto, agregaremos la siguiente depe
 
 ```xml
 <dependency>
-    <groupId>mysql</groupId>
-    <artifactId>mysql-connector-java</artifactId>
-    <version>8.0.33</version>
-</dependency>
-```
-
-Una vez que guardemos el archivo `pom.xml`, Maven descargará automáticamente el conector MySQL y lo añadirá al classpath del proyecto. 
-
-**Nota**: Si utilizamos una versión más reciente de MySQL Connector, podemos usar:
-
-```xml
-<dependency>
     <groupId>com.mysql</groupId>
     <artifactId>mysql-connector-j</artifactId>
     <version>8.4.0</version>
 </dependency>
 ```
+
+Una vez que guardemos el archivo `pom.xml`, Maven descargará automáticamente el conector MySQL y lo añadirá al classpath del proyecto.
 
 Una vez completado este paso, tendremos todo listo para comenzar a codificar.
 
@@ -184,7 +166,7 @@ Continuamos por la clase Conexion  [MODELO-Conexion](Clase-Conexion)
 
 ## 📋 Palabras clave
 
-`JDBC` · `Java Database Connectivity` · `MySQL` · `mysql-connector-java` · `pom.xml` · `institutoWeb` · `tabla personas` · `PersonaVO` · `PersonaDAO` · `Conexion` · `arquitectura MVC + BD` · `persistencia`
+`JDBC` · `Java Database Connectivity` · `MySQL` · `mysql-connector-j` · `pom.xml` · `institutoWeb` · `tabla personas` · `PersonaVO` · `PersonaDAO` · `Conexion` · `arquitectura MVC + BD` · `persistencia`
 
 ---
 
