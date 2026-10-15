@@ -24,11 +24,23 @@ En este tutorial, las clases y páginas se organizan siguiendo el patrón **MVC 
 - **Vista:** las páginas JSP que muestran la información al usuario.
 - **Controlador:** los servlets que coordinan la lógica entre vista y modelo.
 
-Por lo que la estructura general será como la imagen.
+Por lo que la estructura general será la siguiente:
 
-<p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/tema2-mvc/3.2.2.png?raw=true" alt="Estructura Modelo Vista Controlador" width="300">            
-</p>
+```text
+proyecto/
+├── pom.xml
+└── src/
+    └── main/
+        ├── java/
+        │   ├── modelo/
+        │   │   ├── vo/
+        │   │   └── dao/
+        │   └── controlador/
+        └── webapp/
+            └── WEB-INF/
+                ├── web.xml
+                └── vista/
+```
 
 ---
 
