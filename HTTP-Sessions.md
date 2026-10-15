@@ -211,7 +211,9 @@ private boolean estaLogueado(HttpServletRequest request, HttpServletResponse res
 protected void doGet(HttpServletRequest request, HttpServletResponse response)
         throws ServletException, IOException {
 
-    if (!estaLogueado(request, response)) return; // ← sale si no está logueado
+    if (!estaLogueado(request, response)) {
+        return; // ← sale si no está logueado
+    }
 
     // ... código normal del Servlet
 }
