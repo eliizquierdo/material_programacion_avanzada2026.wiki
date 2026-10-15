@@ -28,14 +28,14 @@ Responde cada pregunta antes de ver la respuesta.
 - A) Conectar → Validar → Ejecutar → Mostrar → Cerrar
 - B) Abrir BD → Escribir SQL → Compilar → Correr → Leer
 - C) Importar driver → Conectar → Consultar → Parsear → Desconectar
-- D) Establecer conexión → Definir SQL → Crear PreparedStatement → Ejecutar → Leer ResultSet
+- D) Definir SQL → Establecer conexión → Crear PreparedStatement → Ejecutar → Leer ResultSet
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **D) Establecer conexión → Definir SQL → Crear PreparedStatement → Ejecutar → Leer ResultSet**
+✅ **D) Definir SQL → Establecer conexión → Crear PreparedStatement → Ejecutar → Leer ResultSet**
 
-💡 Las 5 fases: 1) `Conexion.obtener()`, 2) String SQL con `?` de placeholder, 3) `con.prepareStatement(sql)` y `ps.setXxx(1, valor)`, 4) `executeQuery()` o `executeUpdate()`, 5) `while(rs.next())` para SELECTs.
+💡 Las 5 fases: 1) String SQL con `?` de placeholder, 2) `Conexion.obtener()`, 3) `con.prepareStatement(sql)` y `ps.setXxx(1, valor)`, 4) `executeQuery()` o `executeUpdate()`, 5) `while(rs.next())` para SELECTs.
 </details>
 
 ---
