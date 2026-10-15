@@ -36,14 +36,44 @@ La estructura básica de un proyecto Maven creada con **maven-archetype-webapp**
 - Un archivo `pom.xml` válido
 - La estructura de carpetas básica
 
-<p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/raw/main/imagenes-wiki/parte2-java-web/tema2-mvc/estructuraMaven.png?raw=true" alt="Estructura Maven" width="300">            
-</p>
+```text
+mi-proyecto/
+├── pom.xml
+├── src/
+│   └── main/
+│       └── webapp/
+│           ├── index.jsp
+│           └── WEB-INF/
+│               └── web.xml
+└── target/          (generado al compilar)
+```
 
 Para convertirlo en un proyecto con patrón **MVC** se agrega:
-<p align="center">
-  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/blob/main/imagenes-wiki/parte2-java-web/tema2-mvc/3.2.4.png?raw=true" alt="Estructura inicial MVC" width="500">            
-</p>
+
+```text
+EJEMPLO-MVC/
+├── pom.xml
+├── src/
+│   └── main/
+│       ├── java/                              ← NUEVO: código Java
+│       │   ├── controlador/
+│       │   │   └── PersonaControladorServlet.java
+│       │   └── modelo/
+│       │       ├── dao/
+│       │       │   └── PersonaDAO.java
+│       │       └── vo/
+│       │           └── PersonaVO.java
+│       └── webapp/
+│           ├── index.jsp
+│           ├── css/                           ← NUEVO: estilos
+│           │   └── styles.css
+│           └── WEB-INF/
+│               ├── web.xml
+│               └── vista/                     ← NUEVO: JSP de la vista
+│                   ├── persona-form.jsp
+│                   └── persona-lista.jsp
+└── target/          (generado por Maven, no modificar)
+```
 
 #### Estructura de carpetas a agregar:
 1. **Carpeta `java`** dentro de la carpeta `main` existente
