@@ -46,7 +46,7 @@ USE institutoWeb;
 -- Crear tabla personas
 CREATE TABLE personas (
     codigo INT PRIMARY KEY,
-    nombre VARCHAR(30) NOT NULL
+    nombre VARCHAR(10) NOT NULL
 );
 
 -- Crear tabla alumnos con FK a persona
