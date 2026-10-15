@@ -21,11 +21,13 @@ Vista (JSP) → Controlador (Servlet) → DAO → Base de Datos
 
 Todos los métodos del PersonaDAO siguen un patrón consistente de 5 fases. Comprender estas fases es fundamental para trabajar con JDBC:
 
-### Fase 1: Establecer conexión con la BBDD
+### Fase 1: Definir la sentencia SQL
+Escribimos la consulta SQL en un String, usando `?` como placeholders para los parámetros.
+
+### Fase 2: Establecer conexión con la BBDD
 Obtenemos el objeto `Connection` usando `Conexion.obtener()`. Con `try-with-resources`, la conexión se cierra automáticamente al finalizar el bloque.
 
-### Fase 2: Definir la sentencia SQL
-Escribimos la consulta SQL en un String, usando `?` como placeholders para los parámetros.
+> 💡 **¿Por qué el SQL va antes que la conexión?** Porque `con.prepareStatement(sql)` está en el encabezado del `try` y necesita que `sql` ya exista. Hasta que se prepara y se ejecuta, la sentencia es solo un `String` en la memoria de Java: todavía no viaja a la base de datos.
 
 ### Fase 3: Crear un PreparedStatement
 Preparamos la sentencia SQL y asignamos valores a los parámetros usando métodos setXxx().
@@ -123,10 +125,10 @@ Este método obtiene todas las personas de la base de datos y las devuelve como 
 public List<PersonaVO> listarPersonas() {
     List<PersonaVO> lista = new ArrayList<>();
 
-    // FASE 2: Definir la sentencia SQL
+    // FASE 1: Definir la sentencia SQL
     String sql = "SELECT * FROM personas";
 
-    // FASES 1, 3 y 4: conexión, PreparedStatement y ejecución en try-with-resources
+    // FASES 2, 3 y 4: conexión, PreparedStatement y ejecución en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql);
          ResultSet rs = ps.executeQuery()) {
@@ -238,11 +240,11 @@ Este método inserta una nueva persona en la base de datos.
 
 ```java
 public boolean agregarPersona(PersonaVO persona) {
-    // FASE 2: Definir la sentencia SQL
+    // FASE 1: Definir la sentencia SQL
     String sql = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
     boolean exito = false;
 
-    try (Connection con = Conexion.obtener();              // FASE 1
+    try (Connection con = Conexion.obtener();              // FASE 2
          PreparedStatement ps = con.prepareStatement(sql)) { // FASE 3
 
         // FASE 3: Asignar parámetros
@@ -355,10 +357,11 @@ Este método modifica una persona existente en la base de datos.
 
 ```java
 public boolean actualizarPersona(PersonaVO persona) {
-    // FASE 2: Definir la sentencia SQL
+    // FASE 1: Definir la sentencia SQL
     String sql = "UPDATE personas SET nombre = ? WHERE codigo = ?";
     boolean exito = false;
 
+    // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql)) {
 
@@ -455,10 +458,11 @@ Este método elimina una persona de la base de datos.
 
 ```java
 public boolean eliminarPersona(int codigo) {
-    // FASE 2: Definir la sentencia SQL
+    // FASE 1: Definir la sentencia SQL
     String sql = "DELETE FROM personas WHERE codigo = ?";
     boolean exito = false;
 
+    // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql)) {
 
@@ -537,10 +541,11 @@ Este método busca y retorna una persona específica por su código.
 
 ```java
 public PersonaVO obtenerPersonaPorCodigo(int codigo) {
-    // FASE 2: Definir la sentencia SQL
+    // FASE 1: Definir la sentencia SQL
     String sql = "SELECT * FROM personas WHERE codigo = ?";
     PersonaVO persona = null;
 
+    // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql)) {
 
