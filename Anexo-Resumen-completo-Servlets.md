@@ -67,7 +67,9 @@ request.getRequestDispatcher("/WEB-INF/vista/persona-lista.jsp")
 
 ```java
 String action = request.getParameter("action");
-if (action == null) action = "";
+if (action == null) {
+    action = "";
+}
 
 switch (action) {
     case "agregar":
