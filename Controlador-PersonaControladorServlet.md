@@ -124,7 +124,7 @@ private final PersonaDAO dao = new PersonaDAO();
 Esta línea declara un atributo de instancia del servlet. Veamos qué significa cada parte:
 
 - **`private`** → solo es visible dentro de `PersonaControladorServlet`. Nadie de afuera puede acceder al DAO directamente.
-- **`final`** → la **referencia** `dao` no puede reasignarse. Una vez que apunta al objeto `PersonaDAO` creado al iniciar el servlet, siempre apuntará a ese mismo objeto. No significa que el objeto sea inmutable; significa que no podés escribir `dao = new PersonaDAO()` en otro lugar del código.
+- **`final`** → la **referencia** `dao` no puede reasignarse. Una vez que apunta al objeto `PersonaDAO` creado al iniciar el servlet, siempre apuntará a ese mismo objeto. No significa que el objeto sea inmutable; significa que no se puede escribir `dao = new PersonaDAO()` en otro lugar del código.
 - **`new PersonaDAO()`** → se crea una instancia del DAO cuando Tomcat inicializa el servlet.
 
 **¿Por qué `final` y no `static`?**
@@ -147,7 +147,7 @@ private final PersonaDAO dao = new PersonaDAO();
 
 En la práctica, Tomcat normalmente crea **una sola instancia** del servlet para atender todas las peticiones, por lo que en este caso el efecto es similar. Sin embargo, usar `static` introduce un acoplamiento global innecesario y puede causar problemas si el DAO guardara estado entre peticiones. La convención en diseño MVC es preferir atributos de instancia (`final` sin `static`).
 
-> 💡 **¿Querés explorar más?** Podés consultar esta explicación adicional generada con IA: [Gemini — ¿Por qué `final` y no `static`?](https://gemini.google.com/share/d6ccd611a7be?skid=b3862f25-d82e-4723-91d4-3c8d842f32ab&hl=es_419)
+> 💡 **Para explorar más:** se puede consultar esta explicación adicional generada con IA: [Gemini — ¿Por qué `final` y no `static`?](https://gemini.google.com/share/d6ccd611a7be?skid=b3862f25-d82e-4723-91d4-3c8d842f32ab&hl=es_419)
 
 ## 2) Procesar solicitudes GET (mostrar datos o formularios)
 
