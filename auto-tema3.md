@@ -43,7 +43,7 @@ Responde cada pregunta antes de ver la respuesta.
 ### Pregunta 3
 ¿Cómo se agrega la dependencia del conector MySQL en el proyecto Maven?
 
-- A) Declarando la dependencia `mysql-connector-java` en el `pom.xml`
+- A) Declarando la dependencia `mysql-connector-j` en el `pom.xml`
 - B) Copiando el archivo `.jar` en la carpeta `/lib` del proyecto
 - C) Instalando MySQL Workbench en el servidor
 - D) Configurando el archivo `web.xml` con el driver JDBC
@@ -51,9 +51,9 @@ Responde cada pregunta antes de ver la respuesta.
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **A) Declarando la dependencia `mysql-connector-java` en el `pom.xml`**
+✅ **A) Declarando la dependencia `mysql-connector-j` en el `pom.xml`**
 
-💡 Maven descarga automáticamente el conector al compilar. Sin esta dependencia, el driver JDBC de MySQL no está disponible y se lanzará `ClassNotFoundException: com.mysql.jdbc.Driver` al intentar conectarse.
+💡 Maven descarga automáticamente el conector al compilar. Sin esta dependencia, el driver JDBC de MySQL no está disponible y se lanzará `ClassNotFoundException: com.mysql.cj.jdbc.Driver` al intentar conectarse.
 </details>
 
 ---
