@@ -15,10 +15,9 @@ El método `doGet()` gestiona las peticiones que no modifican datos, sino que so
 | --------------------- | ------------------------------------------------------ | ----------------- | -------------------------- |
 | `action=agregar`      | Mostrar formulario de alta                             | (Directo)         | `/WEB-INF/vista/alumno-form.jsp`   |
 | `action=editar`       | Cargar datos y mostrar formulario de edición           | `mostrarEditar()` | `/WEB-INF/vista/alumno-editar.jsp` |
-| `action=eliminar`     | Procesar la eliminación (Diferencia clave con Persona) | `eliminar()`      | Redirige al listado (PRG)  |
 | Ninguna/Otra          | Listar todos los alumnos                               | `listar()`        | `/WEB-INF/vista/alumno-lista.jsp`  |
 
-💡 **Nota Diferencial en doGet():** A diferencia del controlador Persona, la acción `eliminar` en el **AlumnoControladorServlet** se procesa directamente en el `doGet()`. Aunque no es la mejor práctica (las eliminaciones suelen ser POST para evitar borrados accidentales al compartir enlaces), este controlador lo acepta para simplificar.
+💡 **Nota:** igual que en el controlador de Persona, la acción `eliminar` **no** se procesa en el `doGet()`. Eliminar modifica datos, así que siempre se envía por **POST** (desde un formulario) y termina con PRG. Así se evitan borrados accidentales al recargar la página o al compartir un enlace.
 
 ## 3. Peticiones doPost() (Escritura y Modificación de Datos) 💾
 
@@ -28,6 +27,7 @@ El método `doPost()` gestiona las peticiones que envían formularios y modifica
 | ---------------------- | ----------------------------------------------- | -------------- | ----------------------------- |
 | `action=agregar`       | Procesar la creación de un nuevo alumno         | `agregar()`    | PRG (Redirección a `/alumno`) |
 | `action=actualizar`    | Procesar la modificación de un alumno existente | `actualizar()` | PRG (Redirección a `/alumno`) |
+| `action=eliminar`      | Procesar la eliminación de un alumno            | `eliminar()`   | PRG (Redirección a `/alumno`) |
 | Cualquier otra         | Petición desconocida                            | (Directo)      | Redirige al listado           |
 
 ## A continuación el Código del Servlet:
@@ -68,10 +68,6 @@ public class AlumnoControladorServlet extends HttpServlet {
                 mostrarEditar(request, response);
                 break;
 
-            case "eliminar": // eliminar por GET (Diseño particular)
-                eliminar(request, response);
-                break;
-
             default: // sin action o desconocida → listar
                 listar(request, response);
                 break;
@@ -97,6 +93,10 @@ public class AlumnoControladorServlet extends HttpServlet {
 
             case "actualizar": // Corresponde a la acción de editar por POST
                 actualizar(request, response);
+                break;
+
+            case "eliminar": // eliminar por POST (formulario con confirm())
+                eliminar(request, response);
                 break;
 
             default:
@@ -250,13 +250,13 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
     }
 ```
 
-### 4.5. eliminar(request, response) (GET)
+### 4.5. eliminar(request, response) (POST)
 
 **Función:** Procesa la baja lógica (o física) de un alumno.
 
 **Flujo:**
 
-- Lee el `codigo` (esperando el parámetro `id`) desde la URL.
+- Lee el `codigo` desde el campo oculto `id` del formulario.
 - Llama a `dao.eliminarAlumno(codigo)`.
 - Aplica el **Patrón PRG** (`response.sendRedirect(...)`) para volver al listado.
 
@@ -269,8 +269,8 @@ private void agregar(HttpServletRequest request, HttpServletResponse response)
         } catch (Exception e) {
             System.err.println("ERROR al eliminar alumno: " + e.getMessage());
             e.printStackTrace();
-            // (Opcional: podrías agregar un mensaje de error a la request
-            // antes de redirigir si quisieras mostrarlo en la lista)
+            // (Opcional: se podría guardar un mensaje de error en la sesión
+            // antes de redirigir, para mostrarlo en la lista)
         }
         response.sendRedirect(request.getContextPath() + "/alumno"); // PRG
     }
@@ -289,7 +289,7 @@ response.sendRedirect(request.getContextPath() + "/alumno"); // PRG → listar
 | ---------- | ---------------------------- | ----------------- |
 | agregar    | doPost() (acción agregar)    | Sí                |
 | actualizar | doPost() (acción actualizar) | Sí                |
-| eliminar   | doGet() (acción eliminar)    | Sí                |
+| eliminar   | doPost() (acción eliminar)   | Sí                |
 
 ### Continuemos con  [Clase del paquete VISTA](Modificaciones-VISTA-Alumnos)
 
