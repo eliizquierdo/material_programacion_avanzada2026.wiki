@@ -76,7 +76,7 @@ Una vez instalada, volvemos al **Explorador** (`Ctrl + Shift + E`) y veremos que
  
 ![Selección del tipo de proyecto Java](https://cdn.jsdelivr.net/gh/eliizquierdo/material_programacion_avanzada2026@main/imagenes-wiki/parte1-introduccion/primeros-pasos-vscode/6.png)
  
-> 💡 **¿Poco espacio en disco?** En realidad no es imprescindible instalar el pack completo — lo único que se usa de verdad en este curso es **Language Support for Java** (de Red Hat) y **Debugger for Java**. Si te falta espacio o la conexión es lenta, podés buscar e instalar solo esas dos extensiones sueltas en vez del Java Extension Pack, con el mismo resultado.
+> 💡 **¿Poco espacio en disco?** En realidad no es imprescindible instalar el pack completo — lo único que se usa de verdad en este curso es **Language Support for Java** (de Red Hat) y **Debugger for Java**. Si falta espacio o la conexión es lenta, se pueden buscar e instalar solo esas dos extensiones sueltas en vez del Java Extension Pack, con el mismo resultado.
  
 > 💡 Si la conexión es muy lenta y no descarga, se puede instalar manualmente siguiendo estos pasos:
  
@@ -96,7 +96,7 @@ code --install-extension ruta/al/archivo.vsix
  
 Reemplaza `ruta/al/archivo.vsix` por la ubicación real del archivo descargado (los mismos dos links de arriba: Language Support for Java y Debugger for Java).
  
-> Nota: si tu máquina es Ubuntu/Linux en vez de Windows, el link de Language Support for Java cambia el final a `?targetPlatform=linux-x64` en vez de `win32-x64`.
+> Nota: si la máquina es Ubuntu/Linux en vez de Windows, el link de Language Support for Java cambia el final a `?targetPlatform=linux-x64` en vez de `win32-x64`.
 
 ### Paso 6 — Crear un nuevo proyecto Java
  
