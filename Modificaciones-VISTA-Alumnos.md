@@ -155,7 +155,11 @@ El cuerpo de la tabla (`<tbody>`) itera sobre `alumnos` usando JSTL, sin código
         <td>${a.telefono}</td>
         <td class="actions">
             <a href="${pageContext.request.contextPath}/alumno?action=editar&id=${a.codigo}">Editar</a>
-            <a href="${pageContext.request.contextPath}/alumno?action=eliminar&id=${a.codigo}" onclick="...">Eliminar</a>
+            <form action="${pageContext.request.contextPath}/alumno" method="post" style="display:inline;">
+                <input type="hidden" name="action" value="eliminar" />
+                <input type="hidden" name="id" value="${a.codigo}" />
+                <button type="submit" onclick="...">Eliminar</button>
+            </form>
         </td>
     </tr>
   </c:forEach>
@@ -165,7 +169,7 @@ El cuerpo de la tabla (`<tbody>`) itera sobre `alumnos` usando JSTL, sin código
 | Acción | Tipo de Petición | Parámetros Clave | Flujo |
 |--------|------------------|------------------|-------|
 | Editar | GET | `action=editar&id=8` | Invoca a `doGet()` para que ejecute `mostrarEditar()`, buscando el alumno 8. |
-| Eliminar | GET | `action=eliminar&id=8` | **Diseño Único:** Invoca a `doGet()` para que ejecute `eliminar()`. Luego aplica PRG. |
+| Eliminar | POST | `action=eliminar` e `id=8` (campos ocultos) | Formulario con `confirm()`. Invoca a `doPost()` para que ejecute `eliminar()`. Luego aplica PRG. |
 | Agregar Alumno | GET | `action=agregar` | Vuelve a llamar al Servlet para mostrar `alumno-form.jsp`. |
 
 #### Veamos el código:
@@ -206,12 +210,21 @@ El cuerpo de la tabla (`<tbody>`) itera sobre `alumnos` usando JSTL, sin código
                       href="${pageContext.request.contextPath}/alumno?action=editar&id=${a.codigo}"
                       >Editar</a
                     >
-                    <a
-                      class="btn btn-danger"
-                      href="${pageContext.request.contextPath}/alumno?action=eliminar&id=${a.codigo}"
-                      onclick="return confirm('¿Eliminar alumno?');"
-                      >Eliminar</a
+                    <form
+                      action="${pageContext.request.contextPath}/alumno"
+                      method="post"
+                      style="display: inline"
                     >
+                      <input type="hidden" name="action" value="eliminar" />
+                      <input type="hidden" name="id" value="${a.codigo}" />
+                      <button
+                        type="submit"
+                        class="btn btn-danger"
+                        onclick="return confirm('¿Eliminar alumno?');"
+                      >
+                        Eliminar
+                      </button>
+                    </form>
                   </td>
                 </tr>
               </c:forEach>
