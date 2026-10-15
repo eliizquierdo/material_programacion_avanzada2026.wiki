@@ -54,7 +54,7 @@ Para obtener un `AlumnoVO` completo (con su nombre heredado de `personas` y su `
 
 **FASE: listarAlumnos()**
 
-- **FASE 2: SQL** - Se define un INNER JOIN para obtener codigo, nombre (de personas) y telefono (de alumnos).
+- **FASE 1: SQL** - Se define un INNER JOIN para obtener codigo, nombre (de personas) y telefono (de alumnos).
 - **FASE 5: Leer** - Se recorre el ResultSet y se usa el Constructor Completo de AlumnoVO para crear los objetos.
 
 ###  Listar Alumnos
@@ -74,12 +74,12 @@ public class AlumnoDAO {
     public List<AlumnoVO> listarAlumnos() {
         List<AlumnoVO> lista = new ArrayList<>();
 
-        // FASE 2: Definir la sentencia SQL
+        // FASE 1: Definir la sentencia SQL
         String sql = "SELECT p.codigo, p.nombre, a.telefono " +
                 "FROM personas p " +
                 "INNER JOIN alumnos a ON p.codigo = a.codigo";
 
-        // FASES 1, 3 y 4: conexión, PreparedStatement y ejecución en try-with-resources
+        // FASES 2, 3 y 4: conexión, PreparedStatement y ejecución en try-with-resources
         try (Connection con = Conexion.obtener();
              PreparedStatement ps = con.prepareStatement(sql);
              ResultSet rs = ps.executeQuery()) {
@@ -107,13 +107,14 @@ public class AlumnoDAO {
     // ============== OBTENER ALUMNO POR CÓDIGO ==============
     public AlumnoVO obtenerAlumnoPorCodigo(int codigo) {
 
-        // FASE 2: Definir la sentencia SQL
+        // FASE 1: Definir la sentencia SQL
         String sql = "SELECT p.codigo, p.nombre, a.telefono " +
                 "FROM personas p " +
                 "INNER JOIN alumnos a ON p.codigo = a.codigo " +
                 "WHERE p.codigo = ?";
         AlumnoVO alumno = null;
 
+        // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
         try (Connection con = Conexion.obtener();
              PreparedStatement ps = con.prepareStatement(sql)) {
 
@@ -151,6 +152,7 @@ public boolean agregarAlumno(AlumnoVO alumno) {
     boolean exito = false;
     int codigo = alumno.getCodigo();
 
+    // FASE 1: Definir las sentencias SQL
     String sql1 = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
     String sql2 = "INSERT INTO alumnos(codigo, telefono) VALUES (?, ?)";
 
@@ -203,9 +205,11 @@ public boolean agregarAlumno(AlumnoVO alumno) {
     boolean exito = false;
     int codigo = alumno.getCodigo();
 
+    // FASE 1: Definir las sentencias SQL
     String sql1 = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
     String sql2 = "INSERT INTO alumnos(codigo, telefono) VALUES (?, ?)";
 
+    // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps1 = con.prepareStatement(sql1);
          PreparedStatement ps2 = con.prepareStatement(sql2)) {
@@ -213,25 +217,26 @@ public boolean agregarAlumno(AlumnoVO alumno) {
         // 1. INICIO DE LA TRANSACCIÓN: Desactivar el guardado automático
         con.setAutoCommit(false);
 
-        ps1.setInt(1, codigo);
-        ps1.setString(2, alumno.getNombre());
-        int filasPersona = ps1.executeUpdate();
+        try {
+            // FASE 3: Asignar parámetros  |  FASE 4: Ejecutar
+            ps1.setInt(1, codigo);
+            ps1.setString(2, alumno.getNombre());
+            ps1.executeUpdate();                 // INSERT en personas
 
-        ps2.setInt(1, codigo);
-        ps2.setString(2, alumno.getTelefono());
-        int filasAlumno = ps2.executeUpdate();
+            ps2.setInt(1, codigo);
+            ps2.setString(2, alumno.getTelefono());
+            ps2.executeUpdate();                 // INSERT en alumnos
 
-        // 2. CONFIRMACIÓN: si ambas fueron exitosas, guardamos los cambios
-        if (filasPersona > 0 && filasAlumno > 0) {
+            // 2. CONFIRMACIÓN: ambas inserciones fueron exitosas
             con.commit();
             exito = true;
             System.out.println("Alumno agregado: " + alumno);
-        } else {
-            // Si falla alguna, deshacemos lo que se haya hecho
+        } catch (SQLException e) {
+            // 3. REVERSIÓN: cualquier fallo (por ejemplo, código duplicado) deshace todo
             con.rollback();
             System.out.println("Error: no se pudo agregar el alumno. Transacción revertida.");
+            throw e;                             // lo informa el catch de afuera
         }
-        // Si hay excepción antes del commit, la conexión se cierra sin commit → rollback automático
     } catch (SQLException e) {
         System.err.println("Error al agregar alumno: " + e.getMessage());
         e.printStackTrace();
@@ -250,10 +255,10 @@ La actualización también modifica datos en las dos tablas, así que aplicamos 
 | FASE                      | Descripción y Notas Clave                                                                                                                                                           |
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Transacción**           | Se usa `con.setAutoCommit(false)` para garantizar que ambos UPDATE se ejecuten correctamente o ninguno.                                                                             |
-| **FASE 2: SQL**           | Se definen dos UPDATE: `sql1` para actualizar el nombre en `personas`, y `sql2` para actualizar el teléfono en `alumnos`. Ambos usan el `codigo` como condición (WHERE).            |
-| **FASE 3 & 4: Ejecución** | Se preparan y ejecutan ambos PreparedStatement (ps1 y ps2).                                                                                                                         |
+| **FASE 1: SQL**           | Se definen dos UPDATE: `sql1` para actualizar el nombre en `personas`, y `sql2` para actualizar el teléfono en `alumnos`. Ambos usan el `codigo` como condición (WHERE).            |
+| **FASES 2, 3 y 4**        | Se abre la conexión y se preparan y ejecutan ambos PreparedStatement (ps1 y ps2) dentro de un `try` interno.                                                                        |
 | **Confirmación**          | Si `filasPersona > 0` y `filasAlumno > 0` (lo que indica que se encontró el registro), se llama a `con.commit()`.                                                                    |
-| **Error/Reversión**       | Si no se encuentra la persona o si ocurre una excepción, se llama a `con.rollback()`.                                                                                               |
+| **Error/Reversión**       | Si no se encuentra la persona (0 filas) o si ocurre una `SQLException`, se llama a `con.rollback()`. El `try` interno es necesario porque `con` solo existe dentro del `try-with-resources`. |
 | **Finalización**          | Los recursos se cierran automáticamente (try-with-resources).                                                                                                                       |
 
 ###  Código: Actualizar Alumno con transacción
@@ -263,31 +268,40 @@ La actualización también modifica datos en las dos tablas, así que aplicamos 
 public boolean actualizarAlumno(AlumnoVO alumno) {
     boolean exito = false;
 
+    // FASE 1: Definir las sentencias SQL
     String sql1 = "UPDATE personas SET nombre = ? WHERE codigo = ?";
     String sql2 = "UPDATE alumnos SET telefono = ? WHERE codigo = ?";
 
+    // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps1 = con.prepareStatement(sql1);
          PreparedStatement ps2 = con.prepareStatement(sql2)) {
 
-        con.setAutoCommit(false);
+        con.setAutoCommit(false);            // INICIO DE LA TRANSACCIÓN
 
-        ps1.setString(1, alumno.getNombre());
-        ps1.setInt(2, alumno.getCodigo());
+        try {
+            // FASE 3: Asignar parámetros
+            ps1.setString(1, alumno.getNombre());
+            ps1.setInt(2, alumno.getCodigo());
 
-        ps2.setString(1, alumno.getTelefono());
-        ps2.setInt(2, alumno.getCodigo());
+            ps2.setString(1, alumno.getTelefono());
+            ps2.setInt(2, alumno.getCodigo());
 
-        int filasPersona = ps1.executeUpdate();
-        int filasAlumno = ps2.executeUpdate();
+            // FASE 4: Ejecutar
+            int filasPersona = ps1.executeUpdate();
+            int filasAlumno = ps2.executeUpdate();
 
-        if (filasPersona > 0 && filasAlumno > 0) {
-            con.commit();
-            exito = true;
-            System.out.println("Alumno actualizado: " + alumno);
-        } else {
-            con.rollback();
-            System.out.println("No se encontró alumno con código " + alumno.getCodigo());
+            if (filasPersona > 0 && filasAlumno > 0) {
+                con.commit();                // ambos UPDATE afectaron filas → confirmar
+                exito = true;
+                System.out.println("Alumno actualizado: " + alumno);
+            } else {
+                con.rollback();              // el código no existe → revertir
+                System.out.println("No se encontró alumno con código " + alumno.getCodigo());
+            }
+        } catch (SQLException e) {
+            con.rollback();                  // cualquier error → revertir todo
+            throw e;                         // lo informa el catch de afuera
         }
     } catch (SQLException e) {
         System.err.println("Error al actualizar alumno: " + e.getMessage());
@@ -325,9 +339,10 @@ public boolean eliminarAlumno(int codigo) {
 
     boolean exito = false;
 
-    // FASE 2: Solo eliminamos de personas, el CASCADE eliminará de alumnos automáticamente
+    // FASE 1: Solo eliminamos de personas, el CASCADE eliminará de alumnos automáticamente
     String sql = "DELETE FROM personas WHERE codigo = ?";
 
+    // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql)) {
 
