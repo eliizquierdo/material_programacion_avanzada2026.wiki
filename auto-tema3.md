@@ -26,14 +26,14 @@ Responde cada pregunta antes de ver la respuesta.
 ¿Cuál es el flujo completo de una petición para listar personas desde el navegador hasta la pantalla?
 
 - A) Navegador → JSP → MySQL → Servlet → Navegador
-- B) Navegador → GET /persona → Servlet.doGet() → PersonaDAO.listarPersonas() → Conexion.obtener() → MySQL → lista → request.setAttribute → forward → JSP genera HTML → Navegador
+- B) Navegador → GET /persona → Servlet.doGet() → PersonaDAO.getLista() → Conexion.obtener() → MySQL → lista → request.setAttribute → forward → JSP genera HTML → Navegador
 - C) Navegador → MySQL → DAO → JSP → Navegador
 - D) Navegador → Conexion → Servlet → JSP → MySQL → Navegador
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **B) Navegador → GET /persona → Servlet.doGet() → PersonaDAO.listarPersonas() → Conexion.obtener() → MySQL → lista → request.setAttribute → forward → JSP genera HTML → Navegador**
+✅ **B) Navegador → GET /persona → Servlet.doGet() → PersonaDAO.getLista() → Conexion.obtener() → MySQL → lista → request.setAttribute → forward → JSP genera HTML → Navegador**
 
 💡 Este es el flujo completo. Cada capa tiene su rol: el Servlet coordina, el DAO accede a la BD via Conexion, los datos vuelven al Servlet, que los pone en el request y hace forward al JSP para la presentación.
 </details>
@@ -100,12 +100,12 @@ Responde cada pregunta antes de ver la respuesta.
 - A) Porque el Servlet siempre ignora dónde están los datos
 - B) Porque JSP maneja la migración de datos transparentemente
 - C) Porque Maven actualiza el Servlet automáticamente
-- D) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.listarPersonas()`, `dao.agregarPersona()`, etc.
+- D) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.getLista()`, `dao.agregar()`, etc.
 
 <details>
 <summary>Ver respuesta</summary>
 
-✅ **D) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.listarPersonas()`, `dao.agregarPersona()`, etc.**
+✅ **D) Porque la interfaz del DAO (sus métodos públicos) se mantiene igual; el Servlet solo llama a `dao.getLista()`, `dao.agregar()`, etc.**
 
 💡 Este es uno de los grandes beneficios de MVC: el Servlet no sabe si los datos vienen de un ArrayList en memoria o de MySQL. Solo llama a los métodos del DAO, que son la misma "interfaz" independientemente de la implementación.
 </details>
