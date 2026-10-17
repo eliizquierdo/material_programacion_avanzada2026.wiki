@@ -158,8 +158,8 @@ El DAO usa `try-with-resources`: Java cierra la conexión automáticamente al sa
 
 ```java
 // Ejemplo: listar todas las personas
-public List<PersonaVO> listarPersonas() {
-    List<PersonaVO> lista = new ArrayList<>();
+public ArrayList<PersonaVO> getLista() {
+    ArrayList<PersonaVO> lista = new ArrayList<>();
     String sql = "SELECT * FROM personas";
 
     try (Connection con = Conexion.obtener();
