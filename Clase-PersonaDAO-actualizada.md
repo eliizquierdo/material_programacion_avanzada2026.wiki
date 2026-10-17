@@ -214,6 +214,22 @@ Para cada fila:
 2. **rs.getString("nombre")**: Extrae el valor de la columna "nombre" como String
 3. **new PersonaVO(...)**: Crea un objeto PersonaVO con esos datos
 4. **lista.add(persona)**: Agrega ese objeto al ArrayList
+
+### ¿Cómo se leen las columnas? `getXxx` por nombre
+
+Dentro del `while`, en cada vuelta el cursor está parado en **una fila**. Cada `getXxx("columna")` lee una columna de esa fila:
+
+- El texto entre comillas es el **nombre de la columna en la tabla** de MySQL, no el nombre del atributo del VO. En `PersonaVO` el atributo se llama `cod`, pero se lee con `rs.getInt("codigo")` porque así se llama la columna.
+- El método se elige según el **tipo de la columna**: `getInt` para `INT`, `getString` para `VARCHAR` (la tabla completa está más abajo, en el método `agregar()`).
+- Los valores leídos se pasan al constructor de `PersonaVO` en el mismo orden que sus parámetros: primero el código, después el nombre.
+
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/raw/main/imagenes-wiki/parte2-java-web/tema3-bd/select-a-jsp.png?raw=true" alt="De la tabla de MySQL a la pantalla: cada columna se lee con getXxx por su nombre y el JSP la muestra con EL" width="900">
+</p>
+
+> 💡 También se puede leer por **posición**: `rs.getInt(1)` lee la primera columna del `SELECT` (empieza en 1, igual que los `setXxx`). Por nombre es más claro y no depende del orden de las columnas.
+
+> ⚠️ Si el nombre de la columna está mal escrito, se lanza una `SQLException` del tipo **Column 'xxx' not found**.
 ### Paso 4: Manejo de errores y cierre automático
  
 ```java
@@ -312,6 +328,23 @@ ps.setString(2, p.getNombre());
 - **2**: Posición del segundo `?`
 - **getNombre()**: Obtiene el nombre del objeto PersonaVO
 - **setString**: Maneja correctamente comillas, caracteres especiales, etc.
+
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/raw/main/imagenes-wiki/parte2-java-web/tema3-bd/form-a-insert.png?raw=true" alt="Del formulario a la tabla: cada setXxx ocupa un ? por su posición" width="900">
+</p>
+
+### Correspondencia de tipos: `setXxx` y `getXxx`
+
+Para **escribir** (`PreparedStatement`) se indica la **posición** del `?`; para **leer** (`ResultSet`) se indica el **nombre de la columna**. En los dos casos, el método se elige según el tipo de la columna:
+
+| Tipo en MySQL | Escribir (`PreparedStatement`) | Leer (`ResultSet`) | Tipo en Java |
+|---------------|-------------------------------|--------------------|--------------|
+| `INT` | `setInt(pos, valor)` | `getInt("columna")` | `int` |
+| `VARCHAR` | `setString(pos, valor)` | `getString("columna")` | `String` |
+| `DECIMAL` | `setDouble(pos, valor)` | `getDouble("columna")` | `double` |
+| `DATE` | `setDate(pos, valor)` | `getDate("columna")` | `java.sql.Date` |
+
+> 💡 Para importes de dinero en sistemas reales se usa `setBigDecimal` / `getBigDecimal`, que no redondea. En el curso alcanza con `double`.
 ### Ejecución de la inserción
  
 ```java
