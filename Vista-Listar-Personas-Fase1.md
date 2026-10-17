@@ -193,7 +193,7 @@ Continuemos con [CONTROLADOR- PersonaControladorServlet](Controlador-PersonaCont
 
 ## 📋 Palabras clave
 
-`persona-lista.jsp` · `lista de personas` · `tabla HTML` · `c:forEach` · `c:if` · `empty` · `Expression Language` · `EL` · `PersonaVO` · `listarPersonas` · `taglib`
+`persona-lista.jsp` · `lista de personas` · `tabla HTML` · `c:forEach` · `c:if` · `empty` · `Expression Language` · `EL` · `PersonaVO` · `getLista` · `taglib`
 
 ---
 
