@@ -248,23 +248,24 @@ Este método inserta una nueva persona en la base de datos.
 public String agregar(PersonaVO p) {
     // FASE 1: Definir la sentencia SQL
     String sql = "INSERT INTO personas(codigo, nombre) VALUES (?, ?)";
- 
+    String mensaje = "Error al agregar persona.";
+
     try (Connection con = Conexion.obtener();              // FASE 2
          PreparedStatement ps = con.prepareStatement(sql)) { // FASE 3
- 
+
         // FASE 3: Asignar parámetros
         ps.setInt(1, p.getCodigo());
         ps.setString(2, p.getNombre());
- 
+
         // FASE 4: Ejecutar la sentencia SQL
-        ps.executeUpdate();
+        int filasAfectadas = ps.executeUpdate();
+        if (filasAfectadas > 0) mensaje = "Persona agregada.";
         // NO HAY FASE 5: INSERT no retorna ResultSet
-        return "Persona agregada correctamente.";
     } catch (SQLException e) {
         System.err.println("Error al agregar persona: " + e.getMessage());
         e.printStackTrace();
-        return "Error al agregar persona.";
     }
+    return mensaje;
 }
 ```
  
@@ -272,7 +273,7 @@ public String agregar(PersonaVO p) {
  
 1. **No necesitamos ResultSet**: Las operaciones INSERT/UPDATE/DELETE no retornan datos
 2. **Usamos parámetros (?)**: Los valores vendrán del objeto PersonaVO
-3. **Retornamos un mensaje (String)**: El mismo que devolvía la versión en memoria si todo salió bien, o un mensaje de error si hubo una `SQLException`
+3. **Retornamos un mensaje (String)**: La variable `mensaje` empieza con el mensaje de error y solo cambia si la inserción se hizo. Es el mismo esquema que usaríamos con un `boolean exito = false`, pero devolviendo un texto, igual que la versión en memoria
 ### Análisis de la consulta SQL
  
 ```java
@@ -314,24 +315,24 @@ ps.setString(2, p.getNombre());
 ### Ejecución de la inserción
  
 ```java
-ps.executeUpdate();
-return "Persona agregada correctamente.";
+int filasAfectadas = ps.executeUpdate();
+if (filasAfectadas > 0) mensaje = "Persona agregada.";
 ```
  
 **executeUpdate() vs executeQuery()**:
 - **executeQuery()**: Para SELECT (retorna ResultSet)
 - **executeUpdate()**: Para INSERT/UPDATE/DELETE (retorna un int con la cantidad de filas afectadas)
-En un INSERT no hace falta mirar ese número: si la inserción falla (por ejemplo, porque el código ya existe), `executeUpdate()` lanza una `SQLException` y pasamos directo al `catch`.
+**filasAfectadas > 0**:
+- Si la inserción fue exitosa, `executeUpdate()` retorna 1 (una fila insertada) y cambiamos el mensaje a `"Persona agregada."`
+- Si la inserción falla (por ejemplo, porque el código ya existe), `executeUpdate()` lanza una `SQLException`: pasamos directo al `catch` y `mensaje` conserva `"Error al agregar persona."`
  
 ### Retorno
  
 ```java
-return "Persona agregada correctamente.";   // dentro del try
-...
-return "Error al agregar persona.";         // dentro del catch
+return mensaje;
 ```
  
-Devolvemos un mensaje, igual que la versión en memoria.
+Devolvemos el mensaje: `"Persona agregada."` si se insertó, o `"Error al agregar persona."` si no. La versión en memoria también devolvía un `String`.
  
 **¿Cómo usa esto el Controlador?**
 ```java
@@ -351,26 +352,26 @@ Este método modifica una persona existente en la base de datos.
 public String actualizar(PersonaVO p) {
     // FASE 1: Definir la sentencia SQL
     String sql = "UPDATE personas SET nombre = ? WHERE codigo = ?";
- 
+    String mensaje = "Persona no encontrada.";
+
     // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql)) {
- 
+
         // FASE 3: Asignar parámetros
         ps.setString(1, p.getNombre());
         ps.setInt(2, p.getCodigo());
- 
+
         // FASE 4: Ejecutar (devuelve cuántas filas cambiaron)
-        if (ps.executeUpdate() > 0) {
-            return "Persona actualizada.";
-        }
+        int filasAfectadas = ps.executeUpdate();
+        if (filasAfectadas > 0) mensaje = "Persona actualizada.";
         // NO HAY FASE 5: UPDATE no retorna ResultSet
-        return "Persona no encontrada.";
     } catch (SQLException e) {
         System.err.println("Error al actualizar persona: " + e.getMessage());
         e.printStackTrace();
-        return "Error al actualizar persona.";
+        mensaje = "Error al actualizar persona.";
     }
+    return mensaje;
 }
 ```
  
@@ -417,18 +418,18 @@ ps.setString(2, p.getNombre());  // Intenta poner String en codigo
 ### Validación del resultado
  
 ```java
-if (ps.executeUpdate() > 0) {
-    return "Persona actualizada.";
-}
-return "Persona no encontrada.";
+String mensaje = "Persona no encontrada.";
+...
+int filasAfectadas = ps.executeUpdate();
+if (filasAfectadas > 0) mensaje = "Persona actualizada.";
 ```
  
 `executeUpdate()` devuelve cuántas filas cambiaron. **Tres escenarios posibles**:
  
-1. **Devuelve 1**: Se actualizó la persona → `"Persona actualizada."`
-2. **Devuelve 0**: No existe ninguna persona con ese código (no es error SQL, simplemente no había coincidencia) → `"Persona no encontrada."`
+1. **filasAfectadas = 1**: Se actualizó la persona → `"Persona actualizada."`
+2. **filasAfectadas = 0**: No existe ninguna persona con ese código (no es error SQL, simplemente no había coincidencia) → `"Persona no encontrada."`
 3. **SQLException**: Error de BD (tabla no existe, conexión perdida, etc.) → `"Error al actualizar persona."`
-Los dos primeros mensajes son los mismos que devolvía la versión en memoria.
+Por eso `mensaje` empieza en `"Persona no encontrada."`: solo cambia si de verdad se actualizó una fila, o si hubo un error.
  
 ---
  
@@ -440,25 +441,25 @@ Este método elimina una persona de la base de datos.
 public String eliminar(int codigo) {
     // FASE 1: Definir la sentencia SQL
     String sql = "DELETE FROM personas WHERE codigo = ?";
- 
+    String mensaje = "Persona no encontrada.";
+
     // FASES 2 y 3: conexión y PreparedStatement en try-with-resources
     try (Connection con = Conexion.obtener();
          PreparedStatement ps = con.prepareStatement(sql)) {
- 
+
         // FASE 3: Asignar parámetros
         ps.setInt(1, codigo);
- 
+
         // FASE 4: Ejecutar (devuelve cuántas filas se borraron)
-        if (ps.executeUpdate() > 0) {
-            return "Persona eliminada.";
-        }
+        int filasAfectadas = ps.executeUpdate();
+        if (filasAfectadas > 0) mensaje = "Persona eliminada.";
         // NO HAY FASE 5: DELETE no retorna ResultSet
-        return "Persona no encontrada.";
     } catch (SQLException e) {
         System.err.println("Error al eliminar persona: " + e.getMessage());
         e.printStackTrace();
-        return "Error al eliminar persona.";
+        mensaje = "Error al eliminar persona.";
     }
+    return mensaje;
 }
 ```
  
@@ -483,10 +484,8 @@ Sin WHERE, eliminaríamos TODOS los registros. Por eso SIEMPRE debemos incluir W
  
 ```java
 ps.setInt(1, codigo);
-if (ps.executeUpdate() > 0) {
-    return "Persona eliminada.";
-}
-return "Persona no encontrada.";
+int filasAfectadas = ps.executeUpdate();
+if (filasAfectadas > 0) mensaje = "Persona eliminada.";
 ```
  
 Este método es el más simple porque:
