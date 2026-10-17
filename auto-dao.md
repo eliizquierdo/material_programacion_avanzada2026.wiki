@@ -125,7 +125,7 @@ Responde cada pregunta antes de ver la respuesta.
 
 ✅ **D) Create=INSERT, Read=SELECT, Update=UPDATE, Delete=DELETE, (5ta: buscar por ID=SELECT WHERE)**
 
-💡 CRUD son las 4 operaciones básicas de persistencia. En el mini-CRUD tenemos: `agregarPersona()` (INSERT), `listarPersonas()` (SELECT), `actualizarPersona()` (UPDATE), `eliminarPersona()` (DELETE), `obtenerPersonaPorCodigo()` (SELECT WHERE).
+💡 CRUD son las 4 operaciones básicas de persistencia. En el mini-CRUD tenemos: `agregar()` (INSERT), `getLista()` (SELECT), `actualizar()` (UPDATE), `eliminar()` (DELETE), `obtenerXCodigo()` (SELECT WHERE).
 </details>
 
 ---
