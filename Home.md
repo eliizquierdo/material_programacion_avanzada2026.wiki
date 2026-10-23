@@ -70,3 +70,4 @@
 - [Patron-PRG](Anexo-Patron-PRG)
 - [Transacciones (**NUEVO**)](Anexo-Transacciones)
 - [Errores frecuentes (**NUEVO**)](Anexo-Errores-frecuentes)
+- [Fechas: Date y LocalDate (**NUEVO**)](Anexo-Fechas-Date-y-LocalDate)
