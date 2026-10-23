@@ -60,3 +60,4 @@
 - [Patrón PRG](Anexo-Patron-PRG)
 - [Transacciones](Anexo-Transacciones)
 - [Errores frecuentes](Anexo-Errores-frecuentes)
+- [Fechas: Date y LocalDate](Anexo-Fechas-Date-y-LocalDate)
