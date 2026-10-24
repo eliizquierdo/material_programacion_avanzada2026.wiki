@@ -59,6 +59,10 @@ Las filas que ya existían quedan con `fechaNacimiento` en `NULL`. Más adelante
 
 El navegador muestra un calendario y la fecha en el formato local (por ejemplo `14/05/2008`), pero **siempre envía el valor en formato ISO `yyyy-MM-dd`**: `fechaNacimiento=2008-05-14`.
 
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/raw/main/imagenes-wiki/parte2-java-web/tema3-bd/agregar-calendario.png?raw=true" alt="Formulario de alta: el campo de fecha muestra un calendario y la fecha en formato dd/mm/aaaa" width="600">
+</p>
+
 > **¿Qué es el formato ISO?** Es la forma de escribir fechas que define la norma internacional **ISO 8601**: año con cuatro dígitos, mes con dos y día con dos, en ese orden y separados por guiones (`2008-05-14`). Se usa para intercambiar fechas entre sistemas porque no tiene ambigüedad: `05/06/2008` puede leerse como 5 de junio o como 6 de mayo según el país, mientras que `2008-06-05` solo tiene una lectura. Es el formato que usan el navegador al enviar un `input type="date"`, `LocalDate` en Java y el tipo `DATE` en MySQL, y por eso el dato puede pasar de una capa a otra sin indicar un formato.
 
 ### 2. Servlet: de `String` a `LocalDate`
@@ -153,6 +157,10 @@ EL lo encuentra por convención de nombres: `${p.fechaNacimientoTexto}` llama a 
 ```jsp
 <td>${p.fechaNacimientoTexto}</td>
 ```
+
+<p align="center">
+  <img src="https://github.com/eliizquierdo/material_programacion_avanzada2026/raw/main/imagenes-wiki/parte2-java-web/tema3-bd/lista-fecha.png?raw=true" alt="Listado de personas con la columna Fecha Nacimiento en formato dd/MM/yyyy" width="650">
+</p>
 
 ### 3. JSP: precargar la fecha al editar
 
